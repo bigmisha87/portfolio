@@ -471,6 +471,10 @@ blockquote, .quote { border-inline-start-color: var(--accent2); }
 .illus.hero img { aspect-ratio: 21 / 9; object-fit: cover; border: 1px solid color-mix(in srgb, var(--accent) 30%, var(--line)); }
 .illus figcaption { margin-top: 8px; }
 
+/* the chapter's film (YouTube), at the top of every page, full width */
+.ch-video { margin: 0 0 32px; max-width: none !important; aspect-ratio: 16 / 9; border-radius: var(--r); overflow: hidden; background: #000; border: 1px solid color-mix(in srgb, var(--accent) 30%, var(--line)); }
+.ch-video iframe { display: block; width: 100%; height: 100%; border: 0; }
+
 /* =========================================================
    Step rail: vertical axis beside a step-by-step section (guide.js "rails")
    ========================================================= */
