@@ -22,6 +22,10 @@
   --hdr: 84px;
   --hdr-offset: 0px;
   --page: min(100vw, max(1100px, 177.78svh));
+  /* Site rule (08.12.2026): the top bar is one fixed design on every page, the home page's.
+     It always lines up to this width, even on a page that widens its own content (the blog list).
+     The blog posts' shared bar (blog-nav.css, --bn-page) uses the same width. */
+  --page-bar: min(100vw, max(1100px, 177.78svh));
 
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-in-out: cubic-bezier(0.87, 0, 0.13, 1);
@@ -96,7 +100,7 @@ html.curtain-in .curtain { clip-path: inset(0 0 0 0); }
   position: fixed; inset-inline: 0; top: 0; z-index: 60;
   height: var(--hdr);
   display: flex; align-items: center; justify-content: space-between; gap: var(--space-s);
-  padding-inline: max(var(--gutter), calc((100vw - var(--page)) / 2 + var(--gutter)));
+  padding-inline: max(var(--gutter), calc((100vw - var(--page-bar)) / 2 + var(--gutter)));
   padding-top: env(safe-area-inset-top);
   transition: translate 0.6s var(--ease-out), background-color 0.4s;
 }

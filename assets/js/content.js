@@ -320,6 +320,15 @@ window.MG = {
      "hidden": false
     },
     {
+     "id": "ai-NluJ2UeQDQg",
+     "title": "דוגמה של סרטון עם קריינות ומשחק - ע\"י בינה מלאכותית",
+     "video": "https://youtube.com/shorts/NluJ2UeQDQg",
+     "ratio": "9 / 16",
+     "group": "נדל\"ן",
+     "client": "",
+     "hidden": false
+    },
+    {
      "id": "ai-KNaMI71dTgw",
      "title": "BST TOWERS - הקריה האקדמית פתח תקווה - אירוע מכירות",
      "video": "https://youtube.com/shorts/KNaMI71dTgw?feature=share",
@@ -5827,6 +5836,17 @@ window.MG = {
   }
  ],
  "posts": [
+  {
+   "slug": "kmag-yoyo",
+   "title": "איך בנינו קליפ מצויר עם AI · KMAG YOYO",
+   "excerpt": "קליפ מחווה מצויר כמו קומיקס מודפס של שנות ה-70: גלריית הקונספט ממידג'רני, דפי דמות, קיפריימים, הנפשה ב-Seedance וטקסט שהוא חלק מהתמונה.",
+   "tag": "AI",
+   "date": "08.12.2026",
+   "read": "תיעוד תהליך",
+   "cover": "media/blog/covers/kmag-yoyo.webp",
+   "href": "blog/kmag-yoyo/index.html",
+   "body": []
+  },
   {
    "slug": "ai-image-guide",
    "title": "המדריך המלא ליצירת תמונות עם AI",
