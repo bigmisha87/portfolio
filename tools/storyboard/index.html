@@ -4,294 +4,388 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>סטוריבורד מהיר | כלים | מישה קרץ'</title>
-<meta name="description" content="כלי חינמי שמסדר הרבה תמונות על לוח אחד ומייצא אותו כתמונה אחת ברזולוציה גבוהה. רץ בדפדפן, בלי העלאה לשרת.">
-<meta name="theme-color" content="#16181d">
+<meta name="description" content="כלי חינמי שמסדר הרבה תמונות על לוח אחד, עם מסגרות, חצים, טקסט ואייקונים על התמונות, ומייצא אותו כתמונה אחת ברזולוציה גבוהה. רץ בדפדפן, בלי העלאה לשרת.">
+<meta name="theme-color" content="#242528">
 <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/css/type-scale.css">
+<script>
+  // Dark is the default; light only when it was chosen before.
+  try { if (localStorage.getItem('storyboard-theme') === 'light') document.documentElement.dataset.theme = 'light'; } catch(e){}
+</script>
 <style>
+  /* ================= design system =================
+     The chrome is neutral grey so it never fights the pictures.
+     The only colour is --ink: the marker colour in use right now. */
   :root{
-    --bg:#16181d; --panel:#1f2229; --panel2:#262a33; --line:#343945;
-    --text:#e8eaf0; --muted:#9aa1af; --accent:#4f8cff; --accent2:#3a6fd8;
-    --danger:#e05656;
+    --t-root:16px;   /* a tool panel, not a reading page: it does not grow on wide screens, so the board gets the room */
+    color-scheme:dark;
+    --bg:#1a1b1d; --panel:#242528; --raised:#303237; --hover:#3b3d43; --picked:#44474e;
+    --line:#3a3c42; --line-strong:#74777f;
+    --text:#eeeef0; --muted:#a9abb3;
+    --solid:#eeeef0; --solid-text:#1a1b1d; --solid-hover:#ffffff;
+    --shadow:0 10px 30px rgba(0,0,0,.45);
+    --ink:#ff3b30; --ink-text:#ffffff;           /* set from the script */
+
+    --font:"Segoe UI", Arial, sans-serif;
+    /* The whole type scale. On misha.co.il these are the site's own sizes (type-scale.css);
+       in the standalone file the same sizes are used in pixels. */
+    --fs-label:var(--t-xxs, 12px); --fs-small:var(--t-xs, 14px); --fs-body:var(--t-xs, 14px);
+    --fs-title:var(--t-s, 16px); --fs-hero:var(--t-m, 24px);
+
+    --r-s:5px; --r-m:8px; --r-l:12px;
+    --s1:var(--space-3xs, 4px); --s2:var(--space-2xs, 8px); --s3:var(--space-xs, 12px); --s4:var(--space-s, 16px); --s5:var(--space-m, 24px);
   }
+  :root[data-theme="light"]{
+    color-scheme:light;
+    --bg:#d5d6d9; --panel:#f3f3f4; --raised:#e3e4e7; --hover:#d6d7db; --picked:#ffffff;
+    --line:#cbccd1; --line-strong:#7c7f88;
+    --text:#1d1e21; --muted:#55585f;
+    --solid:#1d1e21; --solid-text:#ffffff; --solid-hover:#000000;
+    --shadow:0 10px 30px rgba(0,0,0,.18);
+  }
+
   *{box-sizing:border-box; margin:0; padding:0;}
   html,body{height:100%;}
   body{
-    font-family:"Segoe UI", Arial, sans-serif;
+    font-family:var(--font); font-size:var(--fs-body); line-height:1.4;
     background:var(--bg); color:var(--text);
     display:flex; flex-direction:column; overflow:hidden;
   }
-  header{
-    display:flex; align-items:center; gap:14px;
-    padding:10px 16px; background:var(--panel); border-bottom:1px solid var(--line);
-    flex:0 0 auto;
-  }
-  header h1{font-size:16px; font-weight:600;}
-  .back{color:var(--muted); font-size:13px; text-decoration:none; white-space:nowrap; padding:6px 10px; border:1px solid var(--line); border-radius:8px;}
-  .back:hover{color:var(--text); background:var(--panel2);}
-  header .hint{color:var(--muted); font-size:12px;}
-  header .spacer{flex:1;}
-  button{
-    font-family:inherit; font-size:13px; color:var(--text);
-    background:var(--panel2); border:1px solid var(--line); border-radius:8px;
-    padding:7px 14px; cursor:pointer;
-  }
-  button:hover{background:#2e3340;}
-  button.primary{background:var(--accent); border-color:var(--accent); font-weight:600;}
-  button.primary:hover{background:var(--accent2);}
-  main{flex:1; display:flex; min-height:0;}
+  [hidden]{display:none !important;}
+  button,input,select,textarea{font-family:inherit; font-size:var(--fs-small); color:inherit;}
+  :focus-visible{outline:2px solid var(--text); outline-offset:2px;}
+  svg.i{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; flex:0 0 auto; display:block;}
 
-  /* ---- side panel ---- */
+  .btn{
+    display:inline-flex; align-items:center; justify-content:center; gap:var(--s2);
+    min-height:36px; padding:0 var(--s3); border:none; border-radius:var(--r-m);
+    background:var(--raised); cursor:pointer; white-space:nowrap;
+  }
+  .btn:hover{background:var(--hover);}
+  .btn:disabled{opacity:.38; cursor:default;}
+  .btn.solid{background:var(--solid); color:var(--solid-text); font-weight:600;}
+  .btn.solid:hover:not(:disabled){background:var(--solid-hover);}
+  .btn.quiet{background:none;}
+  .btn.quiet:hover:not(:disabled){background:var(--raised);}
+  .btn.square{width:36px; padding:0;}
+  .btn.small{min-height:30px; padding:0 var(--s2);}
+
+  .spacer{flex:1;}
+
+  /* ---- layout: the whole interface is one dock on the left, the rest of the screen is the board ---- */
+  main{flex:1; display:flex; min-height:0;}
+  #stage{flex:1; min-width:0; min-height:0; position:relative; overflow:hidden;}
   aside{
-    width:320px; flex:0 0 auto; background:var(--panel);
-    border-inline-start:1px solid var(--line);
+    flex:0 0 372px; min-width:0; background:var(--panel); border-inline-start:1px solid var(--line);
     display:flex; flex-direction:column; min-height:0;
   }
-  .controls{padding:8px 12px; border-bottom:1px solid var(--line); overflow:visible; flex:0 0 auto;}
-  .ctrl{margin-bottom:6px;}
-  .ctrl label{display:block; font-size:11px; color:var(--muted); margin-bottom:2px;}
-  .ctrl select, .ctrl input[type=number], .ctrl input[type=text]{
-    width:100%; background:var(--panel2); color:var(--text);
-    border:1px solid var(--line); border-radius:6px; padding:4px 7px; font-size:12px;
-    font-family:inherit;
-  }
-  .ctrl input[type=text]::placeholder{color:#727987;}
-  .ctrl .subrow{display:grid; grid-template-columns:minmax(0, 1fr) 78px; gap:6px; margin-top:4px;}
-  .ctrl .subrow label{margin:0;}
-  .ctrl .subrow span{display:block; font-size:9px; color:var(--muted); margin-bottom:1px;}
-  .ctrl .row{display:flex; gap:8px;}
-  .ctrl .row > *{flex:1;}
-  .ctrl input[type=range]{width:100%; accent-color:var(--accent);}
-  .ctrl .val{font-size:11px; color:var(--muted); float:left;}
-  .seg{display:flex; border:1px solid var(--line); border-radius:8px; overflow:hidden;}
-  .seg button{flex:1; border:none; border-radius:0; padding:4px; font-size:11px; background:var(--panel2);}
-  .seg button.on{background:var(--accent); color:#fff; font-weight:600;}
-  .colorbtns{display:flex; gap:6px; align-items:center;}
-  .colorbtns .sw{
-    width:23px; height:23px; border-radius:6px; border:2px solid var(--line); cursor:pointer; padding:0;
-  }
-  .colorbtns .sw.on{border-color:var(--accent);}
-  .colorbtns input[type=color]{width:30px; height:25px; border:none; background:none; cursor:pointer; padding:0;}
+  .top{display:flex; align-items:center; gap:var(--s1); padding:var(--s2) var(--s4) 0;}
+  .top h1{font-size:var(--fs-title); font-weight:600;}
+  .back{align-self:flex-start; margin:var(--s2) var(--s4) 0; color:var(--muted); font-size:var(--fs-small); text-decoration:none;}
+  .back:hover{color:var(--text); text-decoration:underline;}
+  .acts{display:grid; grid-template-columns:1fr 1fr; gap:var(--s2); padding:var(--s2) var(--s4) var(--s3); border-bottom:1px solid var(--line);}
 
-  /* ---- image list ---- */
-  .listwrap{flex:1; display:flex; flex-direction:column; min-height:0;}
-  .listhead{
-    display:flex; align-items:center; padding:8px 14px; font-size:12px; color:var(--muted);
-    border-bottom:1px solid var(--line);
+  /* ---- tools ---- */
+  #rail{display:grid; grid-template-columns:repeat(7, 1fr); gap:2px; padding:var(--s2) var(--s3) 0;}
+  #rail button{
+    display:flex; flex-direction:column; align-items:center; gap:3px; min-width:0;
+    padding:var(--s2) 0 var(--s1); border:1px solid transparent; border-radius:var(--r-m); background:none; cursor:pointer;
+    font-size:var(--fs-label); color:var(--muted);
   }
-  .listhead .spacer{flex:1;}
-  .listhead button{font-size:11px; padding:3px 8px;}
-  #list{flex:1; overflow-y:auto; padding:6px;}
-  .item{
-    display:flex; align-items:center; gap:8px;
-    background:var(--panel2); border:1px solid var(--line); border-radius:8px;
-    padding:5px 7px; margin-bottom:5px; cursor:grab;
+  #rail button:hover{background:var(--raised); color:var(--text);}
+  #rail button.on{background:var(--ink); color:var(--ink-text); border-color:var(--line-strong); font-weight:600;}
+
+  /* fixed height, so the picture list never jumps when the tool changes */
+  #strip{
+    position:relative; flex:0 0 214px; padding:var(--s2) var(--s4) var(--s3);
+    display:flex; flex-direction:column; gap:var(--s2); border-bottom:1px solid var(--line);
   }
+  #strip .head{display:flex; align-items:center; gap:var(--s1); min-height:30px;}
+  #strip .head b{font-weight:600;}
+  #strip .grp{display:flex; align-items:center; gap:var(--s2);}
+  #strip .row{display:flex; flex-wrap:wrap; gap:var(--s2);}
+  #strip .row:not(:has(> :not([hidden]))){display:none;}
+  #strip .lbl{color:var(--muted); font-size:var(--fs-small);}
+  #strip input[type=range]{flex:1; min-width:0;}
+  #strip output{min-width:24px; text-align:center; font-variant-numeric:tabular-nums; font-size:var(--fs-small);}
+  #inkBtns{flex:1; justify-content:space-between;}
+  #hint{color:var(--muted); font-size:var(--fs-small);}
+  .sw{
+    width:24px; height:24px; border-radius:50%; border:1px solid var(--line-strong); cursor:pointer; padding:0; flex:0 0 auto;
+  }
+  .sw.on{outline:2px solid var(--text); outline-offset:2px;}
+  input[type=color]{width:30px; height:28px; border:1px solid var(--line-strong); border-radius:var(--r-s); background:none; cursor:pointer; padding:2px;}
+  input[type=range]{accent-color:var(--text); cursor:pointer;}
+
+  #iconPop{
+    position:absolute; z-index:20; top:calc(100% - var(--s2)); inset-inline:var(--s3);
+    display:grid; grid-template-columns:repeat(8, 1fr); gap:2px;
+    padding:var(--s2); background:var(--raised); border:1px solid var(--line-strong); border-radius:var(--r-l); box-shadow:var(--shadow);
+  }
+  #iconPop button{height:38px; display:grid; place-items:center; border:none; background:none; border-radius:var(--r-s); cursor:pointer;}
+  #iconPop button:hover{background:var(--hover);}
+  #iconPop button.on{background:var(--ink); color:var(--ink-text);}
+
+  #preview{position:absolute; inset:0; width:100%; height:100%; touch-action:none;}
+  #textEdit{
+    position:absolute; z-index:10; resize:none; overflow:hidden; border:none; outline:1px dashed var(--line-strong); outline-offset:3px;
+    line-height:1.2; font-weight:600; white-space:pre-wrap; background:transparent; /* size: scales with the picture, set from the script */
+  }
+  .foot{
+    flex:0 0 48px; padding:0 var(--s3); display:flex; align-items:center; gap:var(--s1); border-top:1px solid var(--line);
+  }
+  #focusBar{display:flex; align-items:center; gap:var(--s1); flex:1;}
+  #focusBar b{font-weight:600; font-size:var(--fs-small); font-variant-numeric:tabular-nums; white-space:nowrap;}
+
+  #empty{
+    position:absolute; inset:var(--s5); border:none; border-radius:var(--r-l); background:none; cursor:pointer;
+    display:flex; flex-direction:column; align-items:center; justify-content:center; gap:var(--s3); text-align:center;
+  }
+  #empty svg{width:min(460px, 80%); height:auto; margin-bottom:var(--s3);}
+  #empty .frame{fill:var(--panel); stroke:var(--line-strong);}
+  #empty .line{stroke:var(--line-strong);}
+  #empty .mark{stroke:var(--ink); fill:none;}
+  #empty .markfill{fill:var(--ink);}
+  #empty strong{font-size:var(--fs-hero); font-weight:600;}
+  #empty span{font-size:var(--fs-title); color:var(--muted);}
+
+  /* ---- side panel ---- */
+  .tabs{display:flex; padding:0 var(--s4); gap:var(--s5); border-bottom:1px solid var(--line); flex:0 0 44px;}
+  .tabs button{border:none; background:none; color:var(--muted); font-size:var(--fs-body); cursor:pointer; border-bottom:2px solid transparent; border-top:2px solid transparent;}
+  .tabs button:hover{color:var(--text);}
+  .tabs button.on{color:var(--text); font-weight:600; border-bottom-color:var(--text);}
+  .pane{flex:1; min-height:0; display:flex; flex-direction:column;}
+  .scroll{flex:1; overflow-y:auto; scrollbar-width:thin; scrollbar-color:var(--line-strong) transparent;}
+
+  .item{display:flex; align-items:center; gap:var(--s2); padding:var(--s2) var(--s3); border-bottom:1px solid var(--line); cursor:grab;}
+  .item:hover{background:var(--raised);}
+  .item.current{background:var(--raised); box-shadow:inset -3px 0 0 var(--text);}
   .item.dragging{opacity:.35;}
-  .item .num{
-    flex:0 0 auto; min-width:20px; text-align:center; font-size:11px; color:var(--muted);
-  }
-  .item img{
-    width:46px; height:34px; object-fit:cover; border-radius:4px; flex:0 0 auto;
-    background:#000; pointer-events:none;
+  .item .num{min-width:20px; text-align:center; font-size:var(--fs-label); color:var(--muted); font-variant-numeric:tabular-nums;}
+  .item .thumb{width:78px; height:52px; border:none; border-radius:var(--r-s); background:#000 center/cover no-repeat; cursor:pointer; flex:0 0 auto; position:relative;}
+  .item .cnt{
+    position:absolute; top:3px; inset-inline-start:3px; min-width:18px; padding:0 var(--s1); border-radius:9px;
+    background:#fff; color:#111; font-size:var(--fs-label); font-weight:600; line-height:18px;
   }
   .item .meta{flex:1; min-width:0;}
-  .item input.nm{
-    width:100%; background:transparent; border:1px solid transparent; border-radius:4px;
-    color:var(--text); font-size:12.5px; padding:2px 4px; font-family:inherit;
-  }
-  .item input.nm:hover{border-color:var(--line);}
-  .item input.nm:focus{border-color:var(--accent); outline:none; background:var(--panel);}
-  .item .fn{font-size:10px; color:var(--muted); padding:0 4px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; direction:ltr; text-align:right;}
-  .item .del{
-    flex:0 0 auto; border:none; background:none; color:var(--muted); font-size:15px; padding:2px 6px; cursor:pointer;
-  }
-  .item .del:hover{color:var(--danger);}
+  .item .nm{width:100%; background:none; border:1px solid transparent; border-radius:var(--r-s); padding:3px var(--s1);}
+  .item .nm:hover{border-color:var(--line-strong);}
+  .item .nm:focus{border-color:var(--text); outline:none; background:var(--bg);}
+  .item .fn{font-size:var(--fs-label); color:var(--muted); padding:0 var(--s1); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; direction:ltr; text-align:right;}
+  .item .btn{min-height:30px; width:30px; padding:0; color:var(--muted);}
+  .item .btn:hover{color:var(--text); background:var(--hover);}
+  .item .btn svg{width:16px; height:16px;}
+  .nolist{padding:var(--s5) var(--s4); color:var(--muted);}
 
-  /* ---- preview ---- */
-  #stage{
-    flex:1; display:flex; align-items:center; justify-content:center;
-    min-width:0; padding:18px; position:relative;
+  fieldset{border:none; padding:var(--s4); border-bottom:1px solid var(--line); display:grid; gap:var(--s3); min-width:0;}
+  legend{float:inline-start; font-weight:600; font-size:var(--fs-body);}  /* float keeps the legend inside the grid */
+  .f{display:grid; gap:var(--s1); min-width:0;}
+  .f > span{font-size:var(--fs-small); color:var(--muted); display:flex; justify-content:space-between;}
+  .f output{color:var(--text); font-variant-numeric:tabular-nums;}
+  .two{display:grid; grid-template-columns:minmax(0,1fr) 84px; gap:var(--s2);}
+  .half{display:grid; grid-template-columns:1fr 1fr; gap:var(--s2);}
+  aside select, aside input[type=number], aside input[type=text]:not(.nm){
+    width:100%; min-height:34px; padding:0 var(--s2); background:var(--bg); border:1px solid var(--line); border-radius:var(--r-s);
   }
-  #preview{
-    max-width:100%; max-height:100%;
-    box-shadow:0 4px 30px rgba(0,0,0,.5); border-radius:4px;
-  }
-  #empty{
-    position:absolute; inset:0; display:flex; flex-direction:column;
-    align-items:center; justify-content:center; gap:10px; color:var(--muted);
-    pointer-events:none; text-align:center;
-  }
-  #empty .big{font-size:22px; color:var(--text);}
-  #empty .icon{font-size:52px;}
+  aside select:hover, aside input[type=number]:hover, aside input[type=text]:hover{border-color:var(--line-strong);}
+  aside ::placeholder{color:var(--muted);}
+  .seg{display:flex; gap:2px; padding:2px; background:var(--bg); border-radius:var(--r-m);}
+  .seg button{flex:1; min-height:30px; padding:0 var(--s2); border:none; border-radius:6px; background:none; color:var(--muted); cursor:pointer; white-space:nowrap;}
+  .seg button:hover{color:var(--text);}
+  .seg button.on{background:var(--picked); color:var(--text); font-weight:600;}
+  #strip .seg{flex:1;}
+  #strip .seg button{padding:0 var(--s1); min-height:28px;}
+  .colors{display:flex; gap:var(--s3); align-items:center;}
+
   body.dragover::after{
-    content:"שחרר כאן את התמונות";
-    position:fixed; inset:0; background:rgba(79,140,255,.18);
-    border:3px dashed var(--accent); border-radius:12px;
-    display:flex; align-items:center; justify-content:center;
-    font-size:28px; color:#fff; z-index:99; pointer-events:none;
+    content:"אפשר לשחרר כאן את התמונות"; position:fixed; inset:var(--s3); z-index:99; pointer-events:none;
+    display:flex; align-items:center; justify-content:center; font-size:var(--fs-hero); font-weight:600;
+    background:color-mix(in srgb, var(--bg) 82%, transparent); border:3px dashed var(--text); border-radius:var(--r-l);
   }
   #busy{
-    position:fixed; bottom:14px; inset-inline-start:14px; background:var(--panel2);
-    border:1px solid var(--line); border-radius:8px; padding:8px 14px; font-size:13px;
-    display:none; z-index:50;
+    position:fixed; bottom:60px; left:50%; transform:translateX(-50%); z-index:50;
+    padding:var(--s2) var(--s4); background:var(--solid); color:var(--solid-text); border-radius:var(--r-m); box-shadow:var(--shadow);
+  }
+
+  @media (max-width:760px){
+    main{flex-direction:column;}
+    #stage{flex:0 0 45vh;}
+    aside{flex:1 1 auto; overflow-y:auto; border-top:1px solid var(--line);}
+    .pane{flex:0 0 auto;}
   }
 </style>
 </head>
 <body>
-<header>
-  <a class="back" href="../../tools.html" data-back>→ לכל הכלים</a>
-  <h1>🎬 סטוריבורד מהיר</h1>
-  <span class="hint">גרור תמונות לכל מקום בחלון, או הדבק (Ctrl+V)</span>
-  <span class="spacer"></span>
-  <button id="addBtn">➕ הוסף תמונות</button>
-  <button id="exportBtn" class="primary">⬇️ ייצוא JPEG</button>
-</header>
-
 <main>
   <div id="stage">
     <canvas id="preview"></canvas>
-    <div id="empty">
-      <div class="icon">🖼️</div>
-      <div class="big">גרור לכאן תמונות</div>
-      <div>או לחץ על "הוסף תמונות" למעלה · אפשר גם להדביק עם Ctrl+V</div>
-    </div>
+    <textarea id="textEdit" spellcheck="false" aria-label="טקסט על התמונה" hidden></textarea>
+    <button id="empty">
+      <svg viewBox="0 0 460 150" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <g class="frame"><rect x="318" y="30" width="132" height="84" rx="4"/><rect x="164" y="30" width="132" height="84" rx="4"/><rect x="10" y="30" width="132" height="84" rx="4"/></g>
+        <g class="line"><path d="M318 98l34-28 24 20 20-14 54 32M164 96h132M214 96V72a14 14 0 0 1 28 0v24M10 92l40-14 38 20 54-26M364 134h40M210 134h40M56 134h40"/></g>
+        <g class="mark" stroke-width="5"><rect x="200" y="46" width="58" height="60" rx="2"/><path d="M344 48c20-14 44-12 62 2"/><path d="M58 62l12 12 24-28"/></g>
+        <path class="markfill" d="M420 62l-22-5 14-16z"/>
+      </svg>
+      <strong>גוררים לכאן תמונות</strong>
+      <span>או לוחצים לבחירת קבצים. אפשר גם להדביק עם Ctrl+V</span>
+    </button>
   </div>
 
   <aside>
-    <div class="controls">
-      <div class="ctrl">
-        <label>גודל קנבס</label>
-        <select id="canvasPreset">
-          <option value="7680x4320">‎8K רוחבי — 7680×4320</option>
-          <option value="4320x7680">‎8K אנכי — 4320×7680</option>
-          <option value="4320x4320">‎8K ריבוע — 4320×4320</option>
-          <option value="3840x2160" selected>‎4K רוחבי — 3840×2160</option>
-          <option value="2160x3840">‎4K אנכי — 2160×3840</option>
-          <option value="2160x2160">ריבוע — 2160×2160</option>
-          <option value="1920x1080">‎Full HD — 1920×1080</option>
-          <option value="custom">מותאם אישית…</option>
-        </select>
-        <div class="row" id="customSize" style="display:none; margin-top:6px;">
-          <input type="number" id="cw" value="3840" min="200" max="16000" title="רוחב">
-          <input type="number" id="ch" value="2160" min="200" max="16000" title="גובה">
-        </div>
-      </div>
+    <a class="back" href="../../tools.html" data-back>→ לכל הכלים</a>
+    <div class="top">
+      <h1>סטוריבורד מהיר</h1>
+      <span class="spacer"></span>
+      <button id="undoBtn" class="btn quiet square" title="ביטול פעולה (Ctrl+Z)" aria-label="ביטול פעולה" disabled><i data-i="undo"></i></button>
+      <button id="redoBtn" class="btn quiet square" title="ביצוע מחדש (Ctrl+Shift+Z)" aria-label="ביצוע מחדש" disabled><i data-i="redo"></i></button>
+      <button id="themeBtn" class="btn quiet square" title="מצב בהיר או כהה" aria-label="מצב בהיר או כהה"><i data-i="sun"></i></button>
+    </div>
+    <div class="acts">
+      <button id="addBtn" class="btn"><i data-i="plus"></i>הוספת תמונות</button>
+      <button id="exportBtn" class="btn solid" title="ייצוא כל הלוח, כולל הסימונים" disabled><i data-i="download"></i>ייצוא JPEG</button>
+    </div>
 
-      <div class="ctrl">
-        <label for="titleText">כותרת</label>
-        <input type="text" id="titleText" placeholder="הקלד כותרת…">
-        <div class="subrow">
-          <label><span>גופן</span><select id="titleFont" class="font-select"></select></label>
-          <label><span>גודל</span><input type="number" id="titleSize" min="20" max="500" value="160"></label>
-        </div>
+    <nav id="rail" aria-label="כלי סימון"></nav>
+    <div id="strip">
+      <div class="head">
+        <b id="kind"></b><span class="spacer"></span>
+        <span class="grp" id="gSel">
+          <button class="btn small quiet" id="dupBtn" title="שכפול (Ctrl+D)"><i data-i="copy"></i>שכפול</button>
+          <button class="btn small quiet" id="delBtn" title="מחיקה (Delete)"><i data-i="trash"></i>מחיקה</button>
+        </span>
       </div>
-
-      <div class="ctrl">
-        <label for="subtitleText">כותרת משנה</label>
-        <input type="text" id="subtitleText" placeholder="הקלד כותרת משנה…">
-        <div class="subrow">
-          <label><span>גופן</span><select id="subtitleFont" class="font-select"></select></label>
-          <label><span>גודל</span><input type="number" id="subtitleSize" min="12" max="350" value="82"></label>
-        </div>
+      <div class="grp" id="gColor"><span class="grp" id="inkBtns"></span><input type="color" id="inkPick" title="צבע חופשי" aria-label="צבע חופשי"></div>
+      <label class="grp" id="gSw"><span class="lbl">עובי קו</span><input type="range" id="inkSw" min="1" max="30"><output id="inkSwV"></output></label>
+      <label class="grp" id="gSize"><span class="lbl">גודל טקסט</span><input type="range" id="inkSize" min="16" max="200"><output id="inkSizeV"></output></label>
+      <div class="row">
+        <div class="seg" id="gDash"><button data-v="0">רציף</button><button data-v="1">מקווקו</button></div>
+        <div class="seg" id="gHeads"><button data-v="end">חץ</button><button data-v="both">דו־כיווני</button><button data-v="none">קו</button></div>
+        <div class="seg" id="gPlate"><button data-v="0">בלי רקע</button><button data-v="1">עם רקע</button></div>
+        <button class="btn small" id="gIcon"><i id="curIcon"></i>החלפת אייקון</button>
       </div>
+      <p id="hint"></p>
+      <div id="iconPop" hidden></div>
+    </div>
 
-      <div class="ctrl">
-        <label>שם ליד כל תמונה</label>
-        <div class="seg" id="nameSeg">
-          <button data-v="none">בלי שם</button>
-          <button data-v="file" class="on">שם הקובץ</button>
-          <button data-v="custom">שם שלי</button>
-        </div>
-      </div>
+    <div class="tabs" role="tablist">
+      <button role="tab" class="on" data-pane="paneList" id="count">תמונות</button>
+      <button role="tab" data-pane="paneBoard">הגדרות הלוח</button>
+    </div>
 
-      <div class="ctrl">
-        <label>מספור</label>
-        <div class="seg" id="numSeg">
-          <button data-v="none" class="on">בלי</button>
-          <button data-v="digits">1 2 3</button>
-          <button data-v="letters">A B C</button>
-        </div>
-      </div>
+    <div class="pane" id="paneList">
+      <div class="scroll" id="list"></div>
+    </div>
 
-      <div class="ctrl">
-        <label>עיצוב שמות התמונות</label>
-        <div class="subrow" style="margin-top:0;">
-          <label><span>גופן</span><select id="nameFont" class="font-select"></select></label>
-          <label><span>גודל</span><input type="number" id="nameSize" min="10" max="250" value="54"></label>
-        </div>
-      </div>
+    <div class="pane" id="paneBoard" hidden>
+      <div class="scroll">
+        <fieldset>
+          <legend>קנבס</legend>
+          <label class="f"><span>גודל</span>
+            <select id="canvasPreset">
+              <option value="7680x4320">‎8K רוחבי, 7680×4320</option>
+              <option value="4320x7680">‎8K אנכי, 4320×7680</option>
+              <option value="4320x4320">‎8K ריבוע, 4320×4320</option>
+              <option value="3840x2160" selected>‎4K רוחבי, 3840×2160</option>
+              <option value="2160x3840">‎4K אנכי, 2160×3840</option>
+              <option value="2160x2160">ריבוע, 2160×2160</option>
+              <option value="1920x1080">‎Full HD, 1920×1080</option>
+              <option value="custom">מותאם אישית…</option>
+            </select>
+          </label>
+          <div class="half" id="customSize" hidden>
+            <label class="f"><span>רוחב</span><input type="number" id="cw" value="3840" min="200" max="16000"></label>
+            <label class="f"><span>גובה</span><input type="number" id="ch" value="2160" min="200" max="16000"></label>
+          </div>
+          <label class="f"><span>עמודות</span>
+            <select id="colsSel">
+              <option value="0" selected>אוטומטי</option>
+              <option>1</option><option>2</option><option>3</option><option>4</option>
+              <option>5</option><option>6</option><option>7</option><option>8</option>
+            </select>
+          </label>
+          <label class="f"><span>רווח בין תמונות <output id="spacingVal">20</output></span><input type="range" id="spacing" min="0" max="120" value="20"></label>
+          <div class="f"><span>צבע רקע</span>
+            <div class="colors" id="bgBtns">
+              <button class="sw" data-c="#ffffff" style="background:#fff" title="לבן" aria-label="לבן"></button>
+              <button class="sw on" data-c="#111111" style="background:#111" title="שחור" aria-label="שחור"></button>
+              <button class="sw" data-c="#808080" style="background:#808080" title="אפור" aria-label="אפור"></button>
+              <input type="color" id="bgPick" value="#111111" title="צבע חופשי" aria-label="צבע רקע חופשי">
+            </div>
+          </div>
+        </fieldset>
 
-      <div class="ctrl">
-        <label>עיצוב המספור</label>
-        <div class="subrow" style="margin-top:0;">
-          <label><span>גופן</span><select id="numFont" class="font-select"></select></label>
-          <label><span>גודל</span><input type="number" id="numSize" min="10" max="250" value="54"></label>
-        </div>
-      </div>
+        <fieldset>
+          <legend>כותרות</legend>
+          <label class="f"><span>כותרת</span><input type="text" id="titleText" placeholder="בלי כותרת"></label>
+          <div class="two" data-for="title">
+            <label class="f"><span>גופן</span><select id="titleFont" class="font-select"></select></label>
+            <label class="f"><span>גודל</span><input type="number" id="titleSize" min="20" max="500" value="160"></label>
+          </div>
+          <label class="f"><span>כותרת משנה</span><input type="text" id="subtitleText" placeholder="בלי כותרת משנה"></label>
+          <div class="two" data-for="subtitle">
+            <label class="f"><span>גופן</span><select id="subtitleFont" class="font-select"></select></label>
+            <label class="f"><span>גודל</span><input type="number" id="subtitleSize" min="12" max="350" value="82"></label>
+          </div>
+        </fieldset>
 
-      <div class="ctrl">
-        <label>עמודות</label>
-        <select id="colsSel">
-          <option value="0" selected>אוטומטי</option>
-          <option value="1">1</option><option value="2">2</option>
-          <option value="3">3</option><option value="4">4</option>
-          <option value="5">5</option><option value="6">6</option>
-          <option value="7">7</option><option value="8">8</option>
-        </select>
-      </div>
+        <fieldset>
+          <legend>שמות ומספור</legend>
+          <div class="f"><span>שם מתחת לכל תמונה</span>
+            <div class="seg" id="nameSeg"><button data-v="none">בלי שם</button><button data-v="file" class="on">שם הקובץ</button><button data-v="custom">שם שלי</button></div>
+          </div>
+          <div class="two" data-for="name">
+            <label class="f"><span>גופן</span><select id="nameFont" class="font-select"></select></label>
+            <label class="f"><span>גודל</span><input type="number" id="nameSize" min="10" max="250" value="54"></label>
+          </div>
+          <div class="f"><span>מספור</span>
+            <div class="seg" id="numSeg"><button data-v="none" class="on">בלי</button><button data-v="digits">1 2 3</button><button data-v="letters">A B C</button></div>
+          </div>
+          <div class="two" data-for="num">
+            <label class="f"><span>גופן</span><select id="numFont" class="font-select"></select></label>
+            <label class="f"><span>גודל</span><input type="number" id="numSize" min="10" max="250" value="54"></label>
+          </div>
+        </fieldset>
 
-      <div class="ctrl">
-        <label>רקע</label>
-        <div class="colorbtns" id="bgBtns">
-          <button class="sw" data-c="#ffffff" style="background:#fff;" title="לבן"></button>
-          <button class="sw on" data-c="#111111" style="background:#111;" title="שחור"></button>
-          <button class="sw" data-c="#808080" style="background:#808080;" title="אפור"></button>
-          <input type="color" id="bgPick" value="#111111" title="צבע חופשי">
-        </div>
-      </div>
-
-      <div class="ctrl">
-        <label>רווח בין תמונות <span class="val" id="spacingVal">20</span></label>
-        <input type="range" id="spacing" min="0" max="120" value="20">
-      </div>
-
-      <div class="ctrl">
-        <label>איכות JPEG <span class="val" id="qVal">90</span></label>
-        <input type="range" id="quality" min="50" max="100" value="90">
-      </div>
-
-      <div class="ctrl">
-        <label>רזולוציית ייבוא (צד ארוך מקסימלי לכל תמונה)</label>
-        <select id="importRes">
-          <option value="4096" selected>אוטומטי — עד 4096 (מומלץ)</option>
-          <option value="8192">‎עד 8192 — מומלץ לקנבס 8K</option>
-          <option value="0">מקורי — בלי הקטנה</option>
-          <option value="2048">עד 2048 — חוסך זיכרון</option>
-          <option value="1024">עד 1024 — טיוטה מהירה</option>
-        </select>
+        <fieldset>
+          <legend>איכות</legend>
+          <label class="f"><span>איכות JPEG <output id="qVal">90</output></span><input type="range" id="quality" min="50" max="100" value="90"></label>
+          <label class="f"><span>גודל מרבי לתמונות שייכנסו מעכשיו</span>
+            <select id="importRes">
+              <option value="4096" selected>עד 4096 (מומלץ)</option>
+              <option value="8192">עד 8192, לקנבס 8K</option>
+              <option value="0">מקורי, בלי הקטנה</option>
+              <option value="2048">עד 2048, חוסך זיכרון</option>
+              <option value="1024">עד 1024, טיוטה מהירה</option>
+            </select>
+          </label>
+        </fieldset>
       </div>
     </div>
 
-    <div class="listwrap">
-      <div class="listhead">
-        <span id="count">0 תמונות</span>
+    <div class="foot">
+      <button id="clearBtn" class="btn small quiet"><i data-i="trash"></i>ניקוי כל התמונות</button>
+      <div id="focusBar" hidden>
+        <button class="btn small" id="backBtn"><i data-i="grid"></i>חזרה ללוח</button>
+        <button class="btn small quiet square" id="prevBtn" title="התמונה הקודמת" aria-label="התמונה הקודמת"><i data-i="right"></i></button>
+        <b id="focusPos"></b>
+        <button class="btn small quiet square" id="nextBtn" title="התמונה הבאה" aria-label="התמונה הבאה"><i data-i="left"></i></button>
         <span class="spacer"></span>
-        <button id="clearBtn">🗑️ נקה הכל</button>
+        <button class="btn small quiet" id="clearMarksBtn" title="מחיקת כל הסימונים בתמונה הזאת">ניקוי סימונים</button>
       </div>
-      <div id="list"></div>
     </div>
   </aside>
 </main>
 
-<div id="busy"></div>
-<input type="file" id="fileInput" accept="image/*" multiple style="display:none">
+<div id="busy" role="status" hidden></div>
+<input type="file" id="fileInput" accept="image/*" multiple hidden>
 
 <script>
 'use strict';
 
 /* ---------------- state ---------------- */
 const state = {
-  images: [],          // {id, fileName, name, bitmap, w, h, thumbURL}
+  images: [],          // {id, fileName, name, bitmap, w, h, thumbURL, marks}
   canvasW: 3840, canvasH: 2160,
   nameMode: 'file',    // none | file | custom
   numMode: 'none',     // none | digits | letters
@@ -308,27 +402,85 @@ const state = {
 };
 let nextId = 1;
 
+/* Marks live on the picture, not on the board: their coordinates are "units",
+   where the long side of the picture is 1000. So they stay in place when the
+   layout changes and come out sharp at any export size. */
+const UNIT = 1000;
+const ink = { color:'#ff3b30', sw:6, dash:false, heads:'end', size:52, plate:false, icon:'check' };
+let tool = 'select';
+let sel = null;        // {img, mark}
+let focusId = 0;       // picture opened large, 0 = whole board
+let editing = null;    // {img, mark, anchor, top}
+let gesture = null;
+let unsaved = false;   // marks changed since the last export
+
 const $ = id => document.getElementById(id);
 const previewCanvas = $('preview');
+const baseCanvas = document.createElement('canvas');   // pictures + labels, redrawn only when the board changes
+const measureCtx = document.createElement('canvas').getContext('2d');
+
+/* ---------------- icons (line icons based on Feather, MIT license) ---------------- */
+const circle = (x, y, r) => `M${x + r} ${y}a${r} ${r} 0 1 1 ${-2 * r} 0a${r} ${r} 0 1 1 ${2 * r} 0`;
+const ICONS = {
+  check:['אישור', 'M20 6L9 17l-5-5'],
+  x:['לא', 'M18 6L6 18M6 6l12 12'],
+  alert:['שים לב', 'M12 3v11M12 20v.01'],
+  question:['שאלה', 'M7.5 8a4.5 4.5 0 1 1 6.6 4c-1.4.8-2.1 1.6-2.1 3M12 20v.01'],
+  star:['כוכב', 'M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z'],
+  heart:['לב', 'M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78z'],
+  up:['אהבתי', 'M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3'],
+  down:['לא אהבתי', 'M10 15v4a3 3 0 0 0 3 3l4-9V2H5.72a2 2 0 0 0-2 1.7l-1.38 9a2 2 0 0 0 2 2.3zM17 2h2.67A2.31 2.31 0 0 1 22 4v7a2.31 2.31 0 0 1-2.33 2H17'],
+  photo:['צילום', 'M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z' + circle(12, 13, 4)],
+  video:['וידאו', 'M23 7l-7 5 7 5zM3 5h11a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z'],
+  play:['ניגון', 'M6 3l14 9-14 9z'],
+  cut:['חיתוך', circle(6, 6, 3) + circle(6, 18, 3) + 'M20 4L8.12 15.88M14.47 14.48L20 20M8.12 8.12L12 12'],
+  zoom:['התקרבות', circle(11, 11, 8) + 'M21 21l-4.35-4.35M11 8v6M8 11h6'],
+  move:['תנועה', 'M5 9l-3 3 3 3M9 5l3-3 3 3M15 19l-3 3-3-3M19 9l3 3-3 3M2 12h20M12 2v20'],
+  rotate:['סיבוב', 'M23 4v6h-6M20.49 15a9 9 0 1 1-2.12-9.36L23 10'],
+  eye:['מבט', 'M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z' + circle(12, 12, 3)],
+  user:['דמות', 'M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2' + circle(12, 7, 4)],
+  pin:['מיקום', 'M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z' + circle(12, 10, 3)],
+  clock:['זמן', circle(12, 12, 10) + 'M12 6v6l4 2'],
+  sun:['תאורה', circle(12, 12, 5) + 'M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42'],
+  zap:['אפקט', 'M13 2L3 14h9l-1 8 10-12h-9z'],
+  sound:['סאונד', 'M11 5L6 9H2v6h4l5 4zM15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14'],
+  music:['מוזיקה', 'M9 18V5l12-2v13' + circle(6, 18, 3) + circle(18, 16, 3)],
+  mic:['קריינות', 'M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3zM19 10v2a7 7 0 0 1-14 0v-2M12 19v4M8 23h8'],
+};
+const UI = {
+  plus:'M12 5v14M5 12h14', undo:'M9 14L4 9l5-5M4 9h10a6 6 0 0 1 0 12h-3', redo:'M15 14l5-5-5-5M20 9H10a6 6 0 0 0 0 12h3',
+  sun:ICONS.sun[1], download:'M12 3v12M7 11l5 5 5-5M4 21h16', trash:'M3 6h18M8 6V4h8v2M6 6l1 15h10l1-15',
+  copy:'M9 9h12v12H9zM15 9V3H3v12h6', grid:'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z', left:'M15 5l-7 7 7 7', right:'M9 5l7 7-7 7',
+  close:'M18 6L6 18M6 6l12 12', pencil:'M17 3l4 4L8 20l-5 1 1-5z',
+  select:'M5 3l14 8-6 2-3 6z', rect:'M3 5h18v14H3z', ellipse:'M22 12c0 3.9-4.5 7-10 7S2 15.900 2 12s4.500-7 10-7 10 3.100 10 7z',
+  arrow:'M5 19L19 5M9 5h10v10', pen:'M3 17c4-12 8-12 7-4s3 7 5 2 3-6 6-5', text:'M5 7V4h14v3M12 4v16M9 20h6', icon:ICONS.star[1],
+};
+const svg = d => `<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
+document.querySelectorAll('[data-i]').forEach(el => { el.outerHTML = svg(UI[el.dataset.i]); });
+const iconPaths = Object.fromEntries(Object.entries(ICONS).map(([k, v]) => [k, new Path2D(v[1])]));
 
 /* ---------------- import ---------------- */
 async function addFiles(fileList){
   const files = [...fileList].filter(f => f.type.startsWith('image/') || /\.(png|jpe?g|webp|gif|bmp|avif)$/i.test(f.name));
   if (!files.length) return;
-  const busy = $('busy');
-  busy.style.display = 'block';
   let done = 0;
+  const failed = [];
   for (const f of files){
-    busy.textContent = `טוען תמונות… ${++done} מתוך ${files.length}`;
-    try {
-      const img = await loadOne(f);
-      state.images.push(img);
-    } catch(e){
-      console.error('failed to load', f.name, e);
-    }
-    renderList(); render();
+    say(`טוען תמונות… ${++done} מתוך ${files.length}`);
+    try { state.images.push(await loadOne(f)); }
+    catch(e){ console.error('failed to load', f.name, e); failed.push(f.name); }
+    renderList(); render(); updateStrip();
   }
-  busy.style.display = 'none';
+  if (failed.length) say(`לא נטענו ${failed.length} קבצים. כדאי לשמור אותם כ־JPEG או PNG ולנסות שוב`, 6000);
+  else say('');
+}
+
+let sayTimer = 0;
+function say(text, ms){
+  clearTimeout(sayTimer);
+  $('busy').textContent = text;
+  $('busy').hidden = !text;
+  if (ms) sayTimer = setTimeout(() => { $('busy').hidden = true; }, ms);
 }
 
 async function loadOne(file){
@@ -346,28 +498,24 @@ async function loadOne(file){
   const max = state.importMax;
   if (max > 0 && Math.max(bmp.width, bmp.height) > max){
     const k = max / Math.max(bmp.width, bmp.height);
-    const w = Math.round(bmp.width * k), h = Math.round(bmp.height * k);
     const off = document.createElement('canvas');
-    off.width = w; off.height = h;
-    off.getContext('2d').drawImage(bmp, 0, 0, w, h);
+    off.width = Math.round(bmp.width * k); off.height = Math.round(bmp.height * k);
+    off.getContext('2d').drawImage(bmp, 0, 0, off.width, off.height);
     bmp.close();
     bmp = await createImageBitmap(off);
   }
   // thumbnail for the side list
-  const tw = 92, th = Math.max(1, Math.round(tw * bmp.height / bmp.width));
   const tc = document.createElement('canvas');
-  tc.width = tw; tc.height = th;
-  tc.getContext('2d').drawImage(bmp, 0, 0, tw, th);
-  const thumbURL = tc.toDataURL('image/jpeg', 0.7);
+  tc.width = 180; tc.height = Math.max(1, Math.round(180 * bmp.height / bmp.width));
+  tc.getContext('2d').drawImage(bmp, 0, 0, tc.width, tc.height);
   const base = file.name.replace(/\.[^.]+$/, '');
-  return { id: nextId++, fileName: base, name: base, bitmap: bmp, w: bmp.width, h: bmp.height, thumbURL };
+  return { id: nextId++, fileName: base, name: base, bitmap: bmp, w: bmp.width, h: bmp.height, thumbURL: tc.toDataURL('image/jpeg', 0.7), marks: [] };
 }
 
-/* ---------------- layout + draw ---------------- */
+/* ---------------- board layout + draw ---------------- */
 function labelParts(i){
   const img = state.images[i];
-  let number = '';
-  let name = '';
+  let number = '', name = '';
   if (state.numMode === 'digits') number = String(i + 1);
   if (state.numMode === 'letters') number = toLetters(i);
   if (state.nameMode === 'file') name = img.fileName;
@@ -433,9 +581,8 @@ function fitText(ctx, text, maxWidth){
 
 function drawHeading(ctx, W, L){
   if (!L.headerH) return;
-  const color = textColorForBackground();
   let y = Math.max(L.s, Math.round(10 * Math.min(W, state.canvasH) / 2160));
-  ctx.fillStyle = color;
+  ctx.fillStyle = textColorForBackground();
   ctx.textAlign = 'center';
   ctx.textBaseline = 'top';
   ctx.direction = 'rtl';
@@ -452,11 +599,12 @@ function drawHeading(ctx, W, L){
   }
 }
 
-function textColorForBackground(){
-  const rgb = state.bg.match(/\w\w/g).map(x => parseInt(x, 16));
-  const lum = 0.299 * rgb[0] + 0.587 * rgb[1] + 0.114 * rgb[2];
-  return lum > 140 ? '#222222' : '#f2f2f2';
+function luminance(hex){
+  const [r, g, b] = hex.match(/\w\w/g).map(x => parseInt(x, 16));
+  return 0.299 * r + 0.587 * g + 0.114 * b;
 }
+const textColorForBackground = () => luminance(state.bg) > 140 ? '#222222' : '#f2f2f2';
+const contrastTo = hex => luminance(hex) > 140 ? '#111111' : '#ffffff';
 
 function drawLabel(ctx, x, y, width, L, i){
   const { number, name } = labelParts(i);
@@ -468,8 +616,7 @@ function drawLabel(ctx, x, y, width, L, i){
   ctx.font = fontSpec(L.namePx, state.nameFont);
   const fittedName = name ? fitText(ctx, name, maxNameW) : '';
   const nameW = fittedName ? ctx.measureText(fittedName).width : 0;
-  const totalW = numberW + gap + nameW;
-  let cursor = x + (width - totalW) / 2;
+  let cursor = x + (width - (numberW + gap + nameW)) / 2;
   const baseline = y + L.labelH * 0.52;
   ctx.textBaseline = 'middle';
   if (number){
@@ -488,245 +635,931 @@ function drawLabel(ctx, x, y, width, L, i){
   }
 }
 
-function draw(ctx, W, H){
+const unitW = img => img.w * UNIT / Math.max(img.w, img.h);
+const unitH = img => img.h * UNIT / Math.max(img.w, img.h);
+const makeCell = (img, x, y, w, h) => ({ img, x, y, w, h, u: w / unitW(img) });
+
+/* Draws everything except the marks, and returns where each picture landed. */
+function drawBoard(ctx, W, H){
   ctx.fillStyle = state.bg;
   ctx.fillRect(0, 0, W, H);
   const L = computeLayout(W, H);
-  if (!L) return;
+  if (!L) return [];
   const { c, cellW, cellH, s, labelH, headerH } = L;
   const n = state.images.length;
-
   drawHeading(ctx, W, L);
   ctx.fillStyle = textColorForBackground();
-
-  for (let i = 0; i < n; i++){
+  return state.images.map((img, i) => {
     const row = Math.floor(i / c), col = i % c;
     const inRow = Math.min(c, n - row * c);
-    const x0 = (W - (inRow * cellW + (inRow - 1) * s)) / 2;
-    const x = x0 + col * (cellW + s);
+    const x = (W - (inRow * cellW + (inRow - 1) * s)) / 2 + col * (cellW + s);
     const y = headerH + s + row * (cellH + labelH + s);
-    const img = state.images[i];
     const k = Math.min(cellW / img.w, cellH / img.h);
-    const dw = img.w * k, dh = img.h * k;
-    ctx.drawImage(img.bitmap, x + (cellW - dw) / 2, y + (cellH - dh) / 2, dw, dh);
-    if (labelH > 0){
-      ctx.save();
-      drawLabel(ctx, x, y + cellH, cellW, L, i);
-      ctx.restore();
-    }
+    const cell = makeCell(img, x + (cellW - img.w * k) / 2, y + (cellH - img.h * k) / 2, img.w * k, img.h * k);
+    ctx.drawImage(img.bitmap, cell.x, cell.y, cell.w, cell.h);
+    if (labelH > 0){ ctx.save(); drawLabel(ctx, x, y + cellH, cellW, L, i); ctx.restore(); }
+    return cell;
+  });
+}
+
+/* ---------------- marks: draw ---------------- */
+function drawMarks(ctx, cell){
+  if (!cell.img.marks.length) return;
+  ctx.save();
+  ctx.beginPath(); ctx.rect(cell.x, cell.y, cell.w, cell.h); ctx.clip();
+  ctx.translate(cell.x, cell.y); ctx.scale(cell.u, cell.u);
+  for (const m of cell.img.marks) if (!editing || editing.mark !== m) drawMark(ctx, m, cell.img);
+  ctx.restore();
+}
+
+function drawMark(ctx, m, img){
+  ctx.save();
+  ctx.strokeStyle = ctx.fillStyle = m.color;
+  ctx.lineWidth = m.sw || 1;
+  ctx.lineCap = ctx.lineJoin = 'round';
+  if (m.dash) ctx.setLineDash([m.sw * 2.4, m.sw * 2.4]);
+  ctx.beginPath();
+  if (m.type === 'rect'){
+    ctx.lineJoin = 'miter';
+    ctx.rect(m.x, m.y, m.w, m.h); ctx.stroke();
+  } else if (m.type === 'ellipse'){
+    ctx.ellipse(m.x + m.w / 2, m.y + m.h / 2, m.w / 2, m.h / 2, 0, 0, Math.PI * 2); ctx.stroke();
+  } else if (m.type === 'pen'){
+    const p = m.pts;
+    ctx.moveTo(p[0][0], p[0][1]);
+    for (let i = 1; i < p.length - 1; i++) ctx.quadraticCurveTo(p[i][0], p[i][1], (p[i][0] + p[i + 1][0]) / 2, (p[i][1] + p[i + 1][1]) / 2);
+    ctx.lineTo(...p[p.length - 1]); ctx.stroke();
+  } else if (m.type === 'arrow') drawArrow(ctx, m);
+  else if (m.type === 'text') drawTextMark(ctx, m, img);
+  else if (m.type === 'icon') drawIconMark(ctx, m);
+  ctx.restore();
+}
+
+/* The arrow is a curve through its middle point (mid + bend). */
+function arrowPoints(m){
+  const cx = (m.x1 + m.x2) / 2 + 2 * m.bx, cy = (m.y1 + m.y2) / 2 + 2 * m.by, out = [];
+  for (let i = 0; i <= 60; i++){
+    const t = i / 60, a = (1 - t) * (1 - t), b = 2 * t * (1 - t), c = t * t;
+    out.push([a * m.x1 + b * cx + c * m.x2, a * m.y1 + b * cy + c * m.y2]);
+  }
+  return out;
+}
+const dist = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]);
+function trimEnd(pts, len){
+  const p = pts.slice();
+  while (p.length > 2 && dist(p[p.length - 2], pts[pts.length - 1]) < len) p.pop();
+  const a = p[p.length - 2], tip = pts[pts.length - 1], b = p[p.length - 1];
+  // land exactly `len` before the tip
+  let lo = 0, hi = 1;
+  for (let i = 0; i < 18; i++){
+    const t = (lo + hi) / 2, q = [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t];
+    if (dist(q, tip) > len) lo = t; else hi = t;
+  }
+  p[p.length - 1] = [a[0] + (b[0] - a[0]) * lo, a[1] + (b[1] - a[1]) * lo];
+  return p;
+}
+function drawArrow(ctx, m){
+  let pts = arrowPoints(m);
+  let total = 0;
+  for (let i = 1; i < pts.length; i++) total += dist(pts[i - 1], pts[i]);
+  const len = Math.min(Math.max(m.sw * 3.6, 16), total * (m.heads === 'both' ? 0.42 : 0.7));
+  const heads = [];
+  const cut = () => {
+    const tip = pts[pts.length - 1];
+    pts = trimEnd(pts, len);
+    heads.push([tip, pts[pts.length - 1]]);
+  };
+  if (total > 0.5 && m.heads !== 'none') cut();
+  if (total > 0.5 && m.heads === 'both'){ pts.reverse(); cut(); pts.reverse(); }
+  if (heads.length) ctx.lineCap = m.heads === 'both' ? 'butt' : 'round';
+  ctx.moveTo(...pts[0]);
+  for (const p of pts) ctx.lineTo(...p);
+  ctx.stroke();
+  ctx.setLineDash([]);
+  for (const [tip, back] of heads){
+    const d = dist(tip, back) || 1, ux = (tip[0] - back[0]) / d, uy = (tip[1] - back[1]) / d, half = len * 0.52;
+    // base sits slightly behind the line end so no gap shows
+    const bx = back[0] - ux * len * 0.08, by = back[1] - uy * len * 0.08;
+    ctx.beginPath();
+    ctx.moveTo(...tip); ctx.lineTo(bx - uy * half, by + ux * half); ctx.lineTo(bx + uy * half, by - ux * half);
+    ctx.closePath(); ctx.fill();
   }
 }
 
-function render(){
-  $('empty').style.display = state.images.length ? 'none' : 'flex';
-  const stage = $('stage');
-  const availW = stage.clientWidth - 36, availH = stage.clientHeight - 36;
-  const k = Math.min(availW / state.canvasW, availH / state.canvasH, 1);
-  const pw = Math.max(1, Math.round(state.canvasW * k));
-  const ph = Math.max(1, Math.round(state.canvasH * k));
-  const dpr = Math.min(window.devicePixelRatio || 1, 2);
-  previewCanvas.width = Math.round(pw * dpr);
-  previewCanvas.height = Math.round(ph * dpr);
-  previewCanvas.style.width = pw + 'px';
-  previewCanvas.style.height = ph + 'px';
-  const ctx = previewCanvas.getContext('2d');
-  ctx.setTransform(pw * dpr / state.canvasW, 0, 0, ph * dpr / state.canvasH, 0, 0);
-  ctx.imageSmoothingQuality = 'high';
-  draw(ctx, state.canvasW, state.canvasH);
+const markFont = size => `600 ${size}px "Segoe UI", Arial, sans-serif`;
+const isRtl = text => { const c = text.match(/[A-Za-z\u0590-\u08ff]/); return !c || c[0] >= '\u0590'; };
+function textBox(m, img){
+  const pad = m.size * 0.28, lh = m.size * 1.2, maxW = unitW(img) * 0.96 - pad * 2;
+  measureCtx.font = markFont(m.size);
+  const width = t => measureCtx.measureText(t).width, lines = [];
+  for (const para of (m.text || ' ').split('\n')){
+    let line = '';
+    for (const word of para.split(' ')){
+      const next = line ? line + ' ' + word : word;
+      if (line && width(next) > maxW){ lines.push(line); line = word; } else line = next;
+    }
+    lines.push(line);
+  }
+  return { pad, lh, lines, w: Math.max(m.size * 0.4, ...lines.map(width)) + pad * 2, h: lines.length * lh + pad * 2 };
 }
+function drawTextMark(ctx, m, img){
+  const b = textBox(m, img), rtl = isRtl(m.text);
+  ctx.setLineDash([]);
+  if (m.plate){ ctx.roundRect(m.x, m.y, b.w, b.h, m.size * 0.16); ctx.fill(); }
+  ctx.font = markFont(m.size);
+  ctx.direction = rtl ? 'rtl' : 'ltr'; ctx.textAlign = rtl ? 'right' : 'left'; ctx.textBaseline = 'alphabetic';
+  ctx.lineWidth = m.size * 0.13; ctx.strokeStyle = contrastTo(m.color);
+  ctx.fillStyle = m.plate ? contrastTo(m.color) : m.color;
+  const x = rtl ? m.x + b.w - b.pad : m.x + b.pad;
+  const fm = ctx.measureText('א'), base = (b.lh + fm.fontBoundingBoxAscent - fm.fontBoundingBoxDescent) / 2;   // same line position as while typing
+  b.lines.forEach((line, i) => {
+    const y = m.y + b.pad + i * b.lh + base;
+    if (!m.plate) ctx.strokeText(line, x, y);   // thin outline keeps it readable on any picture
+    ctx.fillText(line, x, y);
+  });
+}
+function drawIconMark(ctx, m){
+  const inner = m.plate ? m.w * 0.6 : m.w, k = inner / 24, off = (m.w - inner) / 2;
+  if (m.plate){ ctx.arc(m.x + m.w / 2, m.y + m.w / 2, m.w / 2, 0, Math.PI * 2); ctx.fill(); ctx.strokeStyle = contrastTo(m.color); }
+  ctx.translate(m.x + off, m.y + off); ctx.scale(k, k);
+  ctx.lineWidth = Math.min(4, Math.max(1, m.sw / k));
+  ctx.stroke(iconPaths[m.icon]);
+}
+
+/* ---------------- marks: geometry ---------------- */
+function boxOf(m, img){
+  if (m.type === 'text'){ const b = textBox(m, img); return { x: m.x, y: m.y, w: b.w, h: b.h }; }
+  if (m.type === 'icon') return { x: m.x, y: m.y, w: m.w, h: m.w };
+  if (m.type === 'rect' || m.type === 'ellipse') return { x: m.x, y: m.y, w: m.w, h: m.h };
+  const pts = m.type === 'pen' ? m.pts : arrowPoints(m);
+  const xs = pts.map(p => p[0]), ys = pts.map(p => p[1]);
+  const x = Math.min(...xs), y = Math.min(...ys);
+  return { x, y, w: Math.max(...xs) - x, h: Math.max(...ys) - y };
+}
+function shift(m, dx, dy){
+  if (m.type === 'pen') m.pts = m.pts.map(p => [p[0] + dx, p[1] + dy]);
+  else if (m.type === 'arrow'){ m.x1 += dx; m.x2 += dx; m.y1 += dy; m.y2 += dy; }
+  else { m.x += dx; m.y += dy; }
+}
+/* the centre of a mark never leaves its picture, so it can't get lost */
+function keepInside(m, img){
+  const b = boxOf(m, img), cx = b.x + b.w / 2, cy = b.y + b.h / 2;
+  shift(m, clamp(cx, 0, unitW(img)) - cx, clamp(cy, 0, unitH(img)) - cy);
+}
+const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+function segDist(p, a, b){
+  const dx = b[0] - a[0], dy = b[1] - a[1], l = dx * dx + dy * dy;
+  const t = l ? clamp(((p[0] - a[0]) * dx + (p[1] - a[1]) * dy) / l, 0, 1) : 0;
+  return dist(p, [a[0] + t * dx, a[1] + t * dy]);
+}
+/* loose = the inside of a frame counts too */
+function hits(m, cell, p, loose){
+  const tol = 7 / (cell.u * view.k) + (m.sw || 0) / 2, b = boxOf(m, cell.img);
+  const inside = p[0] >= b.x - tol && p[0] <= b.x + b.w + tol && p[1] >= b.y - tol && p[1] <= b.y + b.h + tol;
+  if (!inside) return false;
+  if (m.type === 'text' || m.type === 'icon') return true;
+  if (m.type === 'rect'){
+    if (loose) return true;
+    return Math.min(p[0] - b.x, b.x + b.w - p[0], p[1] - b.y, b.y + b.h - p[1]) <= tol;
+  }
+  if (m.type === 'ellipse'){
+    const rx = b.w / 2 || 1, ry = b.h / 2 || 1, r = Math.hypot((p[0] - b.x - rx) / rx, (p[1] - b.y - ry) / ry);
+    return loose ? r <= 1.05 : Math.abs(r - 1) * Math.min(rx, ry) <= tol;
+  }
+  const pts = m.type === 'pen' ? m.pts : arrowPoints(m);
+  for (let i = 1; i < pts.length; i++) if (segDist(p, pts[i - 1], pts[i]) <= tol) return true;
+  return false;
+}
+function markAt(cell, p, looseToo){
+  for (const loose of looseToo ? [false, true] : [false])
+    for (let i = cell.img.marks.length - 1; i >= 0; i--)
+      if (hits(cell.img.marks[i], cell, p, loose)) return cell.img.marks[i];
+  return null;
+}
+
+/* ---------------- view ---------------- */
+const view = { k: 1, ox: 0, oy: 0, dpr: 1, cells: [] };
+const focusImg = () => state.images.find(i => i.id === focusId);
+const cellOf = img => view.cells.find(c => c.img === img);
+
+function render(){
+  const stage = $('stage'), n = state.images.length;
+  $('empty').hidden = n > 0;
+  $('exportBtn').disabled = !n;
+  previewCanvas.hidden = !n;
+  if (!n){ view.cells = []; return; }
+  const sw = stage.clientWidth, sh = stage.clientHeight, pad = 22, f = focusImg();
+  const bw = f ? f.w : state.canvasW, bh = f ? f.h : state.canvasH;
+  view.dpr = Math.min(window.devicePixelRatio || 1, 2);
+  view.k = Math.max(0.001, Math.min((sw - pad * 2) / bw, (sh - pad * 2) / bh, f ? 4 : 1));
+  view.ox = (sw - bw * view.k) / 2; view.oy = (sh - bh * view.k) / 2;
+  for (const c of [previewCanvas, baseCanvas]){ c.width = Math.round(sw * view.dpr); c.height = Math.round(sh * view.dpr); }
+  const ctx = baseCanvas.getContext('2d');
+  boardTransform(ctx);
+  ctx.imageSmoothingQuality = 'high';
+  if (f){ ctx.drawImage(f.bitmap, 0, 0, f.w, f.h); view.cells = [makeCell(f, 0, 0, f.w, f.h)]; }
+  else {
+    ctx.save(); ctx.beginPath(); ctx.rect(0, 0, bw, bh); ctx.clip();
+    view.cells = drawBoard(ctx, bw, bh);
+    ctx.restore();
+  }
+  paint();
+  if (editing) placeEditor();
+}
+function boardTransform(ctx){
+  const s = view.k * view.dpr;
+  ctx.setTransform(s, 0, 0, s, view.ox * view.dpr, view.oy * view.dpr);
+}
+
+/* marks + selection on top of the ready-made board; fast enough for every mouse move */
+function paint(){
+  if (!state.images.length) return;
+  const ctx = previewCanvas.getContext('2d');
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  ctx.clearRect(0, 0, previewCanvas.width, previewCanvas.height);
+  ctx.drawImage(baseCanvas, 0, 0);
+  boardTransform(ctx);
+  for (const c of view.cells) drawMarks(ctx, c);
+  if (!sel || editing) return;
+  ctx.setTransform(view.dpr, 0, 0, view.dpr, 0, 0);
+  const cell = cellOf(sel.img);
+  if (!cell) return;
+  if (sel.mark.type !== 'arrow' && sel.mark.type !== 'rect'){   // a frame would be hidden under its own outline
+    const b = boxOf(sel.mark, sel.img), a = toCss(cell, b.x, b.y), z = toCss(cell, b.x + b.w, b.y + b.h);
+    ctx.lineWidth = 1;
+    ctx.strokeStyle = '#000'; ctx.strokeRect(a[0], a[1], z[0] - a[0], z[1] - a[1]);
+    ctx.strokeStyle = '#fff'; ctx.setLineDash([4, 4]); ctx.strokeRect(a[0], a[1], z[0] - a[0], z[1] - a[1]);
+    ctx.setLineDash([]);
+  }
+  for (const h of handles()){
+    ctx.beginPath();
+    if (sel.mark.type === 'arrow') ctx.arc(h.p[0], h.p[1], h.id === 'mid' ? 5 : 6, 0, Math.PI * 2);
+    else ctx.rect(h.p[0] - 5, h.p[1] - 5, 10, 10);
+    ctx.fillStyle = h.id === 'mid' ? '#111' : '#fff'; ctx.fill();
+    ctx.lineWidth = 1.5; ctx.strokeStyle = h.id === 'mid' ? '#fff' : '#111'; ctx.stroke();
+  }
+}
+const toCss = (cell, x, y) => [view.ox + view.k * (cell.x + x * cell.u), view.oy + view.k * (cell.y + y * cell.u)];
+const toUnits = (cell, p) => [((p[0] - view.ox) / view.k - cell.x) / cell.u, ((p[1] - view.oy) / view.k - cell.y) / cell.u];
+
+function handles(){
+  const cell = sel && cellOf(sel.img);
+  if (!cell) return [];
+  const m = sel.mark, at = (id, x, y) => ({ id, p: toCss(cell, x, y) });
+  if (m.type === 'arrow') return [
+    at('mid', (m.x1 + m.x2) / 2 + m.bx, (m.y1 + m.y2) / 2 + m.by), at('p1', m.x1, m.y1), at('p2', m.x2, m.y2)];
+  const b = boxOf(m, sel.img), r = b.x + b.w, d = b.y + b.h;
+  const out = [at('nw', b.x, b.y), at('ne', r, b.y), at('sw', b.x, d), at('se', r, d)];
+  if (m.type === 'rect' || m.type === 'ellipse')
+    out.push(at('n', b.x + b.w / 2, b.y), at('s', b.x + b.w / 2, d), at('w', b.x, b.y + b.h / 2), at('e', r, b.y + b.h / 2));
+  return out;
+}
+const handleAt = p => handles().filter(h => dist(h.p, p) <= 10).sort((a, b) => dist(a.p, p) - dist(b.p, p))[0];
+function cellAt(p, slack = 10){
+  const inCell = (c, s) => { const a = toCss(c, 0, 0), z = [a[0] + c.w * view.k, a[1] + c.h * view.k]; return p[0] >= a[0] - s && p[0] <= z[0] + s && p[1] >= a[1] - s && p[1] <= z[1] + s; };
+  return view.cells.find(c => inCell(c, 0)) || view.cells.find(c => inCell(c, slack));
+}
+
+/* ---------------- undo ---------------- */
+const history = { past: [], future: [], open: null };
+function begin(img){ if (!history.open) history.open = { img, before: JSON.stringify(img.marks) }; }
+function commit(){
+  const o = history.open;
+  history.open = null;
+  if (!o) return;
+  const after = JSON.stringify(o.img.marks);
+  if (after === o.before) return;
+  history.past.push({ img: o.img, before: o.before, after });
+  if (history.past.length > 300) history.past.shift();
+  history.future = [];
+  unsaved = true;
+  refresh();
+}
+function step(from, to, key){
+  if (editing) commitEdit();
+  const h = from.pop();
+  if (!h) return;
+  to.push(h);
+  h.img.marks = JSON.parse(h[key]);
+  sel = null;
+  unsaved = true;
+  if (focusId && focusId !== h.img.id) openFocus(h.img.id);
+  refresh();
+}
+const undo = () => step(history.past, history.future, 'before');
+const redo = () => step(history.future, history.past, 'after');
+
+function refresh(){ updateStrip(); updateCounts(); paint(); }
+
+/* ---------------- tools ---------------- */
+const TOOLS = [
+  ['select', 'בחירה', 'KeyV', 'V', 'לוחצים על סימון כדי להזיז או לערוך אותו. לחיצה כפולה על תמונה פותחת אותה בגדול'],
+  ['rect', 'מסגרת', 'KeyR', 'R', 'גוררים על התמונה. עם Shift יוצא ריבוע'],
+  ['ellipse', 'עיגול', 'KeyO', 'O', 'גוררים על התמונה. עם Shift יוצא עיגול מדויק'],
+  ['arrow', 'חץ', 'KeyA', 'A', 'גוררים לכיוון שאליו החץ מצביע. גרירה של הנקודה באמצע מעקמת אותו'],
+  ['pen', 'ציור', 'KeyP', 'P', 'מציירים על התמונה עם העכבר'],
+  ['text', 'טקסט', 'KeyT', 'T', 'לוחצים על התמונה וכותבים. Enter מסיים, Shift+Enter יורד שורה'],
+  ['icon', 'אייקון', 'KeyI', 'I', 'לוחצים על התמונה כדי להניח את האייקון, או גוררים כדי לקבוע גודל'],
+];
+$('rail').innerHTML = TOOLS.map(([id, name, , key]) => `<button data-t="${id}" title="${name} (${key})">${svg(UI[id])}${name}</button>`).join('');
+$('rail').addEventListener('click', e => { const b = e.target.closest('button'); if (b) setTool(b.dataset.t); });
+function setTool(t){
+  if (editing) commitEdit();
+  tool = t;
+  if (t !== 'select') sel = null;
+  $('iconPop').hidden = t !== 'icon';
+  previewCanvas.style.cursor = t === 'select' ? 'default' : t === 'text' ? 'text' : 'crosshair';
+  refresh();
+}
+
+function newMark(type, p){
+  const m = { type, color: ink.color };
+  if (type !== 'text') m.sw = ink.sw;
+  if (['rect', 'ellipse', 'arrow', 'pen'].includes(type)) m.dash = ink.dash;
+  if (type === 'rect' || type === 'ellipse') Object.assign(m, { x: p[0], y: p[1], w: 0, h: 0 });
+  if (type === 'arrow') Object.assign(m, { x1: p[0], y1: p[1], x2: p[0], y2: p[1], bx: 0, by: 0, heads: ink.heads });
+  if (type === 'pen') m.pts = [p];
+  if (type === 'icon') Object.assign(m, { x: p[0], y: p[1], w: 0, icon: ink.icon, plate: ink.plate });
+  if (type === 'text') Object.assign(m, { x: p[0], y: p[1], text: '', size: ink.size, plate: ink.plate });
+  return m;
+}
+
+const cssPoint = e => { const r = previewCanvas.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
+const inPicture = (cell, p) => [clamp(p[0], 0, unitW(cell.img)), clamp(p[1], 0, unitH(cell.img))];
+
+previewCanvas.addEventListener('mousedown', e => e.preventDefault());   // focus is handled below
+previewCanvas.addEventListener('pointerdown', e => {
+  if (e.button !== 0) return;
+  $('iconPop').hidden = true;
+  if (editing){ commitEdit(); return; }
+  document.activeElement?.blur();
+  const p = cssPoint(e);
+  previewCanvas.setPointerCapture(e.pointerId);
+
+  const h = sel && handleAt(p);
+  if (h){
+    begin(sel.img);
+    gesture = { kind: 'handle', id: h.id, cell: cellOf(sel.img), orig: structuredClone(sel.mark), box: boxOf(sel.mark, sel.img) };
+    return;
+  }
+  const cell = cellAt(p);
+  if (!cell){ sel = null; refresh(); return; }
+  const u = toUnits(cell, p);
+  // which existing mark does this press grab?
+  let grab = null;
+  if (tool === 'select') grab = markAt(cell, u, true);
+  else if (sel && sel.img === cell.img && hits(sel.mark, cell, u, false)) grab = sel.mark;
+  else if (tool === 'text'){ const t = markAt(cell, u, false); if (t?.type === 'text') grab = t; }
+  if (grab){
+    const again = sel?.mark === grab;
+    sel = { img: cell.img, mark: grab };
+    begin(cell.img);
+    gesture = { kind: 'move', cell, start: u, startCss: p, orig: structuredClone(grab), editOnClick: grab.type === 'text' && (tool === 'text' || again) };
+    refresh();
+    return;
+  }
+  sel = null;
+  if (tool === 'select'){ refresh(); return; }
+  if (tool === 'text'){ gesture = { kind: 'text', cell, start: inPicture(cell, u) }; refresh(); return; }
+  begin(cell.img);
+  const start = inPicture(cell, u), mark = newMark(tool, start);
+  cell.img.marks.push(mark);
+  gesture = { kind: 'draw', cell, start, startCss: p, mark };
+});
+
+previewCanvas.addEventListener('pointermove', e => {
+  const p = cssPoint(e);
+  if (!gesture){ hover(p); return; }
+  const { cell } = gesture, raw = toUnits(cell, p), u = inPicture(cell, raw);
+  if (gesture.kind === 'draw'){
+    const pts = gesture.mark.type === 'pen' && e.getCoalescedEvents ? e.getCoalescedEvents().map(c => inPicture(cell, toUnits(cell, cssPoint(c)))) : [u];
+    dragDraw(gesture, u, pts.length ? pts : [u], e.shiftKey);
+  }
+  else if (gesture.kind === 'move'){
+    if (!gesture.moved && dist(p, gesture.startCss) < 3) return;
+    gesture.moved = true;
+    replaceMark(structuredClone(gesture.orig));
+    shift(sel.mark, raw[0] - gesture.start[0], raw[1] - gesture.start[1]);
+    keepInside(sel.mark, sel.img);
+  }
+  else if (gesture.kind === 'handle') dragHandle(gesture, u, e.shiftKey);
+  paint();
+});
+
+function dragDraw(g, u, pts, shiftKey){
+  const m = g.mark, [sx, sy] = g.start;
+  let dx = u[0] - sx, dy = u[1] - sy;
+  if (m.type === 'pen'){
+    const min = 1.5 / (g.cell.u * view.k);
+    for (const q of pts) if (dist(q, m.pts[m.pts.length - 1]) > min) m.pts.push(q);
+    return;
+  }
+  if (m.type === 'arrow'){
+    if (shiftKey) [dx, dy] = snapAngle(dx, dy);
+    m.x2 = sx + dx; m.y2 = sy + dy;
+    return;
+  }
+  if (shiftKey || m.type === 'icon'){
+    const d = Math.max(Math.abs(dx), Math.abs(dy));
+    dx = dx < 0 ? -d : d; dy = dy < 0 ? -d : d;
+  }
+  m.x = Math.min(sx, sx + dx); m.y = Math.min(sy, sy + dy); m.w = Math.abs(dx);
+  if (m.type !== 'icon') m.h = Math.abs(dy);
+}
+function snapAngle(dx, dy){
+  const a = Math.round(Math.atan2(dy, dx) / (Math.PI / 4)) * Math.PI / 4, l = Math.hypot(dx, dy);
+  return [Math.cos(a) * l, Math.sin(a) * l];
+}
+function replaceMark(m){
+  sel.img.marks[sel.img.marks.indexOf(sel.mark)] = m;
+  sel.mark = m;
+}
+function dragHandle(g, u, shiftKey){
+  const o = g.orig, b = g.box, id = g.id;
+  replaceMark(structuredClone(o));
+  const m = sel.mark;
+  if (m.type === 'arrow'){
+    if (id === 'mid'){
+      m.bx = u[0] - (o.x1 + o.x2) / 2; m.by = u[1] - (o.y1 + o.y2) / 2;
+      // close to the straight line: snap back to straight
+      if (segDist(u, [o.x1, o.y1], [o.x2, o.y2]) * g.cell.u * view.k < 6) m.bx = m.by = 0;
+    } else {
+      const other = id === 'p1' ? [o.x2, o.y2] : [o.x1, o.y1];
+      let d = [u[0] - other[0], u[1] - other[1]];
+      if (shiftKey) d = snapAngle(...d);
+      const n = id === 'p1' ? ['x1', 'y1'] : ['x2', 'y2'];
+      m[n[0]] = other[0] + d[0]; m[n[1]] = other[1] + d[1];
+    }
+    return;
+  }
+  const west = id.includes('w'), north = id.includes('n');
+  const fx = west ? b.x + b.w : b.x, fy = north ? b.y + b.h : b.y;   // the corner that stays put
+  if (m.type === 'icon' || m.type === 'text'){
+    const k = Math.max(0.05, Math.max((u[0] - fx) * (west ? -1 : 1) / b.w, (u[1] - fy) * (north ? -1 : 1) / b.h));
+    if (m.type === 'icon') m.w = clamp(o.w * k, 14, UNIT);
+    else m.size = clamp(Math.round(o.size * k), 10, 400);
+    const nb = boxOf(m, sel.img);
+    m.x = west ? fx - nb.w : fx; m.y = north ? fy - nb.h : fy;
+    return;
+  }
+  let x1 = b.x, y1 = b.y, x2 = b.x + b.w, y2 = b.y + b.h;
+  if (id.includes('w')) x1 = u[0]; if (id.includes('e')) x2 = u[0];
+  if (id.includes('n')) y1 = u[1]; if (id.includes('s')) y2 = u[1];
+  if (shiftKey && id.length === 2 && m.type !== 'pen'){
+    const d = Math.max(Math.abs(u[0] - fx), Math.abs(u[1] - fy));
+    if (west) x1 = fx - d; else x2 = fx + d;
+    if (north) y1 = fy - d; else y2 = fy + d;
+  }
+  if (m.type === 'pen'){
+    const kx = b.w ? (x2 - x1) / b.w : 1, ky = b.h ? (y2 - y1) / b.h : 1;
+    m.pts = o.pts.map(q => [x1 + (q[0] - b.x) * kx, y1 + (q[1] - b.y) * ky]);
+    return;
+  }
+  m.x = Math.min(x1, x2); m.y = Math.min(y1, y2); m.w = Math.abs(x2 - x1); m.h = Math.abs(y2 - y1);
+}
+
+function endGesture(e){
+  const g = gesture;
+  gesture = null;
+  if (!g) return;
+  if (g.kind === 'text'){ startEdit(g.cell, null, g.start); return; }
+  if (g.kind === 'move' && !g.moved && g.editOnClick){ commit(); startEdit(g.cell, sel.mark); return; }
+  if (g.kind === 'draw'){
+    const m = g.mark, img = g.cell.img, tiny = dist(cssPoint(e), g.startCss) < 5 && (m.type !== 'pen' || m.pts.length < 4);
+    if (tiny && m.type === 'icon'){
+      m.w = 90; m.x = g.start[0] - 45; m.y = g.start[1] - 45;
+      sel = { img, mark: m };
+    } else if (tiny){
+      // a click, not a drag: drop the empty shape and pick whatever is under the mouse
+      img.marks.splice(img.marks.indexOf(m), 1);
+      const hit = markAt(g.cell, g.start, false);
+      sel = hit ? { img, mark: hit } : null;
+    } else sel = { img, mark: m };
+  }
+  commit();
+  refresh();
+}
+previewCanvas.addEventListener('pointerup', endGesture);
+previewCanvas.addEventListener('pointercancel', endGesture);
+
+function hover(p){
+  const h = sel && !editing && handleAt(p);
+  let c = tool === 'select' ? 'default' : tool === 'text' ? 'text' : 'crosshair';
+  if (h) c = { nw:'nwse-resize', se:'nwse-resize', ne:'nesw-resize', sw:'nesw-resize', n:'ns-resize', s:'ns-resize', e:'ew-resize', w:'ew-resize' }[h.id] || 'grab';
+  else {
+    const cell = cellAt(p);
+    if (cell){
+      const u = toUnits(cell, p);
+      if (tool === 'select' ? markAt(cell, u, true) : sel && sel.img === cell.img && hits(sel.mark, cell, u, false)) c = 'move';
+    }
+  }
+  previewCanvas.style.cursor = c;
+}
+
+previewCanvas.addEventListener('dblclick', e => {
+  if (tool !== 'select' || editing) return;
+  const p = cssPoint(e), cell = cellAt(p, 0);
+  if (!cell || focusId) return;
+  if (!markAt(cell, toUnits(cell, p), false)) openFocus(cell.img.id);
+});
+
+/* ---------------- typing on the picture ---------------- */
+const ta = $('textEdit');
+function startEdit(cell, mark, at){
+  const img = cell.img;
+  begin(img);
+  if (!mark){
+    mark = newMark('text', at);
+    mark.y = at[1] - mark.size * 0.88;              // the click lands on the middle of the first line
+    img.marks.push(mark);
+    editing = { img, mark, anchor: at[0], top: mark.y };
+  } else {
+    const b = textBox(mark, img);
+    editing = { img, mark, anchor: isRtl(mark.text) ? mark.x + b.w : mark.x, top: mark.y };
+  }
+  sel = { img, mark };
+  ta.value = mark.text;
+  ta.hidden = false;
+  placeEditor();
+  refresh();
+  ta.focus(); ta.select();
+}
+function placeEditor(){
+  const { img, mark: m, anchor, top } = editing, cell = cellOf(img);
+  if (!cell) return;
+  const b = textBox(m, img), s = cell.u * view.k, rtl = isRtl(m.text), slack = m.size * 0.3;
+  const x = rtl ? anchor - b.w - slack : anchor, [l, t] = toCss(cell, x, top);
+  Object.assign(ta.style, {
+    left: l + 'px', top: t + 'px', width: (b.w + slack) * s + 'px', height: b.h * s + 'px', padding: b.pad * s + 'px',
+    fontSize: m.size * s + 'px', direction: rtl ? 'rtl' : 'ltr',
+    color: m.plate ? contrastTo(m.color) : m.color, background: m.plate ? m.color : 'transparent', caretColor: m.plate ? contrastTo(m.color) : m.color,
+    textShadow: m.plate ? 'none' : `0 0 3px ${contrastTo(m.color)}, 0 0 3px ${contrastTo(m.color)}`,
+  });
+}
+function commitEdit(){
+  const ed = editing;
+  if (!ed) return;
+  editing = null;
+  ta.hidden = true;
+  const { img, mark: m } = ed;
+  m.text = m.text.trimEnd();
+  if (!m.text.trim()){ img.marks.splice(img.marks.indexOf(m), 1); sel = null; }
+  else {
+    const b = textBox(m, img);
+    m.x = isRtl(m.text) ? ed.anchor - b.w : ed.anchor;
+    m.y = ed.top;
+    if (b.w <= unitW(img)) m.x = clamp(m.x, 0, unitW(img) - b.w);
+    if (b.h <= unitH(img)) m.y = clamp(m.y, 0, unitH(img) - b.h);
+    sel = { img, mark: m };
+  }
+  commit();
+  refresh();
+}
+ta.addEventListener('input', () => { editing.mark.text = ta.value; placeEditor(); });
+ta.addEventListener('blur', () => commitEdit());
+ta.addEventListener('keydown', e => {
+  e.stopPropagation();
+  if (e.key === 'Escape' || (e.key === 'Enter' && !e.shiftKey && !e.isComposing)){ e.preventDefault(); commitEdit(); }
+});
+
+/* ---------------- property strip ---------------- */
+const SHOW = {   // which controls belong to which kind of mark
+  select: [], rect: ['gColor', 'gSw', 'gDash'], ellipse: ['gColor', 'gSw', 'gDash'], pen: ['gColor', 'gSw', 'gDash'],
+  arrow: ['gColor', 'gSw', 'gDash', 'gHeads'], text: ['gColor', 'gSize', 'gPlate'], icon: ['gColor', 'gSw', 'gPlate', 'gIcon'],
+};
+const INKS = [['#ff3b30','אדום'],['#ff9500','כתום'],['#ffd60a','צהוב'],['#34c759','ירוק'],['#2f8cff','כחול'],['#ff4fa3','ורוד'],['#ffffff','לבן'],['#000000','שחור']];
+$('inkBtns').innerHTML = INKS.map(([c, n]) => `<button class="sw" data-c="${c}" style="background:${c}" title="${n}" aria-label="${n}"></button>`).join('');
+$('iconPop').innerHTML = Object.entries(ICONS).map(([k, v]) => `<button data-v="${k}" title="${v[0]}" aria-label="${v[0]}">${svg(v[1])}</button>`).join('');
+
+function updateStrip(){
+  const m = sel?.mark, kind = m ? m.type : tool, cur = { ...ink, ...m };
+  for (const id of ['gColor', 'gSw', 'gSize', 'gDash', 'gHeads', 'gPlate', 'gIcon']) $(id).hidden = !SHOW[kind].includes(id);
+  $('gSel').hidden = !m || !!editing;
+  $('kind').textContent = kind === 'select' ? 'אין סימון נבחר' : TOOLS.find(t => t[0] === kind)[1];
+  $('inkBtns').querySelectorAll('.sw').forEach(b => b.classList.toggle('on', b.dataset.c === cur.color));
+  $('inkPick').value = cur.color;
+  $('inkSw').value = cur.sw; $('inkSwV').textContent = cur.sw;
+  $('inkSize').value = cur.size; $('inkSizeV').textContent = cur.size;
+  const seg = (id, v) => $(id).querySelectorAll('button').forEach(b => b.classList.toggle('on', b.dataset.v === String(v)));
+  seg('gDash', +cur.dash); seg('gPlate', +cur.plate); seg('gHeads', cur.heads); seg('iconPop', cur.icon);
+  $('curIcon').innerHTML = svg(ICONS[cur.icon][1]);
+  $('rail').querySelectorAll('button').forEach(b => { b.classList.toggle('on', b.dataset.t === tool); b.setAttribute('aria-pressed', b.dataset.t === tool); });
+  document.documentElement.style.setProperty('--ink', cur.color);
+  document.documentElement.style.setProperty('--ink-text', contrastTo(cur.color));
+  $('undoBtn').disabled = !history.past.length; $('redoBtn').disabled = !history.future.length;
+  $('hint').textContent = state.images.length ? TOOLS.find(t => t[0] === tool)[4] : '';
+  const f = focusImg();
+  $('focusBar').hidden = !f; $('clearBtn').hidden = !!f;
+  if (f){
+    $('focusPos').textContent = `${state.images.indexOf(f) + 1} מתוך ${state.images.length}`;
+    $('clearMarksBtn').disabled = !f.marks.length;
+  }
+}
+/* A change goes to the selected mark and becomes the default for the next one. */
+function setInk(key, value, done = true){
+  ink[key] = value;
+  if (sel && key in sel.mark){
+    begin(sel.img);
+    sel.mark[key] = value;
+    if (editing) placeEditor();
+    else if (done) commit();
+  }
+  updateStrip(); paint();
+}
+$('strip').addEventListener('mousedown', e => { if (editing && e.target.closest('button')) e.preventDefault(); });   // keep typing while changing colour
+$('inkBtns').addEventListener('click', e => { if (e.target.dataset.c) setInk('color', e.target.dataset.c); });
+for (const [id, key, conv] of [['inkPick', 'color', String], ['inkSw', 'sw', Number], ['inkSize', 'size', Number]]){
+  $(id).addEventListener('input', e => setInk(key, conv(e.target.value), false));
+  $(id).addEventListener('change', e => setInk(key, conv(e.target.value)));
+}
+const segClick = (id, key, conv) => $(id).addEventListener('click', e => { const b = e.target.closest('button'); if (b) setInk(key, conv(b.dataset.v)); });
+segClick('gDash', 'dash', v => v === '1'); segClick('gPlate', 'plate', v => v === '1'); segClick('gHeads', 'heads', String); segClick('iconPop', 'icon', String);
+$('iconPop').addEventListener('click', () => { $('iconPop').hidden = true; });
+$('gIcon').addEventListener('click', () => { $('iconPop').hidden = !$('iconPop').hidden; });
+
+function deleteSel(){
+  if (!sel) return;
+  begin(sel.img);
+  sel.img.marks.splice(sel.img.marks.indexOf(sel.mark), 1);
+  sel = null;
+  commit();
+}
+function duplicateSel(){
+  if (!sel) return;
+  begin(sel.img);
+  const m = structuredClone(sel.mark);
+  shift(m, 24, 24); keepInside(m, sel.img);
+  sel.img.marks.push(m);
+  sel = { img: sel.img, mark: m };
+  commit();
+}
+$('delBtn').addEventListener('click', deleteSel);
+$('dupBtn').addEventListener('click', duplicateSel);
+$('undoBtn').addEventListener('click', undo);
+$('redoBtn').addEventListener('click', redo);
+
+/* ---------------- one picture, large ---------------- */
+function openFocus(id){
+  if (editing) commitEdit();
+  focusId = id; sel = null;
+  render(); updateStrip(); markCurrent();
+}
+function stepFocus(d){
+  const i = state.images.indexOf(focusImg()), n = state.images.length;
+  openFocus(state.images[(i + d + n) % n].id);
+}
+$('backBtn').addEventListener('click', () => openFocus(0));
+$('nextBtn').addEventListener('click', () => stepFocus(1));
+$('prevBtn').addEventListener('click', () => stepFocus(-1));
+$('clearMarksBtn').addEventListener('click', () => { const f = focusImg(); begin(f); f.marks = []; sel = null; commit(); });
+
+/* ---------------- keyboard (by physical key, so it works in Hebrew too) ---------------- */
+window.addEventListener('keydown', e => {
+  if (e.target.matches('input:not([type=range]):not([type=color]), select, textarea') || gesture) return;
+  const cmd = e.ctrlKey || e.metaKey;
+  if (cmd){
+    if (e.code === 'KeyZ'){ e.preventDefault(); e.shiftKey ? redo() : undo(); }
+    else if (e.code === 'KeyY'){ e.preventDefault(); redo(); }
+    else if (e.code === 'KeyD' && sel){ e.preventDefault(); duplicateSel(); }
+    return;
+  }
+  if (e.altKey) return;
+  if (e.key === 'Escape'){
+    if (!$('iconPop').hidden) $('iconPop').hidden = true;
+    else if (sel){ sel = null; refresh(); }
+    else if (tool !== 'select') setTool('select');
+    else if (focusId) openFocus(0);
+    return;
+  }
+  if (e.target.type === 'range') return;
+  if ((e.key === 'Delete' || e.key === 'Backspace') && sel){ e.preventDefault(); deleteSel(); return; }
+  const dir = { ArrowLeft:[-1, 0], ArrowRight:[1, 0], ArrowUp:[0, -1], ArrowDown:[0, 1] }[e.key];
+  if (dir && sel){
+    e.preventDefault();
+    const n = e.shiftKey ? 20 : 3;
+    begin(sel.img); shift(sel.mark, dir[0] * n, dir[1] * n); keepInside(sel.mark, sel.img); commit();
+    return;
+  }
+  if (dir && dir[0] && focusId){ e.preventDefault(); stepFocus(-dir[0]); return; }
+  if ((e.code === 'BracketLeft' || e.code === 'BracketRight') && SHOW[sel ? sel.mark.type : tool].includes('gSw')){
+    const now = sel?.mark.sw ?? ink.sw;
+    setInk('sw', clamp(now + (e.code === 'BracketRight' ? 1 : -1), 1, 30));
+    return;
+  }
+  const t = TOOLS.find(t => t[2] === e.code);
+  if (t && !e.shiftKey) setTool(t[0]);
+});
 
 /* ---------------- export ---------------- */
 async function exportJPEG(){
   if (!state.images.length) return;
-  const busy = $('busy');
-  busy.textContent = 'מייצא…';
-  busy.style.display = 'block';
+  if (editing) commitEdit();
+  say('מייצא…');
   await new Promise(r => setTimeout(r, 30)); // let the UI show the message
   const off = document.createElement('canvas');
   off.width = state.canvasW; off.height = state.canvasH;
   const ctx = off.getContext('2d');
   ctx.imageSmoothingQuality = 'high';
-  draw(ctx, state.canvasW, state.canvasH);
+  for (const cell of drawBoard(ctx, state.canvasW, state.canvasH)) drawMarks(ctx, cell);
   off.toBlob(blob => {
+    if (!blob){ say('הייצוא נכשל. כדאי לבחור קנבס קטן יותר ולנסות שוב', 6000); return; }
     const d = new Date();
     const p = x => String(x).padStart(2, '0');
-    const name = `storyboard_${p(d.getDate())}.${p(d.getMonth() + 1)}.${d.getFullYear()}_${p(d.getHours())}-${p(d.getMinutes())}.jpg`;
     const a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
-    a.download = name;
+    a.download = `storyboard_${p(d.getDate())}.${p(d.getMonth() + 1)}.${d.getFullYear()}_${p(d.getHours())}-${p(d.getMinutes())}.jpg`;
     a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 5000);
-    busy.style.display = 'none';
+    unsaved = false;
+    say('הלוח יוצא ל־JPEG', 2500);
   }, 'image/jpeg', state.quality);
 }
 
 /* ---------------- side list ---------------- */
+let dragId = 0;
+function escapeHtml(s){ return s.replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m])); }
+function removeImage(img){
+  if (editing) commitEdit();
+  if (img.marks.length && !confirm('יש סימונים על התמונה הזאת. להסיר אותה יחד איתם?')) return;
+  const i = state.images.indexOf(img);
+  state.images.splice(i, 1);
+  forget(img);
+  if (sel?.img === img) sel = null;
+  if (focusId === img.id) focusId = state.images.length ? state.images[Math.min(i, state.images.length - 1)].id : 0;
+  renderList(); render(); updateStrip();
+}
+function forget(img){
+  history.past = history.past.filter(h => h.img !== img);
+  history.future = history.future.filter(h => h.img !== img);
+  img.bitmap.close?.();
+}
 function renderList(){
   const list = $('list');
-  list.innerHTML = '';
-  $('count').textContent = state.images.length + ' תמונות';
-  state.images.forEach((img, i) => {
+  list.innerHTML = state.images.length ? '' : '<p class="nolist">התמונות יופיעו כאן. גוררים אותן ברשימה כדי לשנות את הסדר.</p>';
+  $('clearBtn').disabled = !state.images.length;
+  for (const img of state.images){
     const el = document.createElement('div');
     el.className = 'item';
     el.draggable = true;
-    el.dataset.idx = i;
+    el.dataset.id = img.id;
     el.innerHTML = `
-      <span class="num">${i + 1}</span>
-      <img src="${img.thumbURL}" alt="">
+      <span class="num"></span>
+      <button class="thumb" title="פתיחה בגדול לסימון" aria-label="פתיחה בגדול לסימון" style="background-image:url(${img.thumbURL})"><span class="cnt"></span></button>
       <div class="meta">
-        <input class="nm" value="${escapeHtml(img.name)}" title="שם מותאם (מוצג במצב ״שם שלי״)">
+        <input class="nm" type="text" value="${escapeHtml(img.name)}" title="השם שיופיע מתחת לתמונה" aria-label="שם התמונה">
         <div class="fn" title="${escapeHtml(img.fileName)}">${escapeHtml(img.fileName)}</div>
       </div>
-      <button class="del" title="הסר">✕</button>`;
-    el.querySelector('.nm').addEventListener('input', e => { img.name = e.target.value; render(); });
-    el.querySelector('.nm').addEventListener('mousedown', e => e.stopPropagation());
-    el.querySelector('.nm').addEventListener('dragstart', e => e.preventDefault());
-    el.querySelector('.del').addEventListener('click', () => {
-      img.bitmap.close?.();
-      state.images.splice(i, 1);
-      renderList(); render();
+      <button class="btn quiet open" title="סימון על התמונה" aria-label="סימון על התמונה">${svg(UI.pencil)}</button>
+      <button class="btn quiet del" title="הסרה" aria-label="הסרה">${svg(UI.close)}</button>`;
+    const nm = el.querySelector('.nm');
+    nm.addEventListener('input', () => {
+      img.name = nm.value;
+      if (state.nameMode === 'file') $('nameSeg').querySelector('[data-v=custom]').click();   // a typed name should show on the board
+      else render();
     });
+    nm.addEventListener('focus', () => { el.draggable = false; });
+    nm.addEventListener('blur', () => { el.draggable = true; });
+    el.querySelector('.thumb').addEventListener('click', () => openFocus(img.id));
+    el.querySelector('.open').addEventListener('click', () => { openFocus(img.id); if (tool === 'select') setTool('rect'); });
+    el.querySelector('.del').addEventListener('click', () => removeImage(img));
     el.addEventListener('dragstart', e => {
-      dragIdx = i;
+      dragId = img.id;
       el.classList.add('dragging');
       e.dataTransfer.effectAllowed = 'move';
-      e.dataTransfer.setData('text/plain', String(i)); // required by some browsers
+      e.dataTransfer.setData('text/plain', String(img.id)); // required by some browsers
     });
-    el.addEventListener('dragend', () => { el.classList.remove('dragging'); dragIdx = -1; });
+    el.addEventListener('dragend', () => { el.classList.remove('dragging'); dragId = 0; });
     el.addEventListener('dragover', e => {
-      if (dragIdx < 0) return;
+      if (!dragId) return;
       e.preventDefault();
-      const r = el.getBoundingClientRect();
-      const after = e.clientY > r.top + r.height / 2;
-      let to = i + (after ? 1 : 0);
-      if (to === dragIdx || to === dragIdx + 1) return;
-      const [moved] = state.images.splice(dragIdx, 1);
-      if (to > dragIdx) to--;
-      state.images.splice(to, 0, moved);
-      dragIdx = to;
-      renderList(); render();
-      // keep dragging class on the moved element after re-render
-      const nd = list.querySelector(`[data-idx="${to}"]`);
-      if (nd) nd.classList.add('dragging');
+      if (dragId === img.id) return;
+      const r = el.getBoundingClientRect(), after = e.clientY > r.top + r.height / 2;
+      const from = state.images.findIndex(i => i.id === dragId), at = state.images.indexOf(img);
+      if (from === at + (after ? 1 : -1)) return;       // already there
+      const [moved] = state.images.splice(from, 1);
+      state.images.splice(state.images.indexOf(img) + (after ? 1 : 0), 0, moved);
+      el[after ? 'after' : 'before'](list.querySelector(`[data-id="${dragId}"]`));
+      updateCounts(); render(); updateStrip();
     });
     list.appendChild(el);
+  }
+  updateCounts(); markCurrent();
+}
+function updateCounts(){
+  const n = state.images.length;
+  $('count').textContent = n ? `תמונות (${n})` : 'תמונות';
+  state.images.forEach((img, i) => {
+    const el = $('list').querySelector(`[data-id="${img.id}"]`);
+    if (!el) return;
+    el.querySelector('.num').textContent = i + 1;
+    const c = el.querySelector('.cnt');
+    c.textContent = img.marks.length; c.hidden = !img.marks.length; c.title = 'מספר הסימונים';
   });
 }
-let dragIdx = -1;
-function escapeHtml(s){ return s.replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m])); }
+function markCurrent(){
+  $('list').querySelectorAll('.item').forEach(el => el.classList.toggle('current', +el.dataset.id === focusId));
+  $('list').querySelector('.current')?.scrollIntoView({ block: 'nearest' });
+}
 
 /* ---------------- wiring ---------------- */
 $('addBtn').addEventListener('click', () => $('fileInput').click());
-$('fileInput').addEventListener('change', e => { addFiles(e.target.files); e.target.value = ''; });
+$('empty').addEventListener('click', () => $('fileInput').click());
+$('fileInput').addEventListener('change', e => { addFiles([...e.target.files]); e.target.value = ''; });
 $('exportBtn').addEventListener('click', exportJPEG);
 $('clearBtn').addEventListener('click', () => {
-  if (!state.images.length) return;
-  if (!confirm('לנקות את כל התמונות?')) return;
-  state.images.forEach(i => i.bitmap.close?.());
-  state.images = [];
-  renderList(); render();
+  if (!state.images.length || !confirm('לנקות את כל התמונות והסימונים?')) return;
+  if (editing) commitEdit();
+  const all = state.images;
+  state.images = []; sel = null; focusId = 0; unsaved = false;
+  all.forEach(forget);
+  renderList(); render(); updateStrip();
 });
+$('themeBtn').addEventListener('click', () => {
+  const light = document.documentElement.dataset.theme !== 'light';
+  if (light) document.documentElement.dataset.theme = 'light'; else delete document.documentElement.dataset.theme;
+  try { localStorage.setItem('storyboard-theme', light ? 'light' : 'dark'); } catch(e){}
+});
+document.querySelectorAll('.tabs button').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('.tabs button').forEach(x => {
+    x.classList.toggle('on', x === b); x.setAttribute('aria-selected', x === b);
+    $(x.dataset.pane).hidden = x !== b;
+  });
+}));
+
+/* Board settings change the whole board, so show it instead of the single picture. */
+function boardChanged(){
+  if (focusId) openFocus(0); else render();
+  showUsed();
+}
+function showUsed(){   // font and size only for text that is on the board
+  const used = { title: state.title.trim(), subtitle: state.subtitle.trim(), name: state.nameMode !== 'none', num: state.numMode !== 'none' };
+  document.querySelectorAll('[data-for]').forEach(el => { el.hidden = !used[el.dataset.for]; });
+}
 
 $('canvasPreset').addEventListener('change', e => {
   const v = e.target.value;
-  $('customSize').style.display = v === 'custom' ? 'flex' : 'none';
+  $('customSize').hidden = v !== 'custom';
   if (v !== 'custom'){
     const [w, h] = v.split('x').map(Number);
     state.canvasW = w; state.canvasH = h;
     $('cw').value = w; $('ch').value = h;
-    render();
+    boardChanged();
   }
 });
 for (const id of ['cw', 'ch']){
   $(id).addEventListener('input', () => {
     const w = +$('cw').value, h = +$('ch').value;
-    if (w >= 200 && h >= 200 && w <= 16000 && h <= 16000){
-      state.canvasW = w; state.canvasH = h; render();
-    }
+    if (w >= 200 && h >= 200 && w <= 16000 && h <= 16000){ state.canvasW = w; state.canvasH = h; boardChanged(); }
   });
 }
-
 function segWire(id, key){
-  const seg = $(id);
-  seg.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
-    seg.querySelectorAll('button').forEach(x => x.classList.remove('on'));
-    b.classList.add('on');
+  const btns = $(id).querySelectorAll('button');
+  btns.forEach(b => b.addEventListener('click', () => {
+    btns.forEach(x => x.classList.toggle('on', x === b));
     state[key] = b.dataset.v;
-    render();
+    boardChanged();
   }));
 }
 segWire('nameSeg', 'nameMode');
 segWire('numSeg', 'numMode');
 
+/* Sans fonts first; the serif ones stay available for the exported board only. */
 const fontOptions = [
-  ['Segoe UI', 'Segoe UI'], ['Arial', 'Arial'], ['David', 'David'],
-  ['Narkisim', 'נרקיסים'], ['FrankRuehl', 'פרנק־ריהל'],
-  ['Times New Roman', 'Times New Roman'], ['Tahoma', 'Tahoma'],
-  ['Courier New', 'Courier New']
+  ['Segoe UI', 'Segoe UI'], ['Arial', 'Arial'], ['Tahoma', 'Tahoma'],
+  ['David', 'David'], ['Narkisim', 'נרקיסים'], ['FrankRuehl', 'פרנק־ריהל'],
+  ['Times New Roman', 'Times New Roman'], ['Courier New', 'Courier New']
 ];
-document.querySelectorAll('.font-select').forEach(select => {
-  fontOptions.forEach(([value, label]) => {
-    const option = document.createElement('option');
-    option.value = value; option.textContent = label;
-    option.style.fontFamily = value;
-    select.appendChild(option);
-  });
-});
+document.querySelectorAll('.font-select').forEach(select => fontOptions.forEach(([value, label]) => select.add(new Option(label, value))));
 
-function wireText(id, key){
-  $(id).addEventListener('input', e => { state[key] = e.target.value; render(); });
-}
-function wireFont(id, key){
-  $(id).value = state[key];
-  $(id).addEventListener('change', e => { state[key] = e.target.value; render(); });
-}
-function wireSize(id, key){
-  $(id).addEventListener('input', e => {
-    const value = Number(e.target.value);
-    if (Number.isFinite(value) && value > 0){ state[key] = value; render(); }
-  });
-}
-wireText('titleText', 'title');
-wireText('subtitleText', 'subtitle');
-wireFont('titleFont', 'titleFont');
-wireFont('subtitleFont', 'subtitleFont');
-wireFont('nameFont', 'nameFont');
-wireFont('numFont', 'numFont');
-wireSize('titleSize', 'titleSize');
-wireSize('subtitleSize', 'subtitleSize');
-wireSize('nameSize', 'nameSize');
-wireSize('numSize', 'numSize');
+for (const key of ['title', 'subtitle'])
+  $(key + 'Text').addEventListener('input', e => { state[key] = e.target.value; boardChanged(); });
+for (const key of ['titleFont', 'subtitleFont', 'nameFont', 'numFont'])
+  $(key).addEventListener('change', e => { state[key] = e.target.value; boardChanged(); });
+for (const key of ['titleSize', 'subtitleSize', 'nameSize', 'numSize'])
+  $(key).addEventListener('input', e => { const v = Number(e.target.value); if (v > 0){ state[key] = v; boardChanged(); } });
 
-$('colsSel').addEventListener('change', e => { state.cols = +e.target.value; render(); });
+$('colsSel').addEventListener('change', e => { state.cols = +e.target.value; boardChanged(); });
 $('importRes').addEventListener('change', e => { state.importMax = +e.target.value; });
-
 const bgBtns = $('bgBtns');
-bgBtns.querySelectorAll('.sw').forEach(b => b.addEventListener('click', () => {
-  bgBtns.querySelectorAll('.sw').forEach(x => x.classList.remove('on'));
-  b.classList.add('on');
-  state.bg = b.dataset.c;
-  $('bgPick').value = b.dataset.c;
-  render();
-}));
-$('bgPick').addEventListener('input', e => {
-  bgBtns.querySelectorAll('.sw').forEach(x => x.classList.remove('on'));
-  state.bg = e.target.value;
-  render();
-});
-
-$('spacing').addEventListener('input', e => { state.spacing = +e.target.value; $('spacingVal').textContent = e.target.value; render(); });
+const setBg = c => {
+  state.bg = c; $('bgPick').value = c;
+  bgBtns.querySelectorAll('.sw').forEach(b => b.classList.toggle('on', b.dataset.c === c));
+  boardChanged();
+};
+bgBtns.querySelectorAll('.sw').forEach(b => b.addEventListener('click', () => setBg(b.dataset.c)));
+$('bgPick').addEventListener('input', e => setBg(e.target.value));
+$('spacing').addEventListener('input', e => { state.spacing = +e.target.value; $('spacingVal').textContent = e.target.value; boardChanged(); });
 $('quality').addEventListener('input', e => { state.quality = e.target.value / 100; $('qVal').textContent = e.target.value; });
 
 /* drag & drop anywhere */
 let dragDepth = 0;
 window.addEventListener('dragenter', e => {
-  if (dragIdx >= 0) return; // internal reorder, not a file drop
-  if (![...e.dataTransfer.types].includes('Files')) return;
+  if (dragId || ![...e.dataTransfer.types].includes('Files')) return;   // reordering the list is not a file drop
   dragDepth++;
   document.body.classList.add('dragover');
 });
 window.addEventListener('dragleave', () => {
-  if (dragIdx >= 0) return;
+  if (dragId) return;
   if (--dragDepth <= 0){ dragDepth = 0; document.body.classList.remove('dragover'); }
 });
 window.addEventListener('dragover', e => e.preventDefault());
@@ -734,8 +1567,7 @@ window.addEventListener('drop', e => {
   e.preventDefault();
   dragDepth = 0;
   document.body.classList.remove('dragover');
-  if (dragIdx >= 0) return;
-  if (e.dataTransfer.files.length) addFiles(e.dataTransfer.files);
+  if (!dragId && e.dataTransfer.files.length) addFiles(e.dataTransfer.files);
 });
 
 /* paste */
@@ -744,8 +1576,11 @@ window.addEventListener('paste', e => {
   if (files.length) addFiles(files);
 });
 
-window.addEventListener('resize', render);
-render();
+/* marks are not saved anywhere, so warn before the page closes */
+window.addEventListener('beforeunload', e => { if (unsaved && state.images.some(i => i.marks.length)) e.preventDefault(); });
+
+new ResizeObserver(() => render()).observe($('stage'));
+renderList(); showUsed(); setTool('select'); render();
 </script>
 <script>
 /* Tool cards open in a new tab. "Back" then closes this tab, so the visitor is back on the site tab
