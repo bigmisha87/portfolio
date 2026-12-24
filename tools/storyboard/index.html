@@ -322,11 +322,19 @@
             <label class="f"><span>גופן</span><select id="titleFont" class="font-select"></select></label>
             <label class="f"><span>גודל</span><input type="number" id="titleSize" min="20" max="500" value="160"></label>
           </div>
+          <div class="f" data-for="title"><span>כשהטקסט ארוך מהשורה</span>
+            <div class="seg" id="titleWrapSeg"><button data-v="wrap" class="on">שבירת שורות</button><button data-v="one">שורה אחת</button></div>
+          </div>
+          <label class="f" data-for="title"><span>רוחב שורה מרבי <output id="titleMaxVal">100%</output></span><input type="range" id="titleMax" min="20" max="100" value="100"></label>
           <label class="f"><span>כותרת משנה</span><input type="text" id="subtitleText" placeholder="בלי כותרת משנה"></label>
           <div class="two" data-for="subtitle">
             <label class="f"><span>גופן</span><select id="subtitleFont" class="font-select"></select></label>
             <label class="f"><span>גודל</span><input type="number" id="subtitleSize" min="12" max="350" value="82"></label>
           </div>
+          <div class="f" data-for="subtitle"><span>כשהטקסט ארוך מהשורה</span>
+            <div class="seg" id="subtitleWrapSeg"><button data-v="wrap" class="on">שבירת שורות</button><button data-v="one">שורה אחת</button></div>
+          </div>
+          <label class="f" data-for="subtitle"><span>רוחב שורה מרבי <output id="subtitleMaxVal">100%</output></span><input type="range" id="subtitleMax" min="20" max="100" value="100"></label>
         </fieldset>
 
         <fieldset>
@@ -396,6 +404,8 @@ const state = {
   titleFont: 'Segoe UI', subtitleFont: 'Segoe UI',
   nameFont: 'Segoe UI', numFont: 'Segoe UI',
   titleSize: 160, subtitleSize: 82,
+  titleWrap: 'wrap', subtitleWrap: 'wrap',   // wrap | one
+  titleMax: 100, subtitleMax: 100,           // longest line, % of the board width
   nameSize: 54, numSize: 54,
   quality: 0.9,
   importMax: 4096,
@@ -543,9 +553,21 @@ function computeLayout(W, H){
     state.nameMode !== 'none' ? namePx : 0,
     state.numMode !== 'none' ? numPx : 0
   ) * 1.65) : 0;
+  // headings may take up to 60% of the board, so the pictures always keep some room
+  const heads = [];
   let headerH = 0;
-  if (state.title.trim()) headerH += Math.round(titlePx * 1.25);
-  if (state.subtitle.trim()) headerH += Math.round(subtitlePx * 1.35);
+  for (const [key, px, last] of [['title', titlePx, 1.25], ['subtitle', subtitlePx, 1.35]]){
+    const text = state[key].trim();
+    if (!text) continue;
+    const pitch = Math.round(px * 1.18), lastH = Math.round(px * last);
+    const maxLines = state[key + 'Wrap'] === 'wrap' ? Math.max(1, Math.floor((H * 0.6 - headerH - lastH) / pitch) + 1) : 1;
+    const maxW = (W - s * 2) * state[key + 'Max'] / 100;
+    const font = fontSpec(px, state[key + 'Font']);
+    measureCtx.font = font;
+    const lines = wrapLines(measureCtx, text, maxW, maxLines);
+    heads.push({ key, font, pitch, maxW, lines, h: (lines.length - 1) * pitch + lastH });
+    headerH += heads[heads.length - 1].h;
+  }
   if (headerH) headerH += Math.max(s, Math.round(18 * sizeScale));
   const gridH = H - headerH;
 
@@ -565,7 +587,7 @@ function computeLayout(W, H){
     if (!best || score > best.score) best = { c, rows, cellW, cellH, score };
   }
   if (!best) return null;
-  return { ...best, s, labelH, namePx, numPx, titlePx, subtitlePx, headerH };
+  return { ...best, s, labelH, namePx, numPx, heads, headerH };
 }
 
 function fontSpec(size, family){
@@ -579,6 +601,26 @@ function fitText(ctx, text, maxWidth){
   return result.length ? result + '…' : '';
 }
 
+/* Fills each line up to maxWidth. A single word that is too long is split;
+   text beyond maxLines ends with an ellipsis. */
+function wrapLines(ctx, text, maxWidth, maxLines){
+  if (maxLines === 1) return [fitText(ctx, text, maxWidth)];
+  const fits = t => ctx.measureText(t).width <= maxWidth, words = text.split(/\s+/), lines = [];
+  let line = '';
+  while (words.length){
+    const word = words[0], next = line ? line + ' ' + word : word;
+    if (fits(next)){ line = next; words.shift(); continue; }
+    if (lines.length === maxLines - 1){ lines.push(fitText(ctx, (line ? line + ' ' : '') + words.join(' '), maxWidth)); return lines; }
+    if (line){ lines.push(line); line = ''; continue; }
+    let cut = word.length - 1;
+    while (cut > 1 && !fits(word.slice(0, cut))) cut--;
+    if (cut < 1){ line = word; words.shift(); continue; }
+    lines.push(word.slice(0, cut)); words[0] = word.slice(cut);
+  }
+  if (line) lines.push(line);
+  return lines;
+}
+
 function drawHeading(ctx, W, L){
   if (!L.headerH) return;
   let y = Math.max(L.s, Math.round(10 * Math.min(W, state.canvasH) / 2160));
@@ -586,17 +628,13 @@ function drawHeading(ctx, W, L){
   ctx.textAlign = 'center';
   ctx.textBaseline = 'top';
   ctx.direction = 'rtl';
-  if (state.title.trim()){
-    ctx.font = fontSpec(L.titlePx, state.titleFont);
-    ctx.fillText(fitText(ctx, state.title.trim(), W - L.s * 2), W / 2, y, W - L.s * 2);
-    y += Math.round(L.titlePx * 1.25);
+  for (const head of L.heads){
+    ctx.font = head.font;
+    ctx.globalAlpha = head.key === 'subtitle' ? 0.82 : 1;
+    head.lines.forEach((line, i) => ctx.fillText(line, W / 2, y + i * head.pitch, head.maxW));
+    y += head.h;
   }
-  if (state.subtitle.trim()){
-    ctx.font = fontSpec(L.subtitlePx, state.subtitleFont);
-    ctx.globalAlpha = 0.82;
-    ctx.fillText(fitText(ctx, state.subtitle.trim(), W - L.s * 2), W / 2, y, W - L.s * 2);
-    ctx.globalAlpha = 1;
-  }
+  ctx.globalAlpha = 1;
 }
 
 function luminance(hex){
@@ -1522,6 +1560,10 @@ function segWire(id, key){
 }
 segWire('nameSeg', 'nameMode');
 segWire('numSeg', 'numMode');
+segWire('titleWrapSeg', 'titleWrap');
+segWire('subtitleWrapSeg', 'subtitleWrap');
+for (const key of ['titleMax', 'subtitleMax'])
+  $(key).addEventListener('input', e => { state[key] = +e.target.value; $(key + 'Val').textContent = e.target.value + '%'; boardChanged(); });
 
 /* Sans fonts first; the serif ones stay available for the exported board only. */
 const fontOptions = [
