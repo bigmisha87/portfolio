@@ -105,3 +105,6 @@
   }
   if (doc.readyState === "loading") doc.addEventListener("DOMContentLoaded", adopt); else adopt();
 })();
+
+/* Misha's private visit counter (assets/js/pulse.js), loaded from here so every page gets it. */
+(function () { var me = document.currentScript; if (!me || /[?&]preview\b/.test(location.search)) return; var s = document.createElement("script"); s.src = new URL("pulse.js?v=1", me.src).href; s.async = true; document.head.appendChild(s); })();

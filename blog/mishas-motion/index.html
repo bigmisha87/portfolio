@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>מ־PDF לסרטון · אנימציה עם Claude והסקיל שלי</title>
-<meta name="description" content="מדריך למתחילים: נותנים ל־Claude קובץ PDF של עיצוב, והוא מפרק אותו לשכבות, מציע סיפור, בונה סטוריבורד ומנפיש. כולל הסקיל להורדה וקובץ PDF לתרגול.">
+<meta name="description" content="מדריך למתחילים: נותנים ל־Claude קובץ PDF של עיצוב, והוא מפרק אותו לשכבות, מציע סיפור, בונה סטוריבורד ומנפיש. כולל קישור לסקיל וקובץ PDF לתרגול.">
 <meta property="og:title" content="מ־PDF לסרטון · אנימציה עם Claude והסקיל שלי">
-<meta property="og:description" content="היום אתם יכולים לעשות אנימציות לבד. הסקיל שלי להורדה, קובץ לתרגול, וכל הדרך צעד אחרי צעד.">
+<meta property="og:description" content="היום אתם יכולים לעשות אנימציות לבד. הסקיל שלי, קובץ לתרגול, וכל הדרך צעד אחרי צעד.">
 <meta property="og:image" content="https://www.misha.co.il/blog/mishas-motion/img/hero.jpg">
 <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
 <script>try { if (localStorage.getItem('theme') === 'light') document.documentElement.setAttribute('data-theme', 'light'); } catch (e) {}</script>
@@ -131,22 +131,22 @@ footer { padding-block: 40px 70px; border-top: 1px solid var(--line); color: var
 <link rel="stylesheet" href="../../assets/css/blog-nav.css?v=7">
 </head>
 <body>
-<script src="../../assets/js/blog-nav.js?v=3"></script>
+<script src="../../assets/js/blog-nav.js?v=4"></script>
 <div class="wrap">
 
 <header class="hero">
   <div class="eyebrow">מדריך למתחילים · AI · 07.11.2026</div>
   <h1 class="title">מ־PDF לסרטון, <span class="o">עם Claude</span><svg class="spark" viewBox="0 0 100 100" aria-hidden="true"><g stroke="currentColor" stroke-width="10" stroke-linecap="round" style="color:var(--orange)"><line x1="50" y1="50" x2="94" y2="56"/><line x1="50" y1="50" x2="78" y2="78"/><line x1="50" y1="50" x2="56" y2="94"/><line x1="50" y1="50" x2="22" y2="80"/><line x1="50" y1="50" x2="6" y2="56"/><line x1="50" y1="50" x2="20" y2="22"/><line x1="50" y1="50" x2="44" y2="6"/><line x1="50" y1="50" x2="80" y2="20"/></g></svg></h1>
-  <p class="lead prose">היום אתם יכולים לעשות אנימציות לבד. נותנים ל־Claude את הסקיל שלי, זורקים לו קובץ PDF של עיצוב, והוא מפרק אותו לשכבות, מציע סיפור, בונה סטוריבורד שאתם מאשרים, ומנפיש. בסרטון למטה רואים את כל הדרך. מתחתיו: הסקיל להורדה, קובץ לתרגול, וכל השלבים.</p>
+  <p class="lead prose">היום אתם יכולים לעשות אנימציות לבד. נותנים ל־Claude את הסקיל שלי, זורקים לו קובץ PDF של עיצוב, והוא מפרק אותו לשכבות, מציע סיפור, בונה סטוריבורד שאתם מאשרים, ומנפיש. בסרטון למטה רואים את כל הדרך. מתחתיו: קישור לסקיל, קובץ לתרגול, וכל השלבים.</p>
   <div class="player"><video controls preload="metadata" playsinline poster="img/hero.jpg" src="media/explainer.mp4"></video></div>
   <div class="meta"><span>הסרטון נעשה כולו ב־Claude, עם הסקיל</span><span class="ltr">mishas-motion</span><span>· קריינות בקול שלי (ElevenLabs)</span></div>
 
   <div class="cards" id="get">
-    <a class="card" href="downloads/mishas-motion.skill" download>
-      <b>הסקיל להורדה</b>
+    <a class="card" href="../claude-skills/index.html#mishas-motion">
+      <b>הסקיל</b>
       <span class="muted">הקובץ שנותנים ל־Claude. בפנים: הטעם שלי, רשימת בדיקות, הסטוריבורד ועבודה מ־PDF.</span>
-      <span class="file">mishas-motion.skill · 18 KB</span>
-      <span class="go">הורדה</span>
+      <span class="file">mishas-motion.skill</span>
+      <span class="go">לספריית הסקילים</span>
     </a>
     <a class="card" href="downloads/nirlat_event.pdf" download>
       <b>קובץ PDF לתרגול</b>
@@ -154,11 +154,10 @@ footer { padding-block: 40px 70px; border-top: 1px solid var(--line); color: var
       <span class="file">nirlat_event.pdf · 38 KB</span>
       <span class="go">הורדה</span>
     </a>
-    <a class="card alt" href="downloads/README.he.md" download>
+    <a class="card alt" href="../claude-skills/index.html#install">
       <b>הוראות התקנה</b>
-      <span class="muted">אותו הסבר שנמצא בתוך הסקיל, בעברית, לקריאה לפני ההתקנה.</span>
-      <span class="file">README.he.md</span>
-      <span class="go">הורדה</span>
+      <span class="muted">באפליקציה, באתר או ב־Claude Code. ההסבר נמצא גם בתוך הסקיל עצמו.</span>
+      <span class="go">לקריאה</span>
     </a>
   </div>
 
@@ -174,7 +173,7 @@ footer { padding-block: 40px 70px; border-top: 1px solid var(--line); color: var
   <p class="prose muted">לא צריך לדעת לתכנת. Claude כותב את הקוד, מתקין את הכלים ומרנדר. אתם נותנים קובץ, בוחרים, ומעירים.</p>
   <ul class="needs">
     <li><span class="tag must">חובה</span><b>מנוי Claude</b><span class="muted">Pro או Max. עובדים ב־Claude Code, בתוך אפליקציית Claude למחשב (הלשונית Code).</span></li>
-    <li><span class="tag must">חובה</span><b>הסקיל שלי</b><span class="muted">הקובץ <span class="ltr">mishas-motion.skill</span> מלמעלה.</span></li>
+    <li><span class="tag must">חובה</span><b>הסקיל שלי</b><span class="muted">הקובץ <span class="ltr">mishas-motion.skill</span>, מ<a href="../claude-skills/index.html#mishas-motion">ספריית הסקילים</a>.</span></li>
     <li><span class="tag must">חובה</span><b>קובץ עיצוב</b><span class="muted">PDF אחד מספיק. לא צריך קובץ InDesign ולא קבצי פונטים: Claude מוציא מה־PDF את הצורות, הטקסט והפונטים.</span></li>
     <li><span class="tag">לא חובה</span><b>מנוי ElevenLabs</b><span class="muted">בשביל מוזיקה וקריינות. מחברים אותו ל־Claude כחיבור (Connector) בהגדרות.</span></li>
   </ul>
@@ -278,7 +277,7 @@ footer { padding-block: 40px 70px; border-top: 1px solid var(--line); color: var
 <section id="updates" class="stack">
   <div class="eyebrow">06 · כשאני מעדכן</div>
   <h2>עדכונים לסקיל</h2>
-  <p class="prose">אני ממשיך לשפר את הסקיל. כשתצא גרסה חדשה, היא תעלה לכאן. לא צריך להחליף את מה שלימדתם: מורידים את הגרסה החדשה, נותנים אותה ל־Claude, ושואלים מה שווה לקחת ממנה.</p>
+  <p class="prose">אני ממשיך לשפר את הסקיל. כל גרסה חדשה עולה ל<a href="../claude-skills/index.html#mishas-motion">ספריית הסקילים</a>. לא צריך להחליף את מה שלימדתם: מורידים את הגרסה החדשה, נותנים אותה ל־Claude, ושואלים מה שווה לקחת ממנה.</p>
   <div class="prompt"><div class="who">אתם</div><p>קיבלתי גרסה חדשה של הסקיל mishas-motion. מה חדש ומועיל לי פה? אל תמחק כללים שלימדתי אותך.</p><button class="copy" type="button">העתקה</button></div>
   <figure style="margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)"><img src="img/updates.jpg" alt="קובץ SKILL חדש נכנס, ו־Claude עונה מה שווה לקחת" loading="lazy" width="1600" height="900"></figure>
 </section>
@@ -317,9 +316,9 @@ footer { padding-block: 40px 70px; border-top: 1px solid var(--line); color: var
   <div class="eyebrow">09 · הכל במקום אחד</div>
   <h2>הורדות</h2>
   <div class="cards">
-    <a class="card" href="downloads/mishas-motion.skill" download><b>הסקיל</b><span class="file">mishas-motion.skill</span><span class="go">הורדה</span></a>
+    <a class="card" href="../claude-skills/index.html#mishas-motion"><b>הסקיל</b><span class="file">mishas-motion.skill</span><span class="go">לספריית הסקילים</span></a>
     <a class="card" href="downloads/nirlat_event.pdf" download><b>PDF לתרגול</b><span class="file">nirlat_event.pdf</span><span class="go">הורדה</span></a>
-    <a class="card alt" href="downloads/README.he.md" download><b>הוראות התקנה</b><span class="file">README.he.md</span><span class="go">הורדה</span></a>
+    <a class="card alt" href="../claude-skills/index.html#install"><b>הוראות התקנה</b><span class="go">לקריאה</span></a>
     <a class="card alt" href="media/explainer.mp4" download><b>סרטון ההסבר</b><span class="file">explainer.mp4 · Full HD</span><span class="go">הורדה</span></a>
   </div>
 </section>

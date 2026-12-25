@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ספריית הסקילים שלי ל־Claude | מישה קרץ'</title>
+<meta name="description" content="כל הסקילים ל־Claude במקום אחד: חמישה שכתבתי, להורדה חינם, ועוד 20 של יוצרים אחרים. על כל אחד: מה הוא עושה ומה הסיפור שלו.">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="he_IL">
+<meta property="og:title" content="ספריית הסקילים שלי ל־Claude">
+<meta property="og:description" content="חמישה סקילים שכתבתי, להורדה חינם, ועוד 20 של אחרים. מה כל אחד עושה, ומה הסיפור שלו.">
+<meta property="og:image" content="https://www.misha.co.il/media/blog/covers/claude-skills.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://www.misha.co.il/blog/claude-skills/">
+<script>try { if (localStorage.getItem('theme') === 'light') document.documentElement.setAttribute('data-theme', 'light'); } catch (e) {}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karantina:wght@700&family=IBM+Plex+Sans+Hebrew:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="page.css?v=8">
+<link rel="stylesheet" href="../../assets/css/blog-nav.css?v=7">
+</head>
+<body>
+<script src="../../assets/js/blog-nav.js?v=4"></script>
+
+<main class="wrap" id="main">
+
+  <header class="hero">
+    <h1>ספריית הסקילים</h1>
+    <div class="hero__text">
+      <p class="lead">סקיל הוא תיקייה קטנה עם הוראות, ש־<bdi>Claude</bdi> קורא לפני שהוא מתחיל לעבוד. במקום להסביר לו את הטעם שלכם בכל שיחה מחדש, כותבים אותו פעם אחת.</p>
+      <p>אלה הסקילים שאני שומר: <span id="count-mine">חמישה</span> שכתבתי, להורדה חינם, ועוד <span id="count-other">20</span> של אחרים, רובם עם קישור למקור. על כל אחד: מה הוא עושה, ומה הסיפור שלו.</p>
+      <p class="muted">הספרייה מתעדכנת. עדכון אחרון: <span class="num" id="updated"></span></p>
+    </div>
+  </header>
+
+  <nav class="drawer" id="drawer" aria-label="כל הסקילים"></nav>
+
+  <!-- wide screens: stays at the side all the way down. Narrow: a strip at the top that opens the same list -->
+  <nav class="side" id="side" aria-label="ניווט בספרייה"></nav>
+
+  <section class="block" id="how">
+    <div class="block__head"><h2>איך סקיל עובד</h2></div>
+    <div class="how">
+      <figure class="folder">
+        <p class="folder__tab" dir="ltr">mishas-motion</p>
+        <ul class="folder__files">
+          <li class="is-main"><span data-ico="file-text"></span><div><b dir="ltr">SKILL.md</b><p>ההוראות. <bdi>Claude</bdi> פותח אותן כשהמשימה מתאימה.</p></div></li>
+          <li><span data-ico="star"></span><div><b dir="ltr">MOTION.md</b><p>הטעם שלי: כל הכללים שהצטברו מהערות על סרטים.</p></div></li>
+          <li><span data-ico="folder-open"></span><div><b dir="ltr">references</b><p>הפרטים: סטוריבורד, בימוי, רשימת בדיקות. נקראים רק כשצריך.</p></div></li>
+        </ul>
+        <figcaption>מה יש בתוך תיקייה אמיתית, אחת משלי.</figcaption>
+      </figure>
+      <div class="versus">
+        <figure>
+          <h3><span data-ico="repeat"></span>בלי סקיל</h3>
+          <ul class="chats" aria-hidden="true"><li><i class="say say--long"></i><i class="say"></i><i class="say say--back"></i></li><li><i class="say say--long"></i><i class="say"></i><i class="say say--back"></i></li><li><i class="say say--long"></i><i class="say"></i><i class="say say--back"></i></li><li><i class="say say--long"></i><i class="say"></i><i class="say say--back"></i></li></ul>
+          <figcaption>בכל שיחה מסבירים הכל מחדש.</figcaption>
+        </figure>
+        <figure>
+          <h3><span data-logo="claude"></span>עם סקיל</h3>
+          <div class="once" aria-hidden="true"><div class="once__file"><i class="say say--long"></i></div>
+          <ul class="chats"><li><i class="say"></i><i class="say say--back"></i></li><li><i class="say"></i><i class="say say--back"></i></li><li><i class="say"></i><i class="say say--back"></i></li><li><i class="say"></i><i class="say say--back"></i></li></ul></div>
+          <figcaption>מסבירים פעם אחת, בתוך התיקייה. בכל שיחה נשארת רק הבקשה.</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="how">
+    <figure class="shelf">
+      <h3>מה יש בספרייה</h3>
+      <ul id="shelf"></ul>
+      <figcaption>כל תיקייה קטנה היא סקיל אחד. הבהירות שלי, להורדה.</figcaption>
+    </figure>
+    <div class="wall">
+      <h3>הכלים שהם עובדים איתם</h3>
+      <ul id="wall"></ul>
+    </div>
+    </div>
+  </section>
+
+  <div id="library"></div>
+  <noscript><p>כדי לראות את רשימת הסקילים צריך להפעיל <bdi>JavaScript</bdi> בדפדפן.</p></noscript>
+
+  <section class="block" id="install">
+    <div class="block__head"><h2>איך מתקינים</h2></div>
+    <ol class="flow flow--big">
+      <li><span data-ico="download"></span><span>מורידים את הקובץ</span></li>
+      <li><span data-ico="upload"></span><span>מעלים ל־<bdi>Claude</bdi></span></li>
+      <li><span data-ico="message-square"></span><span>פותחים שיחה חדשה</span></li>
+      <li><span data-ico="puzzle"></span><span>הסקיל נטען לבד כשצריך</span></li>
+    </ol>
+    <div class="ways">
+      <div>
+        <h3><span data-logo="claude"></span>באפליקציה או באתר</h3>
+        <p>מורידים את הקובץ. ב־<bdi>Claude</bdi> נכנסים להגדרות, משם ליכולות <bdi>(Capabilities)</bdi>, ובוחרים העלאת סקיל. מעלים את הקובץ כמו שהוא, בלי לפתוח אותו.</p>
+      </div>
+      <div>
+        <h3><span data-ico="terminal"></span><span>ב־<bdi>Claude Code</bdi></span></h3>
+        <p>קובץ <bdi dir="ltr">.skill</bdi> הוא קובץ זיפ. פותחים אותו ומעתיקים את התיקייה שבפנים אל:</p>
+        <p><code dir="ltr">~/.claude/skills/</code></p>
+        <p>ב־<bdi>Windows</bdi>, כש־<bdi>YOUR-NAME</bdi> הוא שם המשתמש שלכם במחשב:</p>
+        <p><code dir="ltr">C:\Users\YOUR-NAME\.claude\skills\</code></p>
+      </div>
+      <div>
+        <h3><span data-ico="mouse-pointer-click"></span>הדרך העצלה</h3>
+        <p>גוררים את הקובץ לשיחה וכותבים: "תתקין לי את הסקיל הזה". פותחים שיחה חדשה, והוא נטען לבד כשצריך אותו.</p>
+      </div>
+    </div>
+    <div class="care">
+      <h3><span data-ico="shield-check"></span>לפני שמתקינים סקיל של מישהו אחר</h3>
+      <p>סקיל הוא הוראות, ולפעמים גם קוד שרץ על המחשב שלכם. לכן מורידים רק מהמקור, ושואלים את <bdi>Claude</bdi> לפני ההתקנה: "תקרא את כל הקבצים בסקיל הזה. מה הוא עושה, ויש בו משהו חשוד?"</p>
+      <p>זה נכון גם לסקילים שלי.</p>
+    </div>
+  </section>
+
+  <section class="block" id="news">
+    <div class="block__head"><h2>מה חדש</h2></div>
+    <dl class="log" id="log"></dl>
+  </section>
+
+  <footer class="end">
+    <p>מכירים סקיל שחסר כאן? <a href="../../index.html#contact">כתבו לי</a>.</p>
+    <p><a href="../../blog.html">לכל הפוסטים</a></p>
+  </footer>
+</main>
+
+<script src="skills.js?v=4"></script>
+<script src="icons.js?v=1"></script>
+<script src="art.js?v=1"></script>
+<script src="page.js?v=7"></script>
+</body>
+</html>

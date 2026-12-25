@@ -900,7 +900,7 @@
           body: JSON.stringify({ access_key: (D.contact || {}).accessKey, subject: `פנייה חדשה מהאתר: ${fd.get("subject") || ""}`, from_name: "Misha Graphics site", name, email, phone, topic: fd.get("subject"), message: msg }),
         });
         const j = await r.json();
-        if (j.success) { form.reset(); say((D.contact || {}).success || "ההודעה נשלחה. תודה!", "ok"); }
+        if (j.success) { dispatchEvent(new CustomEvent("pulse", { detail: { t: "contact", x: "טופס" } })); form.reset(); say((D.contact || {}).success || "ההודעה נשלחה. תודה!", "ok"); }
         else throw new Error(j.message);
       } catch (err) { say((D.contact || {}).error || "משהו השתבש בשליחה. נסו שוב.", "error"); }
       btn.disabled = false;
@@ -1296,3 +1296,6 @@
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
   else boot();
 })();
+
+/* Misha's private visit counter (assets/js/pulse.js), loaded from here so every page gets it. */
+(function () { var me = document.currentScript; if (!me || /[?&]preview\b/.test(location.search)) return; var s = document.createElement("script"); s.src = new URL("pulse.js?v=1", me.src).href; s.async = true; document.head.appendChild(s); })();
