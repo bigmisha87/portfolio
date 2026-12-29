@@ -5,11 +5,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>מצעד מודלי הווידאו: ששת המחוללים החזקים | מישה קרץ'</title>
-<meta name="description" content="שישה מודלי AI לווידאו, מהחזק לחלש: מחיר, יתרונות וחסרונות, ומה מספרים מי שבדקו אותם על פרומפטים, רפרנסים, ליפסינק ותנועה.">
+<meta name="description" content="שישה מודלי AI לווידאו, מהחזק לחלש: מחיר, יתרונות וחסרונות, ומה מספרים מי שבדקו אותם על פרומפטים, רפרנסים, ליפסינק ותנועה. וגם: איך גורמים לדמות לדבר עברית.">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="he_IL">
 <meta property="og:title" content="מצעד מודלי הווידאו: ששת המחוללים החזקים">
-<meta property="og:description" content="שישה מודלי AI לווידאו, מהחזק לחלש: מחיר, יתרונות וחסרונות, ומה מספרים מי שבדקו אותם על פרומפטים, רפרנסים, ליפסינק ותנועה.">
+<meta property="og:description" content="שישה מודלי AI לווידאו, מהחזק לחלש: מחיר, יתרונות וחסרונות, ומה מספרים מי שבדקו אותם על פרומפטים, רפרנסים, ליפסינק ותנועה. וגם: איך גורמים לדמות לדבר עברית.">
 <meta property="og:image" content="https://www.misha.co.il/media/blog/covers/ai-video-models.webp">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0b0b0c">
@@ -19,12 +19,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karantina:wght@700&family=IBM+Plex+Sans+Hebrew:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="page.css?v=3">
+<link rel="stylesheet" href="page.css?v=6">
 <link rel="stylesheet" href="../../assets/css/blog-nav.css?v=7">
 </head>
 <body>
 <script src="../../assets/js/blog-nav.js?v=4"></script>
-<nav class="jump" data-bn-action="raw" aria-label="חלקי המאמר" hidden><a href="#rank">הדירוג</a><a href="#compare">השוואה</a><a href="#topics">לפי נושא</a><a href="#models">לפי מודל</a><a href="#sources">מקורות</a></nav>
 
 <main class="wrap" id="main">
   <header class="hero">
@@ -39,6 +38,14 @@
   <figcaption>מרחוב גשום לתקריב של הבלש · סטוריבורד להמחשה מתוך מבחן יצירת התמונות באתר</figcaption>
 </figure>
   </header>
+
+  <div class="layout">
+    <nav class="toc" id="toc" aria-label="ניווט במאמר">
+      <div class="toc__top"><b>ניווט במאמר</b><button class="toc__x" type="button" aria-label="סגירה">✕</button></div>
+      <span class="toc__track" aria-hidden="true"><i></i></span>
+      <ol class="toc__list"><li><a href="#rank">הדירוג שלי</a></li><li><a href="#jobs">איזה מודל לאיזו עבודה</a></li><li><a href="#compare">מי חזק במה</a></li><li><a href="#topics">נושא אחרי נושא</a><ol><li><a href="#t-prompt">דיוק בפרומפט</a></li><li><a href="#t-video">עבודה עם רפרנס וידאו</a></li><li><a href="#t-audio">עבודה עם רפרנס אודיו</a></li><li><a href="#t-acting">משחק וליפסינק</a></li><li><a href="#t-motion">תנועה אנושית ריאליסטית</a></li><li><a href="#t-scene">עקביות של הרקע והסצנה</a></li><li><a href="#t-frames">נאמנות לקיפריימים ולרפרנסים</a></li><li><a href="#t-cuts">תזמון של שוטים וחיתוכים</a></li><li><a href="#t-text">טקסט בתוך הווידאו</a></li><li><a href="#t-ops">מהירות, חסימות וכישלונות</a></li></ol></li><li><a href="#hebrew">דיבוב בעברית</a></li><li><a href="#models">מודל אחרי מודל</a><ol><li><a href="#m-seedance"><bdi>Seedance 2.6</bdi></a></li><li><a href="#m-muse"><bdi>Muse Video 2.0</bdi></a></li><li><a href="#m-wan"><bdi>Happy Wan Prime</bdi></a></li><li><a href="#m-kling"><bdi>Kling 4.5 Preview</bdi></a></li><li><a href="#m-gemini"><bdi>Gemini Omni Flash 1.2</bdi></a></li><li><a href="#m-magi"><bdi>MAGI-2</bdi></a></li></ol></li><li><a href="#votes">מה הקהל מצביע</a></li><li><a href="#save">איך לחסוך קרדיטים</a></li><li><a href="#sources">מקורות</a></li></ol>
+    </nav>
+    <div class="content">
 
   <section class="sec sec--first" id="rank">
     <div class="sec__head"><h2>הדירוג שלי</h2><p class="muted">אורך הקליפ בכל שורה הוא המחיר של סרטון באורך 10 שניות, ב־<bdi>1080p</bdi>. רק <bdi>Muse</bdi> עובד ב־<bdi>720p</bdi>. מתחת לכל קליפ: הרזולוציות שהמודל מוציא, וכמה קובצי רפרנס אפשר להעלות לו.</p></div>
@@ -92,7 +99,7 @@
     <div class="sec__head"><h2>איזה מודל לאיזו עבודה</h2></div>
     <ul class="jobs">
       <li><svg class="cue" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 6h20v13H2z M7 6v13M17 6v13M2 10h5m10 0h5M2 15h5m10 0h5"/></svg><h3>סרט שחייב להיראות הכי טוב</h3><p class="jobs__pick"><a href="#m-seedance"><bdi>Seedance 2.6</bdi></a></p><p class="muted">תמונה, משחק ו־<bdi>4K</bdi></p></li>
-      <li><svg class="cue" aria-hidden="true" viewBox="0 0 24 24"><path d="M9 5a3 3 0 0 1 6 0v6a3 3 0 0 1-6 0zM5 10a7 7 0 0 0 14 0M12 17v5m-4 0h8"/></svg><h3>דמות שמדברת בקול שהקלטתם</h3><p class="jobs__pick"><a href="#m-seedance"><bdi>Seedance 2.6</bdi></a></p><p class="muted">ואת ההקלטה המקורית מניחים בעריכה</p></li>
+      <li><svg class="cue" aria-hidden="true" viewBox="0 0 24 24"><path d="M9 5a3 3 0 0 1 6 0v6a3 3 0 0 1-6 0zM5 10a7 7 0 0 0 14 0M12 17v5m-4 0h8"/></svg><h3>דמות שמדברת בקול שהקלטתם</h3><p class="jobs__pick"><a href="#m-seedance"><bdi>Seedance 2.6</bdi></a></p><p class="muted">ואת ההקלטה המקורית מניחים בעריכה</p><p class="jobs__more"><a href="#hebrew">איך עושים את זה בעברית</a></p></li>
       <li><svg class="cue" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 2h14v20H5zM9 7h6M9 11h6M9 15h3"/></svg><h3>סצנה ארוכה עם תסריט מפורט</h3><p class="jobs__pick"><a href="#m-wan"><bdi>Happy Wan Prime</bdi></a> או <a href="#m-kling"><bdi>Kling 4.5 Preview</bdi></a></p><p class="muted">עד 45 שניות ביצירה אחת</p></li>
       <li><svg class="cue" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 2l4 1 12.5 12.5-3 3L3 6Z M14 20l6-6 M17 17l4.5 4.5 M14 7l4-4 4-1-1 4-4 4 M10 17l-1.5 1.5-3-3L7 14 M4 14l6 6 M7 17l-4.5 4.5"/></svg><h3>קרבות ואנימה</h3><p class="jobs__pick"><a href="#m-kling"><bdi>Kling 4.5 Preview</bdi></a></p><p class="muted">מקום ראשון באנימציה ב־<bdi>Higgsfield Arena</bdi> בזמן ההשקה</p></li>
       <li><svg class="cue" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 16L17 3l4 4L8 20l-5 1zM14 6l4 4M13 21h8"/></svg><h3>שינוי בסרטון קיים</h3><p class="jobs__pick"><a href="#m-wan"><bdi>Happy Wan Prime</bdi></a> או <a href="#m-gemini"><bdi>Gemini Omni Flash 1.2</bdi></a></p><p class="muted"><bdi>Happy Wan</bdi> לשינוי של כל העולם, <bdi>Gemini</bdi> לתיקון אחד</p></li>
@@ -166,7 +173,7 @@
         <li><div class="finds__top"><h4><bdi>Gemini Omni Flash 1.2</bdi></h4><span class="rate rate--x">לא תומך</span></div><p>לא מקבל אודיו. גם הסאונד שבתוך סרטון הרפרנס לא נחשב.</p><p class="src"><a href="https://aistudio.google.com/docs/omni" target="_blank" rel="noopener"><bdi>Google AI</bdi></a></p></li>
         <li><div class="finds__top"><h4><bdi>MAGI-2</bdi></h4><span class="rate rate--c"><i class="meter" aria-hidden="true"><b class="on"></b><b></b><b></b></i>חלקי</span></div><p>עובד, אבל מעבד את הקובץ מחדש. הצליל עוקב אחרי הרפרנס רק בחלקו.</p><p class="src"><a href="https://www.bitesizeai.com/magi-2/" target="_blank" rel="noopener"><bdi>Bite-Size AI: MAGI-2</bdi></a></p></li>
       </ul>
-      <aside class="tip"><h4>מה אני עושה עם זה</h4><p>גם אצלי, בעבודות עם הגרסה הקודמת <bdi>Seedance 2.5</bdi>, המודל שר מחדש במקום להשתמש בקובץ, ולפעמים התחיל עד 0.4 שניות מוקדם או מאוחר. הפתרון: מייצרים את הווידאו עם הקול כמדריך, ובעריכה משתיקים אותו ומניחים מתחת את ההקלטה המקורית.</p></aside>
+      <aside class="tip"><h4>מה אני עושה עם זה</h4><p>גם אצלי, בעבודות עם הגרסה הקודמת <bdi>Seedance 2.5</bdi>, המודל שר מחדש במקום להשתמש בקובץ, ולפעמים התחיל עד 0.4 שניות מוקדם או מאוחר. הפתרון: מייצרים את הווידאו עם הקול כמדריך, ובעריכה משתיקים אותו ומניחים מתחת את ההקלטה המקורית.</p><p><a href="#hebrew">המדריך המלא: דמות שמדברת עברית</a></p></aside>
     </article>
     <article class="topic" id="t-acting">
       <header class="topic__head"><svg class="cue" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h18v9a9 9 0 0 1-18 0zM7 9h2m6 0h2M8 14q4 5 8 0"/></svg><h3>משחק וליפסינק</h3><p class="muted">הפה, המבט וההבעה מתאימים למה שנאמר?</p><p class="topic__sum"><bdi>Seedance</bdi> מוביל בליפסינק. <bdi>Muse</bdi> חזק מאוד במשחק. לא מצאתי אף בדיקה בעברית.</p></header>
@@ -178,6 +185,7 @@
         <li><div class="finds__top"><h4><bdi>Gemini Omni Flash 1.2</bdi></h4><span class="rate rate--q">אין מספיק מידע</span></div><p>יודע לייצר דיאלוג, אבל רק אנגלית נתמכת במלואה. לא מצאתי בדיקת ליפסינק.</p><p class="src"><a href="https://aistudio.google.com/docs/omni" target="_blank" rel="noopener"><bdi>Google AI</bdi></a><a href="https://techjacksolutions.com/ai-tools/google-gemini/gemini-omni-1-2-flash/" target="_blank" rel="noopener"><bdi>Tech Jacks</bdi></a></p></li>
         <li><div class="finds__top"><h4><bdi>MAGI-2</bdi></h4><span class="rate rate--b"><i class="meter" aria-hidden="true"><b class="on"></b><b class="on"></b><b></b></i>טוב</span></div><p>שתי שורות בבית קפה נאמרו מילה במילה, והשפתיים זזו אצל הדובר הנכון. מול <bdi>Seedance 2.5</bdi> הוא הפסיד ברוב ההשוואות.</p><p class="src"><a href="https://clipia.ai/en/blog/magi-2-review-video-model-test" target="_blank" rel="noopener"><bdi>Clipia</bdi></a><a href="https://renoise.ai/blog/magi-2-review" target="_blank" rel="noopener"><bdi>Renoise</bdi></a></p></li>
       </ul>
+      <aside class="tip"><h4>מה אני עושה עם זה</h4><p><bdi>Seedance</bdi> לא מדבר עברית טוב כשהוא ממציא את הקול בעצמו. לכן אני מכין את הקול מראש, והוא רק מזיז את הפה לפיו.</p><p><a href="#hebrew">איך עושים את זה, שלב אחרי שלב</a></p></aside>
     </article>
     <article class="topic" id="t-motion">
       <header class="topic__head"><svg class="cue" aria-hidden="true" viewBox="0 0 24 24"><path d="M15 4a2 2 0 1 0 4 0 2 2 0 1 0-4 0M5 10l4-3 5 2-4 6 5 2v5M13 9l4 4h5M10 15l-4 5H2"/></svg><h3>תנועה אנושית ריאליסטית</h3><p class="muted">ידיים, הליכה, מגע ומשקל. זה נראה כמו בן אדם?</p><p class="topic__sum"><bdi>Seedance</bdi> ו־<bdi>Kling</bdi> מובילים בפעולה. <bdi>Muse</bdi> טוב בתנועה קטנה, ונחלש כשהקצב עולה.</p></header>
@@ -247,6 +255,35 @@
     </article>
   </section>
 
+  <section class="sec" id="hebrew">
+    <div class="sec__head"><h2>איך גורמים לדמות לדבר עברית</h2><p><bdi>Seedance</bdi> לא מדבר עברית טוב. מי שמבקש ממנו להמציא את הקול מקבל עברית מבולבלת או לא מדויקת. הפתרון שלי: אני מכין את הקול בעצמי, והמודל רק מזיז את הפה לפיו.</p><p class="muted">המדריך נכתב על <bdi>Seedance 2.5</bdi>. בגרסה 2.6 השיטה עוד לא נבדקה.</p></div>
+    <figure class="rig">
+      <ul>
+        <li><b>תמונה</b><span class="rig__clip rig__clip--pic" role="img" aria-label="דמות הבלש החתול, להמחשה"></span></li>
+        <li><b>קול</b><span class="rig__clip rig__clip--voice"><svg viewBox="0 0 480 60" preserveAspectRatio="none" aria-hidden="true"><rect x="1" y="29" width="3" height="2" rx="1"/><rect x="6" y="29" width="3" height="2" rx="1"/><rect x="11" y="29" width="3" height="2" rx="1"/><rect x="16" y="29" width="3" height="2" rx="1"/><rect x="21" y="29" width="3" height="2" rx="1"/><rect x="26" y="29" width="3" height="2" rx="1"/><rect x="31" y="29" width="3" height="2" rx="1"/><rect x="36" y="29" width="3" height="2" rx="1"/><rect x="41" y="29" width="3" height="2" rx="1"/><rect x="46" y="29" width="3" height="2" rx="1"/><rect x="51" y="16.5" width="3" height="27" rx="1"/><rect x="56" y="25" width="3" height="10" rx="1"/><rect x="61" y="15.5" width="3" height="29" rx="1"/><rect x="66" y="23" width="3" height="14" rx="1"/><rect x="71" y="4.5" width="3" height="51" rx="1"/><rect x="76" y="17" width="3" height="26" rx="1"/><rect x="81" y="9" width="3" height="42" rx="1"/><rect x="86" y="18.5" width="3" height="23" rx="1"/><rect x="91" y="23" width="3" height="14" rx="1"/><rect x="96" y="19.5" width="3" height="21" rx="1"/><rect x="101" y="17" width="3" height="26" rx="1"/><rect x="106" y="6.5" width="3" height="47" rx="1"/><rect x="111" y="18.5" width="3" height="23" rx="1"/><rect x="116" y="5.5" width="3" height="49" rx="1"/><rect x="121" y="24.5" width="3" height="11" rx="1"/><rect x="126" y="19.5" width="3" height="21" rx="1"/><rect x="131" y="24" width="3" height="12" rx="1"/><rect x="136" y="13" width="3" height="34" rx="1"/><rect x="141" y="16.5" width="3" height="27" rx="1"/><rect x="146" y="7" width="3" height="46" rx="1"/><rect x="151" y="11" width="3" height="38" rx="1"/><rect x="156" y="14.5" width="3" height="31" rx="1"/><rect x="161" y="18" width="3" height="24" rx="1"/><rect x="166" y="24.5" width="3" height="11" rx="1"/><rect x="171" y="15.5" width="3" height="29" rx="1"/><rect x="176" y="21.5" width="3" height="17" rx="1"/><rect x="181" y="3.5" width="3" height="53" rx="1"/><rect x="186" y="29" width="3" height="2" rx="1"/><rect x="191" y="29" width="3" height="2" rx="1"/><rect x="196" y="29" width="3" height="2" rx="1"/><rect x="201" y="29" width="3" height="2" rx="1"/><rect x="206" y="21" width="3" height="18" rx="1"/><rect x="211" y="13.5" width="3" height="33" rx="1"/><rect x="216" y="9.5" width="3" height="41" rx="1"/><rect x="221" y="12.5" width="3" height="35" rx="1"/><rect x="226" y="8" width="3" height="44" rx="1"/><rect x="231" y="20.5" width="3" height="19" rx="1"/><rect x="236" y="20.5" width="3" height="19" rx="1"/><rect x="241" y="24.5" width="3" height="11" rx="1"/><rect x="246" y="11.5" width="3" height="37" rx="1"/><rect x="251" y="21.5" width="3" height="17" rx="1"/><rect x="256" y="4" width="3" height="52" rx="1"/><rect x="261" y="16.5" width="3" height="27" rx="1"/><rect x="266" y="12" width="3" height="36" rx="1"/><rect x="271" y="20.5" width="3" height="19" rx="1"/><rect x="276" y="23.5" width="3" height="13" rx="1"/><rect x="281" y="16" width="3" height="28" rx="1"/><rect x="286" y="16.5" width="3" height="27" rx="1"/><rect x="291" y="5" width="3" height="50" rx="1"/><rect x="296" y="20" width="3" height="20" rx="1"/><rect x="301" y="8" width="3" height="44" rx="1"/><rect x="306" y="24.5" width="3" height="11" rx="1"/><rect x="311" y="24" width="3" height="12" rx="1"/><rect x="316" y="22.5" width="3" height="15" rx="1"/><rect x="321" y="29" width="3" height="2" rx="1"/><rect x="326" y="29" width="3" height="2" rx="1"/><rect x="331" y="29" width="3" height="2" rx="1"/><rect x="336" y="11.5" width="3" height="37" rx="1"/><rect x="341" y="17.5" width="3" height="25" rx="1"/><rect x="346" y="21.5" width="3" height="17" rx="1"/><rect x="351" y="23" width="3" height="14" rx="1"/><rect x="356" y="11.5" width="3" height="37" rx="1"/><rect x="361" y="22.5" width="3" height="15" rx="1"/><rect x="366" y="3" width="3" height="54" rx="1"/><rect x="371" y="22.5" width="3" height="15" rx="1"/><rect x="376" y="10.5" width="3" height="39" rx="1"/><rect x="381" y="22.5" width="3" height="15" rx="1"/><rect x="386" y="22.5" width="3" height="15" rx="1"/><rect x="391" y="18" width="3" height="24" rx="1"/><rect x="396" y="12" width="3" height="36" rx="1"/><rect x="401" y="8" width="3" height="44" rx="1"/><rect x="406" y="14.5" width="3" height="31" rx="1"/><rect x="411" y="9.5" width="3" height="41" rx="1"/><rect x="416" y="22.5" width="3" height="15" rx="1"/><rect x="421" y="25" width="3" height="10" rx="1"/><rect x="426" y="25" width="3" height="10" rx="1"/><rect x="431" y="29" width="3" height="2" rx="1"/><rect x="436" y="29" width="3" height="2" rx="1"/><rect x="441" y="29" width="3" height="2" rx="1"/><rect x="446" y="29" width="3" height="2" rx="1"/><rect x="451" y="29" width="3" height="2" rx="1"/><rect x="456" y="29" width="3" height="2" rx="1"/><rect x="461" y="29" width="3" height="2" rx="1"/><rect x="466" y="29" width="3" height="2" rx="1"/><rect x="471" y="29" width="3" height="2" rx="1"/><rect x="476" y="29" width="3" height="2" rx="1"/></svg></span></li>
+        <li><b>סרטון שחור</b><span class="rig__clip rig__clip--black"></span></li>
+      </ul>
+      <figcaption>שלושת הקבצים שמעלים. הסרטון השחור נמשך בדיוק כמו הקול, כולל השקט בהתחלה ובסוף.</figcaption>
+    </figure>
+    <div class="how">
+      <ol class="steps"><li><span class="steps__n" aria-hidden="true">1</span><div><h3>מכינים את הקול</h3><p>הקלטה שלכם, או קול שנוצר ב־<bdi>ElevenLabs</bdi>. הקובץ צריך להיות נקי, בלי מוזיקה ובלי רעשים. משאירים בערך שנייה של שקט לפני המילה הראשונה ואחרי האחרונה.</p></div></li><li><span class="steps__n" aria-hidden="true">2</span><div><h3>מכינים סרטון שחור</h3><p>בכל תוכנת עריכה, למשל <bdi>Premiere</bdi> או <bdi>After Effects</bdi>. האורך שלו זהה לאורך של קובץ הקול, כולל השקט. כדאי לעגל לשנייה שלמה, ולפחות 4 שניות.</p></div></li><li><span class="steps__n" aria-hidden="true">3</span><div><h3>מעלים שלושה רפרנסים</h3><p>תמונה של הדמות (למשל מ־<bdi>Nano Banana</bdi>), קובץ הקול והסרטון השחור.</p></div></li><li><span class="steps__n" aria-hidden="true">4</span><div><h3>כותבים פרומפט קצר</h3><p>הדמות מדברת אל המצלמה, השפתיים עוקבות אחרי הקול, בלי מוזיקה ובלי כתוביות. יש כאן דוגמה להעתקה.</p></div></li><li><span class="steps__n" aria-hidden="true">5</span><div><h3>בודקים עד המילה האחרונה</h3><p>מקשיבים למילים ומסתכלים על הפה. לא מדויק? מייצרים שוב. לפעמים צריך 2 עד 3 ניסיונות.</p></div></li><li><span class="steps__n" aria-hidden="true">6</span><div><h3>מחזירים את הקול המקורי</h3><p>בעריכה משתיקים את הקול שהמודל יצר, ומניחים במקומו את ההקלטה שלכם. כך נשמרים גם איכות הקול וגם המילים.</p></div></li></ol>
+      <div class="how__side">
+        <div><h3>למה דווקא שחור?</h3><p>הסרטון השחור הוא מסגרת ריקה. הוא נותן ל־<bdi>Seedance</bdi> את האורך, בלי תנועה או תמונה שאפשר להעתיק. כך רק הקול מכתיב את התזמון.</p></div>
+        <div class="prompt"><div class="prompt__top"><h3>פרומפט לדוגמה</h3><button type="button" class="btn btn--line" id="copy-prompt">העתקה</button></div>
+          <pre dir="ltr" lang="en" id="prompt-text">@Image1 is the start frame and the only source for the character, the clothes and the place.
+@Audio1 is the character's voice. Use it unchanged: no re-voicing, no translation, no added words.
+@Video1 is an empty black clip that only sets the length. Never show its black picture.
+
+The character talks to the camera in Hebrew. The lips follow every syllable of @Audio1 at its natural pace. The mouth stays closed in every silence and after the last word. Small natural movement: breathing, blinking, a slight head tilt. One slow continuous push-in, no cuts.
+
+Audio: only the voice from @Audio1.
+Avoid: music, subtitles, on-screen text, extra speech, mouth moving in silence, black screen, frozen camera.</pre>
+          <p class="muted">המספרים אחרי הסימן @ הם סדר ההעלאה. בחלק מהאתרים הסימון נראה אחרת.</p></div>
+      </div>
+    </div>
+    <ul class="save"><li><h3>קטעים קצרים</h3><p>5 עד 10 שניות יוצאות הכי טוב.</p></li><li><h3>יש לכם טקסט ארוך?</h3><p>מחלקים אותו רק במקום שבו התמונה באמת מתחלפת: מקום אחר, סצנה חדשה או צילום של משהו אחר. אותה דמות באותו מקום, משני ניסיונות שונים, קופצת בחיבור.</p></li><li><h3>אפשר גם בלי שחור</h3><p>דרך נוספת: סרטון אחד שבו רואים את תמונת הדמות, והקול כבר בתוכו. כך עובד הסקיל שלי ל־<bdi>Seedance</bdi>. <a href="../claude-skills/#seedance-25-misha">לסקיל</a></p></li></ul>
+  </section>
+
   <section class="sec" id="models">
     <div class="sec__head"><h2>מודל אחרי מודל</h2></div>
     <div class="models">
@@ -311,6 +348,65 @@
       <p>רוב המודלים כאן בני ימים או שבועות, ורוב הבדיקות הן ניסיון אחד לכל מודל. חלק גדול מהאתרים מוכרים גישה למודלים או מרוויחים מקישורים, אז ציינתי את זה ליד כל מקור. איפה שלא מצאתי בדיקה, כתבתי שאין מספיק מידע.</p></div>
     <ul class="sources"><li><a href="https://higgsfield.ai/" target="_blank" rel="noopener"><bdi>Higgsfield</bdi></a><p>קטלוג המודלים והמחירון: יכולות, מגבלות ומחירים</p><small>רשמי, מוכר גישה</small></li><li><a href="https://aistudio.google.com/docs/omni" target="_blank" rel="noopener"><bdi>Google AI</bdi></a><p>התיעוד הרשמי של <bdi>Gemini Omni</bdi></p><small>רשמי</small></li><li><a href="https://artificialanalysis.ai/video/leaderboard/text-to-video" target="_blank" rel="noopener"><bdi>Artificial Analysis</bdi></a><p>דירוג לפי הצבעות עיוורות, טקסט לווידאו עם סאונד</p><small>דירוג עצמאי</small></li><li><a href="https://aliteq.com/higgsfield-arena-leaderboard" target="_blank" rel="noopener"><bdi>Aliteq</bdi></a><p>קריאה של <bdi>Higgsfield Arena</bdi> מ־28.12.2026</p><small>קישורי שותפים</small></li><li><a href="https://www.bitesizeai.com/seedance-2-6-review/" target="_blank" rel="noopener"><bdi>Bite-Size AI: Seedance 2.6</bdi></a><p>שתי סצנות, 2.6 מול 2.5</p><small>בדיקה, קישורי שותפים</small></li><li><a href="https://www.bitesizeai.com/muse-video-2-review/" target="_blank" rel="noopener"><bdi>Bite-Size AI: Muse Video 2</bdi></a><p>כעשרה קליפים באנגלית ובשוודית</p><small>בדיקה, קישורי שותפים</small></li><li><a href="https://www.bitesizeai.com/kling-4-5-review/" target="_blank" rel="noopener"><bdi>Bite-Size AI: Kling 4.5</bdi></a><p>שלוש סצנות ארוכות, כולן בטיוטה של <bdi>480p</bdi></p><small>בדיקה, קישורי שותפים</small></li><li><a href="https://www.bitesizeai.com/magi-2/" target="_blank" rel="noopener"><bdi>Bite-Size AI: MAGI-2</bdi></a><p>17 קליפים</p><small>בדיקה, קישורי שותפים</small></li><li><a href="https://higgsfield.ai/@okihiro/blogs/seedance-2-6-on-higgsfield-the-best-looking-fight-in-my-test-but-not-the-most-obedient" target="_blank" rel="noopener"><bdi>OKIHIRO</bdi></a><p>אותו קרב בחמישה מודלים, ניסיון אחד לכל מודל</p><small>בדיקה, בחסות <bdi>Higgsfield</bdi></small></li><li><a href="https://getimg.ai/blog/muse-video-2-review" target="_blank" rel="noopener"><bdi>getimg.ai</bdi></a><p>ארבעה סרטונים ויותר מ־12 עריכות ב־<bdi>Muse</bdi></p><small>בדיקה, מוכר גישה</small></li><li><a href="https://www.mindstudio.ai/blog/meta-muse-video-2-film-breakdown" target="_blank" rel="noopener"><bdi>MindStudio</bdi></a><p>סרט קצר שלם שנעשה ב־<bdi>Muse</bdi> ביומיים</p><small>תיעוד הפקה</small></li><li><a href="https://jzcreates.com/blog/muse-video-2-examples/" target="_blank" rel="noopener"><bdi>JZ Creates</bdi></a><p>מרוץ מכוניות ב־<bdi>Muse</bdi>: יצירה, הארכה ועריכה</p><small>בדיקה, קישורי שותפים</small></li><li><a href="https://www.neuralminute.com/reviews/happy-wan/" target="_blank" rel="noopener"><bdi>Neural Minute</bdi></a><p>עשר בדיקות של <bdi>Happy Wan</bdi> הרגיל</p><small>בדיקה, קישורי שותפים</small></li><li><a href="https://blog.segmind.com/happywan-is-now-on-segmind-45-second-ai-video-with-sound/" target="_blank" rel="noopener"><bdi>Segmind: HappyWan</bdi></a><p>שבע הרצות, כולל אודיו ועריכה</p><small>בדיקה, מוכר גישה</small></li><li><a href="https://xiaohu.ai/en/article/happy-wan/" target="_blank" rel="noopener"><bdi>XiaoHu.AI</bdi></a><p>סיכום השקה ודיווחים של יוצרים</p><small>סיכום ובדיקות</small></li><li><a href="https://skills-hub.ai/skills/scenario-labs-skills-scenario-happywan-films" target="_blank" rel="noopener"><bdi>Scenario HappyWan Films</bdi></a><p>מסקנות מ־11 סרטים של 20 עד 45 שניות</p><small>הנחיות עבודה</small></li><li><a href="https://www.atlascloud.ai/blog/tips/happywan-vs-seedance-2-5-review" target="_blank" rel="noopener"><bdi>Atlas Cloud</bdi></a><p>12 תרחישים, <bdi>HappyWan</bdi> מול <bdi>Seedance 2.5</bdi></p><small>בדיקה, מוכר גישה</small></li><li><a href="https://www.cinemadrop.com/blog/happywan-vs-seedance" target="_blank" rel="noopener"><bdi>CinemaDrop: HappyWan</bdi></a><p>פריים אחד, <bdi>HappyWan Prime</bdi> מול <bdi>Seedance 2.5</bdi></p><small>בדיקה, מוכר גישה</small></li><li><a href="https://www.cinemadrop.com/blog/seedance-2-6-vs-kling-4-5" target="_blank" rel="noopener"><bdi>CinemaDrop: Kling 4.5</bdi></a><p>אותו פריים, <bdi>Seedance 2.6</bdi> מול <bdi>Kling 4.5</bdi></p><small>בדיקה, מוכר גישה</small></li><li><a href="https://www.aireel.net/blog/kling-4-5-vs-seedance-2-6" target="_blank" rel="noopener"><bdi>AIReel</bdi></a><p>ארבעה תרחישים, <bdi>Kling 4.5</bdi> מול <bdi>Seedance 2.6</bdi></p><small>בדיקה, מוכר גישה</small></li><li><a href="https://evolink.ai/blog/seedance-2-6-benchmarks" target="_blank" rel="noopener"><bdi>EvoLink</bdi></a><p>ארבעה קליפים, 2.6 מול 2.5</p><small>בדיקה, מוכר גישה</small></li><li><a href="https://www.eachlabs.ai/blog/seedance-2-6-vs-kling-4-5" target="_blank" rel="noopener"><bdi>each::labs</bdi></a><p>השוואת יכולות לפי המפרט</p><small>מפרט, מוכר גישה</small></li><li><a href="https://www.stork.ai/blog/seedance-26-tested-better-acting-same-30-second-cap" target="_blank" rel="noopener"><bdi>Stork.ai</bdi></a><p>סיכום של בדיקה מול ארבעה מתחרים</p><small>סיכום</small></li><li><a href="https://agihunt.info/en/e/1a2894f0017e1a074f375e7d4c4" target="_blank" rel="noopener"><bdi>AGI Hunt</bdi></a><p>ריכוז של כ־29 פוסטים של יוצרים</p><small>סיכום</small></li><li><a href="https://www.orcarouter.ai/blog/kling-4-5-preview-one-take-music-video" target="_blank" rel="noopener"><bdi>OrcaRouter</bdi></a><p>ניתוח של סרטון ההשקה של <bdi>Kling</bdi></p><small>פרשנות, מוכר גישה</small></li><li><a href="https://blog.segmind.com/gemini-omni-1-2-flash-review/" target="_blank" rel="noopener"><bdi>Segmind: Gemini Omni</bdi></a><p>20 בדיקות</p><small>בדיקה, מוכר גישה</small></li><li><a href="https://techjacksolutions.com/ai-tools/google-gemini/gemini-omni-1-2-flash/" target="_blank" rel="noopener"><bdi>Tech Jacks</bdi></a><p>סיכום ההכרזה והתיעוד של גוגל</p><small>סיכום</small></li><li><a href="https://clipia.ai/en/blog/magi-2-review-video-model-test" target="_blank" rel="noopener"><bdi>Clipia</bdi></a><p>שישה קליפים, מול שלושה מתחרים</p><small>בדיקה, מוכר גישה</small></li><li><a href="https://renoise.ai/blog/magi-2-review" target="_blank" rel="noopener"><bdi>Renoise</bdi></a><p>השוואות ראש בראש, מול ארבעה מתחרים</p><small>בדיקה, מוכר גישה</small></li></ul>
   </section>
+    </div>
+  </div>
 </main>
+<button class="tocbtn" type="button" aria-expanded="false" aria-controls="toc" hidden><span class="tocbtn__i" aria-hidden="true"></span>ניווט</button>
+<div class="toc-shade" hidden></div>
+<script>
+// the side menu: marks where the reader is, and opens as a drawer on narrow screens
+(function () {
+  var toc = document.getElementById("toc"), list = toc.querySelector(".toc__list"), layout = document.querySelector(".layout"), root = document.documentElement;
+  var btn = document.querySelector(".tocbtn"), shade = document.querySelector(".toc-shade"), x = toc.querySelector(".toc__x");
+  function read(sel) { return [].map.call(toc.querySelectorAll(sel), function (a) { return { a: a, el: document.getElementById(a.hash.slice(1)) }; }); }
+  var chapters = read(".toc__list > li > a"), parts = read(".toc__list ol a"), picked = null, last = null;
+  // the lowest heading that already passed the upper part of the screen; of two side by side, the first
+  function current(items) {
+    var best = null, top = -Infinity;
+    items.forEach(function (i) { var y = i.el.getBoundingClientRect().top; if (y <= innerHeight * 0.35 && y > top + 2) { best = i; top = y; } });
+    return best;
+  }
+  function update() {
+    var ch = current(chapters), end = scrollY + innerHeight >= root.scrollHeight - 4;
+    if (end) ch = chapters[chapters.length - 1];
+    var part = ch && current(parts.filter(function (p) { return ch.el.contains(p.el); }));
+    if (picked && Math.abs(scrollY - picked.y) < 40) { if (picked.part) { part = picked.item; ch = chapters.filter(function (c) { return c.el.contains(part.el); })[0]; } else { ch = picked.item; part = null; } }
+    else picked = null;
+    chapters.forEach(function (c) { var on = c === ch; c.a.parentNode.classList.toggle("is-open", on); if (on) c.a.setAttribute("aria-current", "true"); else c.a.removeAttribute("aria-current"); });
+    parts.forEach(function (p) { if (p === part) p.a.setAttribute("aria-current", "true"); else p.a.removeAttribute("aria-current"); });
+    var now = part || ch;
+    if (now && now !== last) { var r = now.a.getBoundingClientRect(), l = list.getBoundingClientRect(); if (r.top < l.top || r.bottom > l.bottom) list.scrollTop += r.top - l.top - l.height / 3; }
+    last = now;
+    var b = layout.getBoundingClientRect();
+    toc.style.setProperty("--p", Math.min(1, Math.max(0, -b.top / Math.max(1, b.height - innerHeight))).toFixed(4));
+    btn.hidden = b.top > innerHeight * 0.6;
+  }
+  function open(on) {
+    toc.classList.toggle("is-open", on); shade.hidden = !on; root.classList.toggle("toc-open", on);
+    btn.setAttribute("aria-expanded", on ? "true" : "false");
+    if (on) x.focus(); else if (toc.contains(document.activeElement)) btn.focus({ preventScroll: true });
+  }
+  btn.addEventListener("click", function () { open(true); });
+  x.addEventListener("click", function () { open(false); });
+  shade.addEventListener("click", function () { open(false); });
+  addEventListener("keydown", function (e) { if (e.key === "Escape" && toc.classList.contains("is-open")) open(false); });
+  chapters.concat(parts).forEach(function (i) { i.a.addEventListener("click", function () {
+    if (toc.classList.contains("is-open")) open(false);
+    setTimeout(function () { picked = { item: i, part: parts.indexOf(i) > -1, y: scrollY }; update(); }, 60);
+  }); });
+  var waiting = false;
+  function soon() { if (!waiting) { waiting = true; requestAnimationFrame(function () { waiting = false; update(); }); } }
+  addEventListener("scroll", soon, { passive: true }); addEventListener("resize", soon); addEventListener("load", update);
+  update();
+})();
+</script>
+<script>
+(function () {
+  var b = document.getElementById("copy-prompt"), p = document.getElementById("prompt-text");
+  function say(s) { b.textContent = s; setTimeout(function () { b.textContent = "העתקה"; }, 2000); }
+  function pick() { var r = document.createRange(); r.selectNodeContents(p); var s = getSelection(); s.removeAllRanges(); s.addRange(r); var ok = false; try { ok = document.execCommand("copy"); } catch (e) {} say(ok ? "הועתק" : "הטקסט מסומן"); }
+  b.addEventListener("click", function () { if (navigator.clipboard) navigator.clipboard.writeText(p.textContent).then(function () { say("הועתק"); }, pick); else pick(); });
+})();
+</script>
 </body>
 </html>
