@@ -18,6 +18,7 @@
   /* font sizes (--t-*): see type-scale.css */
 
   --gutter: var(--space-s-l);
+  --pack-before: #1c1c1e; --pack-after: #3a3a3d; /* before / after panels in a post */
   --radius: 12px;
   --hdr: 84px;
   --hdr-offset: 0px;
@@ -853,6 +854,32 @@ html { font-size: var(--t-root); }
 .post-gal__btn:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 3px; }
 .post-gal__item figcaption { color: var(--muted); font-size: var(--t-s); line-height: 1.4; }
 @media (max-width: 560px) { .post-gal { grid-template-columns: repeat(var(--cols-m, 2), minmax(0, 1fr)); gap: var(--space-2xs); } }
+/* gallery with row: true. Each picture keeps its own shape (--r = width / height) and a row shares one height;
+   when a row has no room left (phone, wide pictures) it wraps. */
+.post-gal--row { display: flex; flex-wrap: wrap; }
+.post-gal--row .post-gal__item { flex: var(--r) 1 calc(var(--r) * 90px); min-width: 0; }
+.post-body .post-gal--row .post-gal__btn, .post-body .post-gal--wide .post-gal__btn { aspect-ratio: var(--r); }
+/* wide: a collection from one side of the screen to the other, in rows of equal height (fillWide in site.js; --vw is
+   the screen's width without the scrollbar). The before / after panels use the same width. */
+.post-gal--wide, .post-compare { --full: calc(var(--vw, 100cqi) - 2 * var(--space-2xs)); width: var(--full); margin-inline: calc((100% - var(--full)) / 2); }
+.post-gal--wide { display: grid; grid-template-columns: minmax(0, 1fr); }
+.post-gal__row { display: flex; gap: var(--space-2xs); }
+.post-gal__row .post-gal__item { flex: var(--r) 1 0; min-width: 0; }
+/* before / after: the original in dark grey, the improved one in a lighter grey */
+.post-compare { display: grid; gap: var(--space-2xs); margin-block: 0.2em 1.6em; }
+.post-pack { display: grid; gap: var(--space-s); align-content: space-between; padding: var(--space-s-m); border-radius: var(--radius); background: var(--pack-before); min-width: 0; }
+.post-pack--after { background: var(--pack-after); }
+.post-pack__txt { display: grid; gap: var(--space-2xs); align-content: start; }
+.post-pack h4 { margin: 0; font-family: var(--f-text); font-size: var(--t-m); font-weight: 700; line-height: 1.3; }
+.post-pack p { margin: 0; max-width: 51.25rem; line-height: 1.65; }
+.post-pack .post-gal { margin-block: 0; }
+.post-gal__row .post-gal__item, .post-pack .post-gal__item { margin: 0; }
+.post-pack--one .post-gal__item { flex-grow: 1; }
+/* the work's name lines up with its panels, not with the text column */
+.post-body .post-h3:has(+ .post-compare), .post-body h2:has(+ .post-h3 + .post-compare) { --full: calc(var(--vw, 100cqi) - 2 * var(--space-2xs)); width: var(--full); margin-inline: calc((100% - var(--full)) / 2); padding-inline: var(--space-s-m); }
+.post-pack--one .post-gal { max-width: 15rem; } /* one tall ad: small enough to see before and after close together */
+@media (min-width: 560px) { .post-pack--one { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .post-pack--one .post-gal { width: 100%; max-width: 22rem; justify-self: end; } }
+@media (min-width: 1000px) { .post-compare { grid-template-columns: repeat(2, minmax(0, 1fr)); } .post-pack--one .post-gal { max-width: none; } }
 
 .post-body h2[id], .post-body h3[id] { scroll-margin-top: calc(var(--hdr) + 24px); }
 .post-body .post-h3 { font-size: var(--t-m); font-weight: 600; line-height: 1.35; margin-top: 0.3em; }

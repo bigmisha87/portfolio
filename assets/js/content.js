@@ -6277,7 +6277,7 @@ window.MG = {
    "excerpt": "איך לבנות גריד שעובד גם בסטורי וגם בפיד.",
    "tag": "Design",
    "date": "15.03.2024",
-   "read": "2 דקות קריאה",
+   "read": "7 דקות קריאה",
    "cover": "",
    "body": [
     {
@@ -6308,72 +6308,118 @@ window.MG = {
      "dir": "rtl"
     },
     {
-     "type": "img",
-     "src": "media/blog/21aa29_9f78fb6d528a4b8eae84d6ca262a39b3.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_26978be91eca4e91917d3fe86a4bbcbe.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_1b79228388c74fcaaebd5ed9e099f3cc.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_da732f556c07409b9bf5e9befe5c415d.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_12fa1458009e4eb993c461992002edcf.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_5397f17ee03b4a24a474e9bd1a95159c.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_cb38054643f14082b669ff7b27951366.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_585cf8cde0bf45a5b2fadb7c1dd2875e.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_32c98eaa48974bbcb4ddfd49eea90a1e.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_9266c335d12f4f209cc7c21516beced2.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_874b99ba23a04cf5b4eec2af226ac218.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_a59b32b1549c4f75b9a2a01f8173d366.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_b78c5a9f74074aa1b282c68e392961cd.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_3cb3fa8134994f4aa93ff3a1be011b69.jpg"
+     "type": "gallery",
+     "title": "מודעה ללא קופי",
+     "wide": true,
+     "items": [
+      {
+       "src": "media/blog/ad-grid/old-006-s.webp",
+       "full": "media/blog/21aa29_9f78fb6d528a4b8eae84d6ca262a39b3.jpg",
+       "ratio": "880 / 628",
+       "alt": "מודעה ללא קופי, דוגמה 1"
+      },
+      {
+       "src": "media/blog/ad-grid/old-007-s.webp",
+       "full": "media/blog/21aa29_26978be91eca4e91917d3fe86a4bbcbe.jpg",
+       "ratio": "1200 / 733",
+       "alt": "מודעה ללא קופי, דוגמה 2"
+      },
+      {
+       "src": "media/blog/ad-grid/old-008-s.webp",
+       "full": "media/blog/21aa29_1b79228388c74fcaaebd5ed9e099f3cc.jpg",
+       "ratio": "880 / 822",
+       "alt": "מודעה ללא קופי, דוגמה 3"
+      },
+      {
+       "src": "media/blog/ad-grid/old-009-s.webp",
+       "full": "media/blog/21aa29_da732f556c07409b9bf5e9befe5c415d.jpg",
+       "ratio": "564 / 388",
+       "alt": "מודעה ללא קופי, דוגמה 4"
+      },
+      {
+       "src": "media/blog/ad-grid/old-010-s.webp",
+       "full": "media/blog/21aa29_12fa1458009e4eb993c461992002edcf.jpg",
+       "ratio": "880 / 1100",
+       "alt": "מודעה ללא קופי, דוגמה 5"
+      },
+      {
+       "src": "media/blog/ad-grid/old-011-s.webp",
+       "full": "media/blog/21aa29_5397f17ee03b4a24a474e9bd1a95159c.jpg",
+       "ratio": "729 / 475",
+       "alt": "מודעה ללא קופי, דוגמה 6"
+      },
+      {
+       "src": "media/blog/ad-grid/old-012-s.webp",
+       "full": "media/blog/21aa29_cb38054643f14082b669ff7b27951366.jpg",
+       "ratio": "880 / 623",
+       "alt": "מודעה ללא קופי, דוגמה 7"
+      },
+      {
+       "src": "media/blog/ad-grid/old-013-s.webp",
+       "full": "media/blog/21aa29_585cf8cde0bf45a5b2fadb7c1dd2875e.jpg",
+       "ratio": "563 / 766",
+       "alt": "מודעה ללא קופי, דוגמה 8"
+      },
+      {
+       "src": "media/blog/ad-grid/old-014-s.webp",
+       "full": "media/blog/21aa29_32c98eaa48974bbcb4ddfd49eea90a1e.jpg",
+       "ratio": "1024 / 930",
+       "alt": "מודעה ללא קופי, דוגמה 9"
+      },
+      {
+       "src": "media/blog/ad-grid/old-015-s.webp",
+       "full": "media/blog/21aa29_9266c335d12f4f209cc7c21516beced2.jpg",
+       "ratio": "564 / 708",
+       "alt": "מודעה ללא קופי, דוגמה 10"
+      },
+      {
+       "src": "media/blog/ad-grid/old-016-s.webp",
+       "full": "media/blog/21aa29_874b99ba23a04cf5b4eec2af226ac218.jpg",
+       "ratio": "880 / 587",
+       "alt": "מודעה ללא קופי, דוגמה 11"
+      },
+      {
+       "src": "media/blog/ad-grid/old-017-s.webp",
+       "full": "media/blog/21aa29_a59b32b1549c4f75b9a2a01f8173d366.jpg",
+       "ratio": "1276 / 1800",
+       "alt": "מודעה ללא קופי, דוגמה 12"
+      },
+      {
+       "src": "media/blog/ad-grid/old-018-s.webp",
+       "full": "media/blog/21aa29_b78c5a9f74074aa1b282c68e392961cd.jpg",
+       "ratio": "1276 / 1800",
+       "alt": "מודעה ללא קופי, דוגמה 13"
+      },
+      {
+       "src": "media/blog/ad-grid/old-019-s.webp",
+       "full": "media/blog/21aa29_3cb3fa8134994f4aa93ff3a1be011b69.jpg",
+       "ratio": "539 / 675",
+       "alt": "מודעה ללא קופי, דוגמה 14"
+      }
+     ]
     },
     {
      "type": "p",
      "text": "אפשר להבחין שכל הסידורים מאוד דומים. להלן אינפוגרפיקה המסבירה את הגריד של המודעות השונות:"
     },
     {
-     "type": "img",
-     "src": "media/blog/21aa29_5218ddd3fc344ad2b08ffc778bcdbb7b.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_0474ff9a54bf496f8815608c0ffe8e41.jpg"
+     "type": "gallery",
+     "title": "הגריד של המודעות",
+     "row": true,
+     "items": [
+      {
+       "src": "media/blog/ad-grid/old-021-s.webp",
+       "full": "media/blog/21aa29_5218ddd3fc344ad2b08ffc778bcdbb7b.jpg",
+       "ratio": "1088 / 1610",
+       "alt": "הגריד של המודעות, דוגמה 1"
+      },
+      {
+       "src": "media/blog/ad-grid/old-022-s.webp",
+       "full": "media/blog/21aa29_0474ff9a54bf496f8815608c0ffe8e41.jpg",
+       "ratio": "1400 / 1400",
+       "alt": "הגריד של המודעות, דוגמה 2"
+      }
+     ]
     },
     {
      "type": "h",
@@ -6384,24 +6430,41 @@ window.MG = {
      "text": "במודעות שבהן אין לוגו, המוצר עצמו מתפקד בתור הקופי וניתן להוסיף קופי אם צריך. זה מאוד דומה לדוגמה הקודמת של מודעה ללא קופי."
     },
     {
-     "type": "img",
-     "src": "media/blog/21aa29_a2d4e62350b04c2ea05a741c189cc520.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_5452347883f641dc8eee288c7c831e66.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_b688209128944f4e82c24aeb2690197a.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_e6e3cc572c7845839730347b19b1c220.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_10b08ea83d0d43a0b35f577462b550a9.jpg"
+     "type": "gallery",
+     "title": "מודעה ללא לוגו",
+     "wide": true,
+     "items": [
+      {
+       "src": "media/blog/ad-grid/old-025-s.webp",
+       "full": "media/blog/21aa29_a2d4e62350b04c2ea05a741c189cc520.jpg",
+       "ratio": "880 / 569",
+       "alt": "מודעה ללא לוגו, דוגמה 1"
+      },
+      {
+       "src": "media/blog/ad-grid/old-026-s.webp",
+       "full": "media/blog/21aa29_5452347883f641dc8eee288c7c831e66.jpg",
+       "ratio": "880 / 569",
+       "alt": "מודעה ללא לוגו, דוגמה 2"
+      },
+      {
+       "src": "media/blog/ad-grid/old-027-s.webp",
+       "full": "media/blog/21aa29_b688209128944f4e82c24aeb2690197a.jpg",
+       "ratio": "564 / 564",
+       "alt": "מודעה ללא לוגו, דוגמה 3"
+      },
+      {
+       "src": "media/blog/ad-grid/old-028-s.webp",
+       "full": "media/blog/21aa29_e6e3cc572c7845839730347b19b1c220.jpg",
+       "ratio": "500 / 724",
+       "alt": "מודעה ללא לוגו, דוגמה 4"
+      },
+      {
+       "src": "media/blog/ad-grid/old-029-s.webp",
+       "full": "media/blog/21aa29_10b08ea83d0d43a0b35f577462b550a9.jpg",
+       "ratio": "384 / 575",
+       "alt": "מודעה ללא לוגו, דוגמה 5"
+      }
+     ]
     },
     {
      "type": "h",
@@ -6413,96 +6476,156 @@ window.MG = {
      "dir": "rtl"
     },
     {
-     "type": "img",
-     "src": "media/blog/21aa29_fffaac1a902c44e890c2c207f29e8e00.jpg"
+     "type": "gallery",
+     "title": "מודעה עם קופי ועם לוגו",
+     "wide": true,
+     "items": [
+      {
+       "src": "media/blog/ad-grid/old-032-s.webp",
+       "full": "media/blog/21aa29_fffaac1a902c44e890c2c207f29e8e00.jpg",
+       "ratio": "880 / 592",
+       "alt": "מודעה עם קופי ועם לוגו, דוגמה 1"
+      },
+      {
+       "src": "media/blog/ad-grid/old-033-s.webp",
+       "full": "media/blog/21aa29_fadaa3d78ec447f591ddbae1678cdd5b.jpg",
+       "ratio": "880 / 616",
+       "alt": "מודעה עם קופי ועם לוגו, דוגמה 2"
+      },
+      {
+       "src": "media/blog/ad-grid/old-034-s.webp",
+       "full": "media/blog/21aa29_749bb7009a7d4e75900a19c32cec5ae9.jpg",
+       "ratio": "880 / 1245",
+       "alt": "מודעה עם קופי ועם לוגו, דוגמה 3"
+      },
+      {
+       "src": "media/blog/ad-grid/old-035-s.webp",
+       "full": "media/blog/21aa29_bea948efab0c4188ade3003474c3059a.jpg",
+       "ratio": "880 / 1245",
+       "alt": "מודעה עם קופי ועם לוגו, דוגמה 4"
+      },
+      {
+       "src": "media/blog/ad-grid/old-036-s.webp",
+       "full": "media/blog/21aa29_c667a9aa37584d12979615e1337aef5f.jpg",
+       "ratio": "880 / 1173",
+       "alt": "מודעה עם קופי ועם לוגו, דוגמה 5"
+      },
+      {
+       "src": "media/blog/ad-grid/old-037-s.webp",
+       "full": "media/blog/21aa29_78a94334c237473ebc3f136e04deed4c.jpg",
+       "ratio": "880 / 576",
+       "alt": "מודעה עם קופי ועם לוגו, דוגמה 6"
+      },
+      {
+       "src": "media/blog/ad-grid/old-038-s.webp",
+       "full": "media/blog/21aa29_e615b2d57f16441cb32ec0b193fb228f.jpg",
+       "ratio": "880 / 576",
+       "alt": "מודעה עם קופי ועם לוגו, דוגמה 7"
+      },
+      {
+       "src": "media/blog/ad-grid/old-039-s.webp",
+       "full": "media/blog/21aa29_155806dd2373401486599365a969379a.jpg",
+       "ratio": "880 / 1245",
+       "alt": "מודעה עם קופי ועם לוגו, דוגמה 8"
+      },
+      {
+       "src": "media/blog/ad-grid/old-040-s.webp",
+       "full": "media/blog/21aa29_c751549d6e8a4d499dafd9bed2711ebc.jpg",
+       "ratio": "880 / 1245",
+       "alt": "מודעה עם קופי ועם לוגו, דוגמה 9"
+      },
+      {
+       "src": "media/blog/ad-grid/old-041-s.webp",
+       "full": "media/blog/21aa29_99e37e6801fc46b7a1cd080362e59673.jpg",
+       "ratio": "880 / 1245",
+       "alt": "מודעה עם קופי ועם לוגו, דוגמה 10"
+      },
+      {
+       "src": "media/blog/ad-grid/old-042-s.webp",
+       "full": "media/blog/21aa29_7ea51c309b654221bad2a0b1d8d9e7f3.jpg",
+       "ratio": "564 / 729",
+       "alt": "מודעה עם קופי ועם לוגו, דוגמה 11"
+      },
+      {
+       "src": "media/blog/ad-grid/old-043-s.webp",
+       "full": "media/blog/21aa29_3c1a7f4b34544cb492bb048cef3e74e3.jpg",
+       "ratio": "564 / 769",
+       "alt": "מודעה עם קופי ועם לוגו, דוגמה 12"
+      },
+      {
+       "src": "media/blog/ad-grid/old-044-s.webp",
+       "full": "media/blog/21aa29_5af3167413f44ffaa9baca968c053a61.jpg",
+       "ratio": "880 / 997",
+       "alt": "מודעה עם קופי ועם לוגו, דוגמה 13"
+      },
+      {
+       "src": "media/blog/ad-grid/old-045-s.webp",
+       "full": "media/blog/21aa29_83ceca0008324c438cf47eca391bc558.jpg",
+       "ratio": "880 / 1244",
+       "alt": "מודעה עם קופי ועם לוגו, דוגמה 14"
+      },
+      {
+       "src": "media/blog/ad-grid/old-046-s.webp",
+       "full": "media/blog/21aa29_69c96572e13144f185c606a12a53480d.jpg",
+       "ratio": "880 / 1275",
+       "alt": "מודעה עם קופי ועם לוגו, דוגמה 15"
+      },
+      {
+       "src": "media/blog/ad-grid/old-047-s.webp",
+       "full": "media/blog/21aa29_cabbd30a85f24d638743d5dca16535e9.jpg",
+       "ratio": "880 / 1275",
+       "alt": "מודעה עם קופי ועם לוגו, דוגמה 16"
+      },
+      {
+       "src": "media/blog/ad-grid/old-048-s.webp",
+       "full": "media/blog/21aa29_ff27974caa6c43b98af4d960f61b5e7f.jpg",
+       "ratio": "880 / 1280",
+       "alt": "מודעה עם קופי ועם לוגו, דוגמה 17"
+      },
+      {
+       "src": "media/blog/ad-grid/old-049-s.webp",
+       "full": "media/blog/21aa29_8c70b5b3299f4476bd35dfdc16b02777.jpg",
+       "ratio": "880 / 1173",
+       "alt": "מודעה עם קופי ועם לוגו, דוגמה 18"
+      },
+      {
+       "src": "media/blog/ad-grid/old-050-s.webp",
+       "full": "media/blog/21aa29_bf5c9643d8f1438a967662f13fd31d6f.jpg",
+       "ratio": "880 / 616",
+       "alt": "מודעה עם קופי ועם לוגו, דוגמה 19"
+      },
+      {
+       "src": "media/blog/ad-grid/old-051-s.webp",
+       "full": "media/blog/21aa29_06533f4d46264152b73afaa591d6586e.jpg",
+       "ratio": "600 / 279",
+       "alt": "מודעה עם קופי ועם לוגו, דוגמה 20"
+      },
+      {
+       "src": "media/blog/ad-grid/old-052-s.webp",
+       "full": "media/blog/21aa29_ee2d76429b8e42278197f2eff879d42e.jpg",
+       "ratio": "429 / 600",
+       "alt": "מודעה עם קופי ועם לוגו, דוגמה 21"
+      }
+     ]
     },
     {
-     "type": "img",
-     "src": "media/blog/21aa29_fadaa3d78ec447f591ddbae1678cdd5b.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_749bb7009a7d4e75900a19c32cec5ae9.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_bea948efab0c4188ade3003474c3059a.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_c667a9aa37584d12979615e1337aef5f.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_78a94334c237473ebc3f136e04deed4c.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_e615b2d57f16441cb32ec0b193fb228f.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_155806dd2373401486599365a969379a.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_c751549d6e8a4d499dafd9bed2711ebc.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_99e37e6801fc46b7a1cd080362e59673.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_7ea51c309b654221bad2a0b1d8d9e7f3.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_3c1a7f4b34544cb492bb048cef3e74e3.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_5af3167413f44ffaa9baca968c053a61.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_83ceca0008324c438cf47eca391bc558.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_69c96572e13144f185c606a12a53480d.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_cabbd30a85f24d638743d5dca16535e9.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_ff27974caa6c43b98af4d960f61b5e7f.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_8c70b5b3299f4476bd35dfdc16b02777.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_bf5c9643d8f1438a967662f13fd31d6f.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_06533f4d46264152b73afaa591d6586e.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_ee2d76429b8e42278197f2eff879d42e.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_ae643dccc7a44461bb53a44b92d005c3.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_6fbc36f8842e4fde898e4b6c2cc788d9.jpg"
+     "type": "gallery",
+     "title": "הגריד של המודעות",
+     "row": true,
+     "items": [
+      {
+       "src": "media/blog/ad-grid/old-053-s.webp",
+       "full": "media/blog/ad-grid/old-053.webp",
+       "ratio": "1400 / 2031",
+       "alt": "הגריד של המודעות, דוגמה 1"
+      },
+      {
+       "src": "media/blog/ad-grid/old-054-s.webp",
+       "full": "media/blog/21aa29_6fbc36f8842e4fde898e4b6c2cc788d9.jpg",
+       "ratio": "1400 / 1400",
+       "alt": "הגריד של המודעות, דוגמה 2"
+      }
+     ]
     },
     {
      "type": "h",
@@ -6513,116 +6636,179 @@ window.MG = {
      "text": "עיצוב זה חזק במיוחד כי הוא מראה לא רק את הלוגו אלה גם כיצד המוצר נראה ויוצר הטמעה של הרעיון אצל הצופה הצרכן."
     },
     {
-     "type": "img",
-     "src": "media/blog/21aa29_fd0545cf45d84141924b9f534246432b.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_3153c55cb208423382ba54000ceb05bf.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_e00636cbd5534fdf942f85d901cdd05e.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_adf18d9f063a44f4b9d1f65c7445c4ba.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_da5dcb9eff09441aae4b8e125b1f8ce8.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_d3d504be4d644a9983abbdbb48012e84.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_6b956d3ca6024cbca3101500011f19e5.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_be6ab036406243d8ba88d9aded7d2f10.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_86a6b180bb954ac69e3a476e2133621d.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_a269bc4c7437400cba879408e0289832.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_4bba59988e6e4fdebb0077d31c59b2c1.png"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_076746148b214c9c9424a1172751cf09.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_82a2f5627e6e4044bdaab370b09af945.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_7e405c5b9a08470389e036918b017f2f.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_f2ca7c1fda95445291337eb598dcf76c.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_974748b33a0044cfb73239a4f8f46921.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_2c78313a4c804d74845c59a63a1f2829.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_d9558ee753234a1588d0a19d0443f9aa.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_5da5ff145b9442b9bef48a5703105af0.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_5837b0cc80ef47bca5c5aafae3c9a818.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_cb654d3f83cf4c45a1f25cedb87e8825.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_719cbd0f0f3245e4bf01e05c507edf30.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_eb9ccc93def84576b379b54df3c216f8.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_9e178e9ce5be4d1aa6f3cd40b3bafa63.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_8be25a5891074683817c0fd1d8479560.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_362e0776b10b4e48b7b6a7790abf6fa6.webp"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_64697e12dafc4a2eba63921c8f56b0b4.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_dcbf434ba822471f9a82c6f0b9d034c4.jpg"
+     "type": "gallery",
+     "title": "מודעה עם קופי ותמונה של המוצר",
+     "wide": true,
+     "items": [
+      {
+       "src": "media/blog/ad-grid/old-057-s.webp",
+       "full": "media/blog/21aa29_fd0545cf45d84141924b9f534246432b.jpg",
+       "ratio": "564 / 793",
+       "alt": "מודעה עם קופי ותמונה של המוצר, דוגמה 1"
+      },
+      {
+       "src": "media/blog/ad-grid/old-058-s.webp",
+       "full": "media/blog/21aa29_3153c55cb208423382ba54000ceb05bf.jpg",
+       "ratio": "1200 / 849",
+       "alt": "מודעה עם קופי ותמונה של המוצר, דוגמה 2"
+      },
+      {
+       "src": "media/blog/ad-grid/old-059-s.webp",
+       "full": "media/blog/21aa29_e00636cbd5534fdf942f85d901cdd05e.jpg",
+       "ratio": "564 / 793",
+       "alt": "מודעה עם קופי ותמונה של המוצר, דוגמה 3"
+      },
+      {
+       "src": "media/blog/ad-grid/old-060-s.webp",
+       "full": "media/blog/21aa29_adf18d9f063a44f4b9d1f65c7445c4ba.jpg",
+       "ratio": "564 / 793",
+       "alt": "מודעה עם קופי ותמונה של המוצר, דוגמה 4"
+      },
+      {
+       "src": "media/blog/ad-grid/old-061-s.webp",
+       "full": "media/blog/21aa29_da5dcb9eff09441aae4b8e125b1f8ce8.jpg",
+       "ratio": "1131 / 1600",
+       "alt": "מודעה עם קופי ותמונה של המוצר, דוגמה 5"
+      },
+      {
+       "src": "media/blog/ad-grid/old-062-s.webp",
+       "full": "media/blog/21aa29_d3d504be4d644a9983abbdbb48012e84.jpg",
+       "ratio": "564 / 793",
+       "alt": "מודעה עם קופי ותמונה של המוצר, דוגמה 6"
+      },
+      {
+       "src": "media/blog/ad-grid/old-063-s.webp",
+       "full": "media/blog/21aa29_6b956d3ca6024cbca3101500011f19e5.jpg",
+       "ratio": "435 / 535",
+       "alt": "מודעה עם קופי ותמונה של המוצר, דוגמה 7"
+      },
+      {
+       "src": "media/blog/ad-grid/old-064-s.webp",
+       "full": "media/blog/21aa29_be6ab036406243d8ba88d9aded7d2f10.jpg",
+       "ratio": "500 / 677",
+       "alt": "מודעה עם קופי ותמונה של המוצר, דוגמה 8"
+      },
+      {
+       "src": "media/blog/ad-grid/old-065-s.webp",
+       "full": "media/blog/21aa29_86a6b180bb954ac69e3a476e2133621d.jpg",
+       "ratio": "564 / 1089",
+       "alt": "מודעה עם קופי ותמונה של המוצר, דוגמה 9"
+      },
+      {
+       "src": "media/blog/ad-grid/old-066-s.webp",
+       "full": "media/blog/21aa29_a269bc4c7437400cba879408e0289832.jpg",
+       "ratio": "564 / 796",
+       "alt": "מודעה עם קופי ותמונה של המוצר, דוגמה 10"
+      },
+      {
+       "src": "media/blog/ad-grid/old-067-s.webp",
+       "full": "media/blog/21aa29_4bba59988e6e4fdebb0077d31c59b2c1.png",
+       "ratio": "695 / 1046",
+       "alt": "מודעה עם קופי ותמונה של המוצר, דוגמה 11"
+      },
+      {
+       "src": "media/blog/ad-grid/old-068-s.webp",
+       "full": "media/blog/21aa29_076746148b214c9c9424a1172751cf09.jpg",
+       "ratio": "880 / 622",
+       "alt": "מודעה עם קופי ותמונה של המוצר, דוגמה 12"
+      },
+      {
+       "src": "media/blog/ad-grid/old-069-s.webp",
+       "full": "media/blog/21aa29_82a2f5627e6e4044bdaab370b09af945.jpg",
+       "ratio": "880 / 622",
+       "alt": "מודעה עם קופי ותמונה של המוצר, דוגמה 13"
+      },
+      {
+       "src": "media/blog/ad-grid/old-070-s.webp",
+       "full": "media/blog/21aa29_7e405c5b9a08470389e036918b017f2f.jpg",
+       "ratio": "880 / 622",
+       "alt": "מודעה עם קופי ותמונה של המוצר, דוגמה 14"
+      },
+      {
+       "src": "media/blog/ad-grid/old-071-s.webp",
+       "full": "media/blog/21aa29_f2ca7c1fda95445291337eb598dcf76c.jpg",
+       "ratio": "494 / 823",
+       "alt": "מודעה עם קופי ותמונה של המוצר, דוגמה 15"
+      },
+      {
+       "src": "media/blog/ad-grid/old-072-s.webp",
+       "full": "media/blog/21aa29_974748b33a0044cfb73239a4f8f46921.jpg",
+       "ratio": "564 / 797",
+       "alt": "מודעה עם קופי ותמונה של המוצר, דוגמה 16"
+      },
+      {
+       "src": "media/blog/ad-grid/old-073-s.webp",
+       "full": "media/blog/21aa29_2c78313a4c804d74845c59a63a1f2829.jpg",
+       "ratio": "563 / 785",
+       "alt": "מודעה עם קופי ותמונה של המוצר, דוגמה 17"
+      },
+      {
+       "src": "media/blog/ad-grid/old-074-s.webp",
+       "full": "media/blog/21aa29_d9558ee753234a1588d0a19d0443f9aa.jpg",
+       "ratio": "671 / 900",
+       "alt": "מודעה עם קופי ותמונה של המוצר, דוגמה 18"
+      },
+      {
+       "src": "media/blog/ad-grid/old-075-s.webp",
+       "full": "media/blog/21aa29_5da5ff145b9442b9bef48a5703105af0.jpg",
+       "ratio": "849 / 1200",
+       "alt": "מודעה עם קופי ותמונה של המוצר, דוגמה 19"
+      },
+      {
+       "src": "media/blog/ad-grid/old-076-s.webp",
+       "full": "media/blog/21aa29_5837b0cc80ef47bca5c5aafae3c9a818.jpg",
+       "ratio": "728 / 983",
+       "alt": "מודעה עם קופי ותמונה של המוצר, דוגמה 20"
+      },
+      {
+       "src": "media/blog/ad-grid/old-077-s.webp",
+       "full": "media/blog/ad-grid/old-077.webp",
+       "ratio": "7063 / 5008",
+       "alt": "מודעה עם קופי ותמונה של המוצר, דוגמה 21"
+      },
+      {
+       "src": "media/blog/ad-grid/old-078-s.webp",
+       "full": "media/blog/ad-grid/old-078.webp",
+       "ratio": "7063 / 5008",
+       "alt": "מודעה עם קופי ותמונה של המוצר, דוגמה 22"
+      },
+      {
+       "src": "media/blog/ad-grid/old-079-s.webp",
+       "full": "media/blog/ad-grid/old-079.webp",
+       "ratio": "7063 / 5008",
+       "alt": "מודעה עם קופי ותמונה של המוצר, דוגמה 23"
+      },
+      {
+       "src": "media/blog/ad-grid/old-080-s.webp",
+       "full": "media/blog/21aa29_9e178e9ce5be4d1aa6f3cd40b3bafa63.jpg",
+       "ratio": "450 / 591",
+       "alt": "מודעה עם קופי ותמונה של המוצר, דוגמה 24"
+      },
+      {
+       "src": "media/blog/ad-grid/old-081-s.webp",
+       "full": "media/blog/ad-grid/old-081.webp",
+       "ratio": "3000 / 2120",
+       "alt": "מודעה עם קופי ותמונה של המוצר, דוגמה 25"
+      },
+      {
+       "src": "media/blog/ad-grid/old-082-s.webp",
+       "full": "media/blog/21aa29_362e0776b10b4e48b7b6a7790abf6fa6.webp",
+       "ratio": "708 / 1024",
+       "alt": "מודעה עם קופי ותמונה של המוצר, דוגמה 26"
+      },
+      {
+       "src": "media/blog/ad-grid/old-083-s.webp",
+       "full": "media/blog/21aa29_64697e12dafc4a2eba63921c8f56b0b4.jpg",
+       "ratio": "564 / 816",
+       "alt": "מודעה עם קופי ותמונה של המוצר, דוגמה 27"
+      },
+      {
+       "src": "media/blog/ad-grid/old-084-s.webp",
+       "full": "media/blog/21aa29_dcbf434ba822471f9a82c6f0b9d034c4.jpg",
+       "ratio": "564 / 869",
+       "alt": "מודעה עם קופי ותמונה של המוצר, דוגמה 28"
+      }
+     ]
     },
     {
      "type": "p",
@@ -6646,40 +6832,65 @@ window.MG = {
      "text": "להלן דוגמאות של מודעות טיפוגרפיות בלבד ללא ויז'ואל:"
     },
     {
-     "type": "img",
-     "src": "media/blog/21aa29_339737a00f1742488c815b8763a70149.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_2df5a5d5455f4b229aea35d691da7dbc.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_1b4aca9900714530a6c8aa2a29185c0a.png"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_318b98f2e13944efb9d2eeadd9a6d730.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_29a2213b255d46d4aaf2e5bde23c5008.png"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_43848f3826d04942af5b04148aec96d6.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_5e10b939b84e466b82c1b05c47e61671.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_71aec7fb30c34e96b8bdd3d481a15d24.jpg"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_6137ac42116644e295a68c876e9f854e.jpg"
+     "type": "gallery",
+     "title": "מודעה טיפוגרפית בלבד",
+     "wide": true,
+     "items": [
+      {
+       "src": "media/blog/ad-grid/old-090-s.webp",
+       "full": "media/blog/21aa29_339737a00f1742488c815b8763a70149.jpg",
+       "ratio": "736 / 521",
+       "alt": "מודעה טיפוגרפית בלבד, דוגמה 1"
+      },
+      {
+       "src": "media/blog/ad-grid/old-091-s.webp",
+       "full": "media/blog/21aa29_2df5a5d5455f4b229aea35d691da7dbc.jpg",
+       "ratio": "880 / 1320",
+       "alt": "מודעה טיפוגרפית בלבד, דוגמה 2"
+      },
+      {
+       "src": "media/blog/ad-grid/old-092-s.webp",
+       "full": "media/blog/21aa29_1b4aca9900714530a6c8aa2a29185c0a.png",
+       "ratio": "754 / 960",
+       "alt": "מודעה טיפוגרפית בלבד, דוגמה 3"
+      },
+      {
+       "src": "media/blog/ad-grid/old-093-s.webp",
+       "full": "media/blog/21aa29_318b98f2e13944efb9d2eeadd9a6d730.jpg",
+       "ratio": "1120 / 1425",
+       "alt": "מודעה טיפוגרפית בלבד, דוגמה 4"
+      },
+      {
+       "src": "media/blog/ad-grid/old-094-s.webp",
+       "full": "media/blog/21aa29_29a2213b255d46d4aaf2e5bde23c5008.png",
+       "ratio": "754 / 960",
+       "alt": "מודעה טיפוגרפית בלבד, דוגמה 5"
+      },
+      {
+       "src": "media/blog/ad-grid/old-095-s.webp",
+       "full": "media/blog/ad-grid/old-095.webp",
+       "ratio": "2480 / 3508",
+       "alt": "מודעה טיפוגרפית בלבד, דוגמה 6"
+      },
+      {
+       "src": "media/blog/ad-grid/old-096-s.webp",
+       "full": "media/blog/ad-grid/old-096.webp",
+       "ratio": "2480 / 3508",
+       "alt": "מודעה טיפוגרפית בלבד, דוגמה 7"
+      },
+      {
+       "src": "media/blog/ad-grid/old-097-s.webp",
+       "full": "media/blog/21aa29_71aec7fb30c34e96b8bdd3d481a15d24.jpg",
+       "ratio": "1067 / 1600",
+       "alt": "מודעה טיפוגרפית בלבד, דוגמה 8"
+      },
+      {
+       "src": "media/blog/ad-grid/old-098-s.webp",
+       "full": "media/blog/21aa29_6137ac42116644e295a68c876e9f854e.jpg",
+       "ratio": "1067 / 1600",
+       "alt": "מודעה טיפוגרפית בלבד, דוגמה 9"
+      }
+     ]
     },
     {
      "type": "h",
@@ -6690,12 +6901,918 @@ window.MG = {
      "text": "הסטריפ יושב בדרך כלל מתחת לזויז'ואל ולא מפריע לו. לפעמים אפשר להכניס תמונה של מוצר שפולש קצת לשטח של המודעה."
     },
     {
-     "type": "img",
-     "src": "media/blog/21aa29_854ed0709eda4621a8fefc7dff4b895d.jpg"
+     "type": "gallery",
+     "title": "מודעה עם סטריפ מעוצב",
+     "row": true,
+     "items": [
+      {
+       "src": "media/blog/ad-grid/old-101-s.webp",
+       "full": "media/blog/21aa29_854ed0709eda4621a8fefc7dff4b895d.jpg",
+       "ratio": "1116 / 689",
+       "alt": "מודעה עם סטריפ מעוצב, דוגמה 1"
+      },
+      {
+       "src": "media/blog/ad-grid/old-102-s.webp",
+       "full": "media/blog/ad-grid/old-102.webp",
+       "ratio": "2971 / 2098",
+       "alt": "מודעה עם סטריפ מעוצב, דוגמה 2"
+      }
+     ]
+    },
+    {
+     "type": "hr"
+    },
+    {
+     "type": "h",
+     "text": "מסדרים את הבלאגן: הכוח של היררכיה וגריד",
+     "id": "grid-examples"
+    },
+    {
+     "type": "p",
+     "text": "מדריך חזותי להפיכת כאוס למערכת. בפרק הזה אני מראה מודעות מפורסמות מהעולם ומנתח את הגרידים שלהן, ואחר כך לוקח עבודות של סטודנטים ומראה איך שיפרתי להם את הגריד. לחיצה על תמונה מגדילה אותה.",
+     "dir": "rtl"
     },
     {
      "type": "img",
-     "src": "media/blog/21aa29_969e8084e7b14a1d87b2fedfea297685.jpg"
+     "src": "media/blog/ad-grid/01-1.webp",
+     "alt": "צורות מפוזרות בבלאגן שמסתדרות בתוך גריד"
+    },
+    {
+     "type": "quote",
+     "text": "הגרפיקה תמיד בשירות הקונספט"
+    },
+    {
+     "type": "h",
+     "text": "מודעות מהעולם עם שימוש חכם בגרידים",
+     "id": "grid-world"
+    },
+    {
+     "type": "h3",
+     "text": "הקופי ישירות על התמונה",
+     "dir": "rtl"
+    },
+    {
+     "type": "p",
+     "text": "נכון להיום זה הסידור הכי טרנדי, תראו אותו בכל מקום. כאשר התמונה מאפשרת, אפשר לשים את הקופי ישירות עליה, ולצידו לוגו או מוצר.",
+     "dir": "rtl"
+    },
+    {
+     "type": "gallery",
+     "title": "הקופי ישירות על התמונה",
+     "wide": true,
+     "items": [
+      {
+       "src": "media/blog/ad-grid/04-1-s.webp",
+       "full": "media/blog/ad-grid/04-1.webp",
+       "ratio": "1372 / 1944",
+       "alt": "מודעה של פלסטרים Band-Aid"
+      },
+      {
+       "src": "media/blog/ad-grid/05-2-s.webp",
+       "full": "media/blog/ad-grid/05-2.webp",
+       "ratio": "1896 / 1044",
+       "alt": "מודעה עם חתול אפור: Hard to look away"
+      },
+      {
+       "src": "media/blog/ad-grid/05-1-s.webp",
+       "full": "media/blog/ad-grid/05-1.webp",
+       "ratio": "1896 / 1046",
+       "alt": "מודעה של קליניקה Javier Prado: Back to school, back to accidents"
+      },
+      {
+       "src": "media/blog/ad-grid/05-3-s.webp",
+       "full": "media/blog/ad-grid/05-3.webp",
+       "ratio": "1896 / 1064",
+       "alt": "מודעה של Fiat ליום האם"
+      },
+      {
+       "src": "media/blog/ad-grid/05-4-s.webp",
+       "full": "media/blog/ad-grid/05-4.webp",
+       "ratio": "1896 / 1058",
+       "alt": "מודעה עם חתול ועליו כתר: Your pet has had enough of Christmas presents"
+      }
+     ]
+    },
+    {
+     "type": "h3",
+     "text": "מסגור פנימי ואזור מידע ייעודי",
+     "dir": "rtl"
+    },
+    {
+     "type": "p",
+     "text": "הקטנת הוויז'ואל למסגרת פנימית היוצרת שוליים לבנים רחבים, לצד ריכוז כל מרכיבי המותג באזור מידע תחתון קבוע.<br>השילוב בין המסגור הנקי לבין הפרדת הקריאייטיב מהמידע המסחרי יוצר היררכיה ברורה, מעניק תחושת פרימיום ומאפשר לרעיון הוויזואלי לקבל את מלוא תשומת הלב.",
+     "dir": "rtl"
+    },
+    {
+     "type": "gallery",
+     "title": "מסגור פנימי ואזור מידע ייעודי",
+     "row": true,
+     "items": [
+      {
+       "src": "media/blog/ad-grid/06-1-s.webp",
+       "full": "media/blog/ad-grid/06-1.webp",
+       "ratio": "1308 / 1944",
+       "alt": "מודעה של אספירין עם מסגרת לבנה",
+       "caption": "המודעה"
+      },
+      {
+       "src": "media/blog/ad-grid/06-2-s.webp",
+       "full": "media/blog/ad-grid/06-2.webp",
+       "ratio": "1308 / 1946",
+       "alt": "שרטוט הגריד של מודעת האספירין",
+       "caption": "הגריד שלה"
+      }
+     ]
+    },
+    {
+     "type": "h3",
+     "text": "סטריפ שהמוצר חורג ממנו",
+     "dir": "rtl"
+    },
+    {
+     "type": "p",
+     "text": "סטריפ בצבעי המותג מרכז את הלוגו והמסר בתחתית המודעה, בעוד המוצר חורג מגבולותיו ויוצר חיבור ישיר בין המותג לקריאייטיב.",
+     "dir": "rtl"
+    },
+    {
+     "type": "gallery",
+     "title": "סטריפ שהמוצר חורג ממנו",
+     "row": true,
+     "items": [
+      {
+       "src": "media/blog/ad-grid/07-1-s.webp",
+       "full": "media/blog/ad-grid/07-1.webp",
+       "ratio": "938 / 1670",
+       "alt": "מודעה של בירה BeLite"
+      },
+      {
+       "src": "media/blog/ad-grid/07-2-s.webp",
+       "full": "media/blog/ad-grid/07-2.webp",
+       "ratio": "1336 / 1672",
+       "alt": "מודעה של Eucerin"
+      },
+      {
+       "src": "media/blog/ad-grid/07-3-s.webp",
+       "full": "media/blog/ad-grid/07-3.webp",
+       "ratio": "1332 / 1672",
+       "alt": "מודעה של Dettol"
+      }
+     ]
+    },
+    {
+     "type": "h3",
+     "text": "שימוש חכם בשטח התמונה, ניגודיות ופורמט רחב",
+     "dir": "rtl"
+    },
+    {
+     "type": "gallery",
+     "title": "שימוש חכם בשטח התמונה",
+     "row": true,
+     "items": [
+      {
+       "src": "media/blog/ad-grid/08-1-s.webp",
+       "full": "media/blog/ad-grid/08-1.webp",
+       "ratio": "3118 / 1742",
+       "alt": "מודעה רחבה של Honda ליום האם"
+      }
+     ]
+    },
+    {
+     "type": "h3",
+     "text": "הסטריפ הצבעוני (בצבעי המותג)",
+     "dir": "rtl"
+    },
+    {
+     "type": "gallery",
+     "title": "הסטריפ הצבעוני",
+     "row": true,
+     "items": [
+      {
+       "src": "media/blog/ad-grid/09-1-s.webp",
+       "full": "media/blog/ad-grid/09-1.webp",
+       "ratio": "1170 / 1658",
+       "alt": "מודעה של קרם הגנה Flos-Lek"
+      },
+      {
+       "src": "media/blog/ad-grid/09-2-s.webp",
+       "full": "media/blog/ad-grid/09-2.webp",
+       "ratio": "1324 / 1656",
+       "alt": "מודעה של Nescafé"
+      },
+      {
+       "src": "media/blog/ad-grid/09-3-s.webp",
+       "full": "media/blog/ad-grid/09-3.webp",
+       "ratio": "1160 / 1656",
+       "alt": "מודעה של Studio Universal"
+      }
+     ]
+    },
+    {
+     "type": "h3",
+     "text": "\"הסטריפ המלוכלך\"",
+     "dir": "rtl"
+    },
+    {
+     "type": "gallery",
+     "title": "הסטריפ המלוכלך",
+     "row": true,
+     "items": [
+      {
+       "src": "media/blog/ad-grid/10-1-s.webp",
+       "full": "media/blog/ad-grid/10-1.webp",
+       "ratio": "1270 / 1712",
+       "alt": "מודעה נגד אלכוהוליזם: Suddenly it got scary?"
+      },
+      {
+       "src": "media/blog/ad-grid/10-2-s.webp",
+       "full": "media/blog/ad-grid/10-2.webp",
+       "ratio": "1132 / 1712",
+       "alt": "מודעה לבטיחות הולכי רגל: Don't tune out"
+      }
+     ]
+    },
+    {
+     "type": "h3",
+     "text": "גרידים מיוחדים",
+     "dir": "rtl"
+    },
+    {
+     "type": "gallery",
+     "title": "גרידים מיוחדים",
+     "wide": true,
+     "items": [
+      {
+       "src": "media/blog/ad-grid/11-1-s.webp",
+       "full": "media/blog/ad-grid/11-1.webp",
+       "ratio": "1172 / 1644",
+       "alt": "מודעה של קפה Fresco"
+      },
+      {
+       "src": "media/blog/ad-grid/11-2-s.webp",
+       "full": "media/blog/ad-grid/11-2.webp",
+       "ratio": "1280 / 1644",
+       "alt": "מודעה של Old Spice על החוף"
+      },
+      {
+       "src": "media/blog/ad-grid/11-3-s.webp",
+       "full": "media/blog/ad-grid/11-3.webp",
+       "ratio": "1160 / 1644",
+       "alt": "מודעה של Persil"
+      },
+      {
+       "src": "media/blog/ad-grid/12-1-s.webp",
+       "full": "media/blog/ad-grid/12-1.webp",
+       "ratio": "1134 / 1712",
+       "alt": "מודעה עם דוב קוטב: Zero is closer than you think"
+      },
+      {
+       "src": "media/blog/ad-grid/12-2-s.webp",
+       "full": "media/blog/ad-grid/12-2.webp",
+       "ratio": "1206 / 1712",
+       "alt": "מודעה של Festa della Musica"
+      },
+      {
+       "src": "media/blog/ad-grid/12-3-s.webp",
+       "full": "media/blog/ad-grid/12-3.webp",
+       "ratio": "1204 / 1712",
+       "alt": "מודעה של Old Spice בספרייה"
+      }
+     ]
+    },
+    {
+     "type": "h3",
+     "text": "איך זה נראה כשמסמנים את הגריד",
+     "dir": "rtl"
+    },
+    {
+     "type": "p",
+     "text": "אלה כמה מהמודעות שראיתם כאן. בתמונה הראשונה מסומנים האזורים שבהם יושבים הקופי, הלוגו והמוצר. בשנייה נשאר רק הגריד.",
+     "dir": "rtl"
+    },
+    {
+     "type": "gallery",
+     "title": "הגריד של המודעות",
+     "row": true,
+     "items": [
+      {
+       "src": "media/blog/ad-grid/13-1-s.webp",
+       "full": "media/blog/ad-grid/13-1.webp",
+       "ratio": "3010 / 2080",
+       "alt": "שבע מודעות עם סימון אזורי הקופי, הלוגו והמוצר",
+       "caption": "המודעות עם הסימון"
+      },
+      {
+       "src": "media/blog/ad-grid/14-1-s.webp",
+       "full": "media/blog/ad-grid/14-1.webp",
+       "ratio": "3010 / 2080",
+       "alt": "הגריד של אותן שבע מודעות בלי התמונות",
+       "caption": "רק הגריד"
+      }
+     ]
+    },
+    {
+     "type": "h3",
+     "text": "עשרה סידורים לאזור המידע התחתון",
+     "dir": "rtl"
+    },
+    {
+     "type": "p",
+     "text": "אזור המידע תופס 15 עד 20 אחוז מתחתית המודעה: כותרת, כותרת משנה, לוגו או מוצר. כל השאר שמור לוויז'ואל.",
+     "dir": "rtl"
+    },
+    {
+     "type": "gallery",
+     "title": "עשרה סידורים לאזור המידע התחתון",
+     "row": true,
+     "items": [
+      {
+       "src": "media/blog/ad-grid/15-1-s.webp",
+       "full": "media/blog/ad-grid/15-1.webp",
+       "ratio": "3338 / 1876",
+       "alt": "עשרה שרטוטים של סידורי כותרת, לוגו ומוצר בתחתית מודעה"
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "דוגמאות טובות של עבודות בוגרים",
+     "id": "grid-graduates"
+    },
+    {
+     "type": "h3",
+     "text": "פינוק",
+     "dir": "rtl"
+    },
+    {
+     "type": "p",
+     "text": "גריד תחתון קטן ולא פולשני, שימוש יעיל בשטח הריק, ושילוב טבעי של המיתוג והמוצר בתוך הקומפוזיציה.<br>הוויזואל נשאר מוקד המודעה והגריד תומך בו במקום להתחרות בו.",
+     "dir": "rtl"
+    },
+    {
+     "type": "gallery",
+     "title": "פינוק",
+     "row": true,
+     "items": [
+      {
+       "src": "media/blog/ad-grid/17-1-s.webp",
+       "full": "media/blog/ad-grid/17-1.webp",
+       "ratio": "1218 / 1724",
+       "alt": "פינוק, מודעה 1"
+      },
+      {
+       "src": "media/blog/ad-grid/17-2-s.webp",
+       "full": "media/blog/ad-grid/17-2.webp",
+       "ratio": "1218 / 1724",
+       "alt": "פינוק, מודעה 2"
+      },
+      {
+       "src": "media/blog/ad-grid/17-3-s.webp",
+       "full": "media/blog/ad-grid/17-3.webp",
+       "ratio": "1218 / 1724",
+       "alt": "פינוק, מודעה 3"
+      }
+     ]
+    },
+    {
+     "type": "h3",
+     "text": "ספוטיפיי",
+     "dir": "rtl"
+    },
+    {
+     "type": "p",
+     "text": "הגריד התחתון קומפקטי ומכיל רק את המידע ההכרחי, מבלי להשתלט על הפורמט. אזור הכותרת מנצל שטח ריק קיים ולכן אינו מתחרה בדמויות או ברעיון המרכזי. המיתוג ממוקם בתחתית בצורה עקבית וברורה, בעוד שהוויזואל מקבל את מרבית שטח המודעה ומוביל את תשומת הלב. התוצאה נקייה, מאוזנת ומתאימה לעבודה כסדרה אחידה.",
+     "dir": "rtl"
+    },
+    {
+     "type": "gallery",
+     "title": "ספוטיפיי",
+     "row": true,
+     "items": [
+      {
+       "src": "media/blog/ad-grid/18-1-s.webp",
+       "full": "media/blog/ad-grid/18-1.webp",
+       "ratio": "1218 / 1724",
+       "alt": "ספוטיפיי, מודעה 1"
+      },
+      {
+       "src": "media/blog/ad-grid/18-2-s.webp",
+       "full": "media/blog/ad-grid/18-2.webp",
+       "ratio": "1218 / 1724",
+       "alt": "ספוטיפיי, מודעה 2"
+      },
+      {
+       "src": "media/blog/ad-grid/18-3-s.webp",
+       "full": "media/blog/ad-grid/18-3.webp",
+       "ratio": "1218 / 1724",
+       "alt": "ספוטיפיי, מודעה 3"
+      }
+     ]
+    },
+    {
+     "type": "h3",
+     "text": "אחת מתשע, שלטי חוצות",
+     "dir": "rtl"
+    },
+    {
+     "type": "p",
+     "text": "טיפוגרפיה גדולה, מסר קצר ושימוש נרחב בשטח ריק מאפשרים קליטה מהירה גם בנסיעה או בהליכה.<br>הניגודיות הגבוהה וההיררכיה הברורה מחזקות את הנראות, בעוד שהגריד האחיד מתאים ליצירת סדרת שלטי חוצות עקבית וזכירה.",
+     "dir": "rtl"
+    },
+    {
+     "type": "gallery",
+     "title": "אחת מתשע, שלטי חוצות",
+     "wide": true,
+     "items": [
+      {
+       "src": "media/blog/ad-grid/19-1-s.webp",
+       "full": "media/blog/ad-grid/19-1.webp",
+       "ratio": "722 / 1022",
+       "alt": "אחת מתשע, שלט חוצות 1"
+      },
+      {
+       "src": "media/blog/ad-grid/19-2-s.webp",
+       "full": "media/blog/ad-grid/19-2.webp",
+       "ratio": "722 / 1022",
+       "alt": "אחת מתשע, שלט חוצות 2"
+      },
+      {
+       "src": "media/blog/ad-grid/19-3-s.webp",
+       "full": "media/blog/ad-grid/19-3.webp",
+       "ratio": "722 / 1024",
+       "alt": "אחת מתשע, שלט חוצות 3"
+      },
+      {
+       "src": "media/blog/ad-grid/19-4-s.webp",
+       "full": "media/blog/ad-grid/19-4.webp",
+       "ratio": "722 / 1024",
+       "alt": "אחת מתשע, שלט חוצות 4"
+      },
+      {
+       "src": "media/blog/ad-grid/19-5-s.webp",
+       "full": "media/blog/ad-grid/19-5.webp",
+       "ratio": "722 / 1024",
+       "alt": "אחת מתשע, שלט חוצות 5"
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "עבודות בוגרים וכיצד לשפר אותן",
+     "id": "grid-before-after"
+    },
+    {
+     "type": "h3",
+     "text": "נינג'ה",
+     "dir": "rtl"
+    },
+    {
+     "type": "compare",
+     "title": "נינג'ה",
+     "before": {
+      "text": "הטקסט ענק מדי, צף באמצע בלי גריד, והכל באותו משקל, אז אין היררכיה ואין לעין לאן ללכת. ויש מסגרת לבנה ענקית ללא סיבה.",
+      "items": [
+       {
+        "src": "media/blog/ad-grid/21-1-s.webp",
+        "full": "media/blog/ad-grid/21-1.webp",
+        "ratio": "1238 / 874",
+        "alt": "נינג'ה, לפני, מודעה 1"
+       },
+       {
+        "src": "media/blog/ad-grid/21-2-s.webp",
+        "full": "media/blog/ad-grid/21-2.webp",
+        "ratio": "1238 / 874",
+        "alt": "נינג'ה, לפני, מודעה 2"
+       },
+       {
+        "src": "media/blog/ad-grid/21-3-s.webp",
+        "full": "media/blog/ad-grid/21-3.webp",
+        "ratio": "1239 / 874",
+        "alt": "נינג'ה, לפני, מודעה 3"
+       }
+      ]
+     },
+     "after": {
+      "text": "3 אופציות גריד, כל אחת עובדת מצוין בפני עצמה.",
+      "items": [
+       {
+        "src": "media/blog/ad-grid/22-1-s.webp",
+        "full": "media/blog/ad-grid/22-1.webp",
+        "ratio": "1238 / 874",
+        "alt": "נינג'ה, אחרי, מודעה 1"
+       },
+       {
+        "src": "media/blog/ad-grid/22-2-s.webp",
+        "full": "media/blog/ad-grid/22-2.webp",
+        "ratio": "1238 / 874",
+        "alt": "נינג'ה, אחרי, מודעה 2"
+       },
+       {
+        "src": "media/blog/ad-grid/22-3-s.webp",
+        "full": "media/blog/ad-grid/22-3.webp",
+        "ratio": "1239 / 874",
+        "alt": "נינג'ה, אחרי, מודעה 3"
+       }
+      ]
+     }
+    },
+    {
+     "type": "h3",
+     "text": "סודהסטרים",
+     "dir": "rtl"
+    },
+    {
+     "type": "compare",
+     "title": "סודהסטרים",
+     "before": {
+      "text": "טקסט ענק, יותר מדי פונטים, בלי היררכיה. פשוט מעוצב רע.",
+      "items": [
+       {
+        "src": "media/blog/ad-grid/23-1-s.webp",
+        "full": "media/blog/ad-grid/23-1.webp",
+        "ratio": "1238 / 874",
+        "alt": "סודהסטרים, לפני, מודעה 1"
+       },
+       {
+        "src": "media/blog/ad-grid/23-2-s.webp",
+        "full": "media/blog/ad-grid/23-2.webp",
+        "ratio": "1238 / 874",
+        "alt": "סודהסטרים, לפני, מודעה 2"
+       },
+       {
+        "src": "media/blog/ad-grid/23-3-s.webp",
+        "full": "media/blog/ad-grid/23-3.webp",
+        "ratio": "1239 / 874",
+        "alt": "סודהסטרים, לפני, מודעה 3"
+       }
+      ]
+     },
+     "after": {
+      "text": "הטקסט קטן בהרבה ויושב בשקט בתחתית, והמסגרת האפורה ירדה. עכשיו הים מקבל את כל שטח המודעה.",
+      "items": [
+       {
+        "src": "media/blog/ad-grid/24-1-s.webp",
+        "full": "media/blog/ad-grid/24-1.webp",
+        "ratio": "1238 / 874",
+        "alt": "סודהסטרים, אחרי, מודעה 1"
+       },
+       {
+        "src": "media/blog/ad-grid/24-2-s.webp",
+        "full": "media/blog/ad-grid/24-2.webp",
+        "ratio": "1238 / 874",
+        "alt": "סודהסטרים, אחרי, מודעה 2"
+       },
+       {
+        "src": "media/blog/ad-grid/24-3-s.webp",
+        "full": "media/blog/ad-grid/24-3.webp",
+        "ratio": "1239 / 874",
+        "alt": "סודהסטרים, אחרי, מודעה 3"
+       }
+      ]
+     }
+    },
+    {
+     "type": "h3",
+     "text": "ד\"ר פישר אולטרסול",
+     "dir": "rtl"
+    },
+    {
+     "type": "compare",
+     "title": "ד\"ר פישר אולטרסול",
+     "before": {
+      "text": "הקופי, המוצר והלוגו גדולים מדי ביחס לפורמט ותופסים שטח נרחב מהמודעה. בנוסף, המוצר מרגיש מנותק מהקופי והאלמנטים אינם פועלים כמערכת עיצובית אחידה.",
+      "items": [
+       {
+        "src": "media/blog/ad-grid/25-1-s.webp",
+        "full": "media/blog/ad-grid/25-1.webp",
+        "ratio": "1218 / 1724",
+        "alt": "ד\"ר פישר אולטרסול, לפני, מודעה 1"
+       },
+       {
+        "src": "media/blog/ad-grid/25-2-s.webp",
+        "full": "media/blog/ad-grid/25-2.webp",
+        "ratio": "1218 / 1724",
+        "alt": "ד\"ר פישר אולטרסול, לפני, מודעה 2"
+       },
+       {
+        "src": "media/blog/ad-grid/25-3-s.webp",
+        "full": "media/blog/ad-grid/25-3.webp",
+        "ratio": "1218 / 1724",
+        "alt": "ד\"ר פישר אולטרסול, לפני, מודעה 3"
+       }
+      ]
+     },
+     "after": {
+      "text": "הגרידים החדשים מצמצמים את שטח האלמנטים השיווקיים, מחזקים את ההיררכיה החזותית ומשלבים את המוצר כחלק מהקומפוזיציה. התוצאה נקייה, מאוזנת וממוקדת יותר במסר ובוויזואל המרכזי.",
+      "items": [
+       {
+        "src": "media/blog/ad-grid/26-1-s.webp",
+        "full": "media/blog/ad-grid/26-1.webp",
+        "ratio": "1218 / 1724",
+        "alt": "ד\"ר פישר אולטרסול, אחרי, מודעה 1"
+       },
+       {
+        "src": "media/blog/ad-grid/26-2-s.webp",
+        "full": "media/blog/ad-grid/26-2.webp",
+        "ratio": "1218 / 1724",
+        "alt": "ד\"ר פישר אולטרסול, אחרי, מודעה 2"
+       },
+       {
+        "src": "media/blog/ad-grid/26-3-s.webp",
+        "full": "media/blog/ad-grid/26-3.webp",
+        "ratio": "1218 / 1724",
+        "alt": "ד\"ר פישר אולטרסול, אחרי, מודעה 3"
+       }
+      ]
+     }
+    },
+    {
+     "type": "h3",
+     "text": "WD-40",
+     "dir": "rtl"
+    },
+    {
+     "type": "compare",
+     "title": "WD-40",
+     "before": {
+      "text": "גריד התוכן גדול מדי. הפס הלבן השקוף בולט מדי מול הרקע, מתחרה בוויזואל המרכזי ויוצר הפרדה מיותרת שפוגעת בזרימת הקומפוזיציה.",
+      "items": [
+       {
+        "src": "media/blog/ad-grid/27-1-s.webp",
+        "full": "media/blog/ad-grid/27-1.webp",
+        "ratio": "1218 / 1724",
+        "alt": "WD-40, לפני, מודעה 1"
+       },
+       {
+        "src": "media/blog/ad-grid/27-2-s.webp",
+        "full": "media/blog/ad-grid/27-2.webp",
+        "ratio": "1218 / 1724",
+        "alt": "WD-40, לפני, מודעה 2"
+       },
+       {
+        "src": "media/blog/ad-grid/27-3-s.webp",
+        "full": "media/blog/ad-grid/27-3.webp",
+        "ratio": "1218 / 1724",
+        "alt": "WD-40, לפני, מודעה 3"
+       }
+      ]
+     },
+     "after": {
+      "text": "הגרידים החדשים מצמצמים את שטח התוכן, משלבים את המיתוג כחלק מהוויזואל ומאפשרים לתמונה לקבל נוכחות חזקה יותר. התוצאה מאוזנת, גמישה ופחות פולשנית ביחס לגריד המקורי.",
+      "items": [
+       {
+        "src": "media/blog/ad-grid/28-1-s.webp",
+        "full": "media/blog/ad-grid/28-1.webp",
+        "ratio": "1218 / 1724",
+        "alt": "WD-40, אחרי, מודעה 1"
+       },
+       {
+        "src": "media/blog/ad-grid/28-2-s.webp",
+        "full": "media/blog/ad-grid/28-2.webp",
+        "ratio": "1218 / 1724",
+        "alt": "WD-40, אחרי, מודעה 2"
+       },
+       {
+        "src": "media/blog/ad-grid/28-3-s.webp",
+        "full": "media/blog/ad-grid/28-3.webp",
+        "ratio": "1218 / 1724",
+        "alt": "WD-40, אחרי, מודעה 3"
+       }
+      ]
+     }
+    },
+    {
+     "type": "h3",
+     "text": "אחת מתשע, אל תיעלמי מהתמונה",
+     "dir": "rtl"
+    },
+    {
+     "type": "compare",
+     "title": "אחת מתשע, אל תיעלמי מהתמונה",
+     "before": {
+      "text": "גריד התוכן גדול מדי ותופס כמעט מחצית מהפורמט. הסרט הוורוד מושך תשומת לב רבה ומתחרה בוויזואל המרכזי. בנוסף, הכותרת גדולה ואגרסיבית ביחס למסר, מה שיוצר עומס חזותי ופוגע באיזון הקומפוזיציוני. התמונות עצמן נמתחו כדי להתאים למבנה הגריד, דבר שפוגע בפרופורציות הטבעיות ובאיכות החזותית של המודעות.",
+      "items": [
+       {
+        "src": "media/blog/ad-grid/29-1-s.webp",
+        "full": "media/blog/ad-grid/29-1.webp",
+        "ratio": "1218 / 1724",
+        "alt": "אחת מתשע, אל תיעלמי מהתמונה, לפני, מודעה 1"
+       },
+       {
+        "src": "media/blog/ad-grid/29-2-s.webp",
+        "full": "media/blog/ad-grid/29-2.webp",
+        "ratio": "1218 / 1724",
+        "alt": "אחת מתשע, אל תיעלמי מהתמונה, לפני, מודעה 2"
+       },
+       {
+        "src": "media/blog/ad-grid/29-3-s.webp",
+        "full": "media/blog/ad-grid/29-3.webp",
+        "ratio": "1218 / 1724",
+        "alt": "אחת מתשע, אל תיעלמי מהתמונה, לפני, מודעה 3"
+       }
+      ]
+     },
+     "after": {
+      "text": "שימרתי את קונספט ההיעלמות והרוח הרפאית, אך צמצמתי משמעותית את נוכחות הגריד והמיתוג. המידע השיווקי הועבר לאזורים קטנים ולא פולשניים, מה שמאפשר לרעיון המרכזי לקבל את מלוא תשומת הלב ולייצר חוויה רגשית חזקה יותר.",
+      "items": [
+       {
+        "src": "media/blog/ad-grid/30-1-s.webp",
+        "full": "media/blog/ad-grid/30-1.webp",
+        "ratio": "1218 / 1724",
+        "alt": "אחת מתשע, אל תיעלמי מהתמונה, אחרי, מודעה 1"
+       },
+       {
+        "src": "media/blog/ad-grid/30-2-s.webp",
+        "full": "media/blog/ad-grid/30-2.webp",
+        "ratio": "1218 / 1724",
+        "alt": "אחת מתשע, אל תיעלמי מהתמונה, אחרי, מודעה 2"
+       },
+       {
+        "src": "media/blog/ad-grid/30-3-s.webp",
+        "full": "media/blog/ad-grid/30-3.webp",
+        "ratio": "1218 / 1724",
+        "alt": "אחת מתשע, אל תיעלמי מהתמונה, אחרי, מודעה 3"
+       }
+      ]
+     }
+    },
+    {
+     "type": "h3",
+     "text": "סנו K3, ריווח שורות",
+     "dir": "rtl"
+    },
+    {
+     "type": "compare",
+     "title": "סנו K3, ריווח שורות",
+     "before": {
+      "text": "ברירת המחדל של ריווח השורות הורסת כותרות.",
+      "items": [
+       {
+        "src": "media/blog/ad-grid/31-1-s.webp",
+        "full": "media/blog/ad-grid/31-1.webp",
+        "ratio": "1218 / 1724",
+        "alt": "סנו K3, ריווח שורות, לפני, מודעה 1"
+       },
+       {
+        "src": "media/blog/ad-grid/31-2-s.webp",
+        "full": "media/blog/ad-grid/31-2.webp",
+        "ratio": "1218 / 1724",
+        "alt": "סנו K3, ריווח שורות, לפני, מודעה 2"
+       },
+       {
+        "src": "media/blog/ad-grid/31-3-s.webp",
+        "full": "media/blog/ad-grid/31-3.webp",
+        "ratio": "1218 / 1724",
+        "alt": "סנו K3, ריווח שורות, לפני, מודעה 3"
+       }
+      ]
+     },
+     "after": {
+      "text": "זה בסדר להתערב ולשנות ריווח שורות.",
+      "items": [
+       {
+        "src": "media/blog/ad-grid/32-1-s.webp",
+        "full": "media/blog/ad-grid/32-1.webp",
+        "ratio": "1218 / 1724",
+        "alt": "סנו K3, ריווח שורות, אחרי, מודעה 1"
+       },
+       {
+        "src": "media/blog/ad-grid/32-2-s.webp",
+        "full": "media/blog/ad-grid/32-2.webp",
+        "ratio": "1218 / 1724",
+        "alt": "סנו K3, ריווח שורות, אחרי, מודעה 2"
+       },
+       {
+        "src": "media/blog/ad-grid/32-3-s.webp",
+        "full": "media/blog/ad-grid/32-3.webp",
+        "ratio": "1218 / 1724",
+        "alt": "סנו K3, ריווח שורות, אחרי, מודעה 3"
+       }
+      ]
+     }
+    },
+    {
+     "type": "h3",
+     "text": "אחת מתשע, תחסכי לנו",
+     "dir": "rtl"
+    },
+    {
+     "type": "compare",
+     "title": "אחת מתשע, תחסכי לנו",
+     "before": {
+      "text": "האלמנטים התחתונים מפוזרים ויוצרים תחושת ניתוק מהכותרת הראשית. הקשר בין המסר, הנתון והלוגו אינו ברור מספיק.",
+      "items": [
+       {
+        "src": "media/blog/ad-grid/33-1-s.webp",
+        "full": "media/blog/ad-grid/33-1.webp",
+        "ratio": "1160 / 1642",
+        "alt": "אחת מתשע, תחסכי לנו, העיצוב המקורי"
+       }
+      ]
+     },
+     "after": {
+      "text": "הקטנת הכותרת ויצירת מרווחי נשימה משפרות את ההיררכיה, מחזקות את נוכחות הלוגו ויוצרות קומפוזיציה מאוזנת וקריאה יותר.",
+      "items": [
+       {
+        "src": "media/blog/ad-grid/33-2-s.webp",
+        "full": "media/blog/ad-grid/33-2.webp",
+        "ratio": "1158 / 1642",
+        "alt": "אחת מתשע, תחסכי לנו, עיצוב משופר"
+       }
+      ]
+     }
+    },
+    {
+     "type": "h3",
+     "text": "ספוטיפיי, מודעה טיפוגרפית",
+     "dir": "rtl"
+    },
+    {
+     "type": "compare",
+     "title": "ספוטיפיי, מודעה טיפוגרפית",
+     "before": {
+      "text": "הטקסט תופס שטח נרחב מהפורמט. ריבוי גדלים ומשקלים יוצר עומס חזותי. המסר המרכזי פחות בולט.",
+      "items": [
+       {
+        "src": "media/blog/ad-grid/34-1-s.webp",
+        "full": "media/blog/ad-grid/34-1.webp",
+        "ratio": "1160 / 1642",
+        "alt": "ספוטיפיי, מודעה טיפוגרפית, העיצוב המקורי"
+       }
+      ]
+     },
+     "after": {
+      "text": "צמצום האלמנטים למידע החיוני בלבד. שימוש יעיל יותר במרחב הריק. היררכיה ברורה יותר. מיקוד טוב יותר במסר המרכזי.",
+      "items": [
+       {
+        "src": "media/blog/ad-grid/34-2-s.webp",
+        "full": "media/blog/ad-grid/34-2.webp",
+        "ratio": "1158 / 1642",
+        "alt": "ספוטיפיי, מודעה טיפוגרפית, עיצוב משופר"
+       }
+      ]
+     }
+    },
+    {
+     "type": "h3",
+     "text": "ניקול",
+     "dir": "rtl"
+    },
+    {
+     "type": "compare",
+     "title": "ניקול",
+     "before": {
+      "text": "הגריד התחתון עמוס ולא מלוטש. בנוסף, הכותרת הגדולה והכחולה מושכת תשומת לב רבה ומתחרה ברעיון המרכזי של המודעה. השילוב בין הכותרת, הפס התחתון והלוגו יוצר עומס ופוגע באווירה המסתורית של הוויזואל.",
+      "items": [
+       {
+        "src": "media/blog/ad-grid/35-1-s.webp",
+        "full": "media/blog/ad-grid/35-1.webp",
+        "ratio": "1160 / 1642",
+        "alt": "ניקול, העיצוב המקורי"
+       }
+      ]
+     },
+     "after": {
+      "text": "שימוש נכון וחכם בחללים של המודעה. הכותרת הוקטנה ושולבה כחלק מהסצנה במקום להשתלט עליה. צמצום האלמנטים הגרפיים מאפשר לוויזואל להעביר את המסר בצורה חזקה, נקייה ומדויקת יותר.",
+      "items": [
+       {
+        "src": "media/blog/ad-grid/35-2-s.webp",
+        "full": "media/blog/ad-grid/35-2.webp",
+        "ratio": "1158 / 1642",
+        "alt": "ניקול, עיצוב משופר"
+       }
+      ]
+     }
+    },
+    {
+     "type": "h3",
+     "text": "שושקה",
+     "dir": "rtl"
+    },
+    {
+     "type": "compare",
+     "title": "שושקה",
+     "before": {
+      "text": "הטקסט על הקבר מרגיש מודבק ואינו משתלב באופן טבעי במצבה. כיום, גם באמצעות כלי AI פשוטים, ניתן להטמיע את הכיתוב בצורה אמינה ומשכנעת יותר. בנוסף, הלוגו בתחתית גדול ודומיננטי מדי, והטיפוגרפיה של הכותרת מרגישה מיושנת ואינה תומכת בשפה חזותית עכשווית.",
+      "items": [
+       {
+        "src": "media/blog/ad-grid/36-1-s.webp",
+        "full": "media/blog/ad-grid/36-1.webp",
+        "ratio": "1160 / 1642",
+        "alt": "שושקה, העיצוב המקורי"
+       }
+      ]
+     },
+     "after": {
+      "text": "הטקסט שולב באופן טבעי כחלק מהמצבה ולא כאלמנט מודבק. נוסף Gradient כהה בתחתית לשיפור הניגודיות והקריאות, תוך שמירה על הוויזואל. בנוסף, הקומפוזיציה הממורכזת מחזקת את מוקד המודעה ומייצרת היררכיה ברורה ומאוזנת יותר.",
+      "items": [
+       {
+        "src": "media/blog/ad-grid/36-2-s.webp",
+        "full": "media/blog/ad-grid/36-2.webp",
+        "ratio": "1158 / 1642",
+        "alt": "שושקה, עיצוב משופר"
+       }
+      ]
+     }
     }
    ]
   },

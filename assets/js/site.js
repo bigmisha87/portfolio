@@ -1114,15 +1114,25 @@
       const colsM = Math.max(1, parseInt(b.colsMobile, 10) || Math.min(cols, 2));
       const items = (b.items || []).filter((x) => x && x.src).map((x) => {
         const i = media.push({ image: x.full || x.src, ratio: x.ratio, title: x.title || b.title || "", note: x.caption || "" }) - 1;
-        return `<figure class="post-gal__item"><button class="post-gal__btn" type="button" data-g="${i}" aria-label="הגדלת התמונה"><img src="${esc(x.src)}" alt="${esc(x.alt || x.caption || "")}" loading="lazy" decoding="async"></button>${x.caption ? `<figcaption dir="auto">${x.caption}</figcaption>` : ""}</figure>`;
+        return `<figure class="post-gal__item"${b.row || b.wide ? ` style="--r:${+ratioNum(x.ratio).toFixed(4)}"` : ""}><button class="post-gal__btn" type="button" data-g="${i}" aria-label="הגדלת התמונה"><img src="${esc(x.src)}" alt="${esc(x.alt || x.caption || "")}" loading="lazy" decoding="async"></button>${x.caption ? `<figcaption dir="auto">${x.caption}</figcaption>` : ""}</figure>`;
       });
+      // wide: a whole collection from one side of the screen to the other (fillWide builds the rows)
+      if (b.wide && items.length) return `<div class="post-gal post-gal--wide">${items.join("")}</div>`;
+      // row: pictures of different shapes side by side at one height, nothing cropped
+      if (b.row && items.length) return `<div class="post-gal post-gal--row">${items.join("")}</div>`;
       return items.length ? `<div class="post-gal" style="--cols:${cols};--cols-m:${colsM};--ar:${esc(b.ratio || "1 / 1")}">${items.join("")}</div>` : "";
+    };
+    // before / after: each set in its own panel with its title and text on the right, side by side on a wide screen
+    const pack = (b, side, name) => {
+      const s = b[side] || {}, one = (s.items || []).length === 1;
+      return `<section class="post-pack post-pack--${side}${one ? " post-pack--one" : ""}"><div class="post-pack__txt"><h4>${name}</h4>${s.text ? `<p dir="auto">${s.text}</p>` : ""}</div>${gallery({ title: `${b.title || ""}, ${name}`, row: true, items: s.items })}</section>`;
     };
     // headings and paragraphs are the owner's own markup (links, bold words), so they go in as written
     const block = (b) => {
       if (b.type === "h") return `<h2${anchor(b)} dir="${dir(b)}" style="${look(b)}">${b.text || ""}</h2>`;
       if (b.type === "h3") return `<h3${anchor(b)} class="post-h3" dir="${dir(b)}">${b.text || ""}</h3>`;
       if (b.type === "gallery") return gallery(b);
+      if (b.type === "compare") return `<div class="post-compare">${pack(b, "before", "לפני")}${pack(b, "after", "אחרי")}</div>`;
       if (b.type === "facts") return `<dl class="post-facts">${(b.items || []).map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl>`;
       if (b.type === "table") return `<div class="post-table" tabindex="0"><table><thead><tr>${(b.head || []).map((h) => `<th scope="col">${h}</th>`).join("")}</tr></thead><tbody>${(b.rows || []).map((r) => `<tr>${r.map((c) => `<td>${c}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
       if (b.type === "hr") return `<hr class="post-hr">`;
@@ -1157,7 +1167,50 @@
       const b = e.target.closest("[data-g]");
       if (b) LB.open(media, +b.dataset.g, b);
     };
+    fillWide(host);
     if (p.nav && p.nav.length) postToc(p.nav);
+  }
+
+  /* wide galleries: split the pictures into rows that all fill the screen's width at about the same height.
+     Nothing is cropped and the order is kept; the rows are rebuilt when the screen's width changes. */
+  function fillWide(host) {
+    const gals = $$(".post-gal--wide", host).map((el) => ({ el, figs: $$(".post-gal__item", el) }));
+    if (!$(".post-gal--wide, .post-compare", host)) return;
+    let last = 0;
+    const build = () => {
+      const vw = document.documentElement.clientWidth;
+      if (vw === last) return;
+      last = vw;
+      host.style.setProperty("--vw", `${vw}px`);
+      const target = Math.min(420, Math.max(150, 90 + vw * 0.145)); // the row height we aim for: 150 on a phone, 300 on a laptop
+      gals.forEach(({ el, figs }) => {
+        const r = figs.map((f) => parseFloat(f.style.getPropertyValue("--r")) || 1);
+        const n = r.length, w = el.clientWidth, sum = r.reduce((a, b) => a + b, 0);
+        const rows = Math.min(n, Math.max(1, Math.round((sum * target) / w)));
+        const ideal = sum / rows;
+        // the most even split into that many rows
+        const at = [0];
+        r.forEach((x, i) => at.push(at[i] + x));
+        const best = Array.from({ length: rows + 1 }, () => Array(n + 1).fill(Infinity));
+        const cut = best.map((x) => x.map(() => 0));
+        best[0][0] = 0;
+        for (let k = 1; k <= rows; k++) for (let j = k; j <= n; j++) for (let i = k - 1; i < j; i++) {
+          const c = best[k - 1][i] + (at[j] - at[i] - ideal) ** 2;
+          if (c < best[k][j]) { best[k][j] = c; cut[k][j] = i; }
+        }
+        const out = [];
+        for (let k = rows, j = n; k > 0; k--) {
+          const row = document.createElement("div"), i = cut[k][j];
+          row.className = "post-gal__row";
+          row.append(...figs.slice(i, j));
+          out.unshift(row);
+          j = i;
+        }
+        el.replaceChildren(...out);
+      });
+    };
+    build();
+    addEventListener("resize", build);
   }
 
   /* a long post can carry a side menu (post.nav: links to heading ids, and group labels) with a red line that
