@@ -22,7 +22,7 @@
 html { -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--ground); color: var(--ink); font: 400 var(--t-body)/1.65 var(--body); }
 /* film grain, dark only */
-body::after { content: ""; position: fixed; inset: 0; z-index: 50; pointer-events: none; opacity: .06; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+body::after { content: ""; position: fixed; inset: 0; z-index: 50; pointer-events: none; opacity: .06; background: image-set(url("../../assets/img/grain-b.webp") 1x, url("../../assets/img/grain-b@2x.webp") 2x) 0 0 / 220px; will-change: transform; }
 :root[data-theme="light"] body::after { display: none; }
 p, ul, ol, h1, h2, h3, h4, figure { margin: 0; }
 ul, ol { padding: 0; list-style: none; }
@@ -59,7 +59,7 @@ h3, h4 { font-weight: 700; line-height: 1.35; }
 .toc__list a[href="#hebrew"] { color: var(--red); } /* Misha wants the Hebrew guide to stand out */
 .toc__list a[href="#hebrew"]:hover { text-decoration: underline; }
 .toc__track { position: relative; width: 2px; background: var(--line); overflow: hidden; }
-.toc__track i { position: absolute; inset: 0; background: var(--clip); transform: scaleY(var(--p, 0)); transform-origin: top; }
+.toc__track i { position: absolute; inset: 0; background: var(--clip); transform: scaleY(0); transform-origin: top; will-change: transform; }
 .toc__top b { font-size: var(--t-m); }
 .tocbtn { font: 600 var(--t-s)/1 var(--body); }
 @media (min-width: 1200px) {

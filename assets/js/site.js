@@ -18,7 +18,6 @@
   let D = window.MG || { site: {}, home: {}, about: {}, services: [], process: { steps: [] }, contact: {}, sections: [] };
 
   if (hasGsap) {
-    if (window.ScrollTrigger) gsap.registerPlugin(ScrollTrigger);
     if (window.SplitText) gsap.registerPlugin(SplitText);
   }
 
@@ -47,19 +46,18 @@
     wide: '<svg viewBox="0 0 16 16" aria-hidden="true"><rect x="1.5" y="4.5" width="13" height="7" rx="1.5"/></svg>',
   };
 
-  /* ---------------- smooth scroll on one clock ---------------- */
-  let lenis = null;
+  /* ---------------- scroll ----------------
+     The browser scrolls the page by itself (31.12.2026): the smooth-scroll library moved it from code on every
+     frame, so any heavy picture or animation held the scroll back. Here we only listen, once per frame. */
   const scrollFeed = new Set();
   const scrollState = { y: 0, dir: 1 };
   function initScroll() {
-    if (motion() && window.Lenis && !touch()) {
-      lenis = new Lenis({ lerp: 0.11, wheelMultiplier: 1, anchors: { offset: -20 } });
-      lenis.on("scroll", (l) => { tickScroll(l.scroll); if (window.ScrollTrigger) ScrollTrigger.update(); });
-      gsap.ticker.add((t) => lenis && lenis.raf(t * 1000));
-      gsap.ticker.lagSmoothing(0);
-    } else {
-      addEventListener("scroll", () => tickScroll(scrollY), { passive: true });
-    }
+    let queued = false;
+    addEventListener("scroll", () => {
+      if (queued) return;
+      queued = true;
+      requestAnimationFrame(() => { queued = false; tickScroll(scrollY); });
+    }, { passive: true });
     tickScroll(scrollY);
   }
   function tickScroll(y) {
@@ -67,8 +65,8 @@
     scrollState.y = y;
     scrollFeed.forEach((fn) => fn(scrollState));
   }
-  const stopScroll = () => { lenis ? lenis.stop() : (document.body.style.overflow = "hidden"); };
-  const startScroll = () => { lenis ? lenis.start() : (document.body.style.overflow = ""); };
+  const stopScroll = () => { document.body.style.overflow = "hidden"; };
+  const startScroll = () => { document.body.style.overflow = ""; };
   // resolves once the page has loaded and fonts are in, when the masonry has its final heights
   const settled = () => {
     const loaded = document.readyState === "complete" ? Promise.resolve() : new Promise((r) => addEventListener("load", r, { once: true }));
@@ -76,8 +74,7 @@
   };
   function scrollToEl(el, offset = 0) {
     const y = el.getBoundingClientRect().top + scrollY - offset;
-    if (lenis) lenis.scrollTo(y, { duration: 1.1 });
-    else scrollTo({ top: y, behavior: reduced() ? "auto" : "smooth" });
+    scrollTo({ top: y, behavior: reduced() ? "auto" : "smooth" });
   }
 
   /* ---------------- header ---------------- */
@@ -400,7 +397,7 @@
       const sub = isVideo ? (it.client || it.group || "") : (it.note || it.group || "");
       const media = id
         ? `<img class="card__lo" src="${yt(id, "default")}" alt="" loading="lazy" decoding="async">
-           <img class="card__img" src="${yt(id, "maxresdefault")}" alt="" loading="lazy" decoding="async" data-yt="${id}">`
+           <img class="card__img" src="${yt(id, "maxresdefault")}"${ratioNum(it.ratio) > 1.7 && ratioNum(it.ratio) < 1.85 ? ` srcset="${yt(id, "sddefault")} 640w, ${yt(id, "maxresdefault")} 1280w" sizes="(max-width: 699px) 50vw, (max-width: 1099px) 33vw, (max-width: 1599px) 25vw, 20vw"` : ""} alt="" loading="lazy" decoding="async" data-yt="${id}">`
         : `<img class="card__img" src="${esc(it.thumb || it.image)}" alt="${esc(it.title || "")}" loading="lazy" decoding="async">`;
       return `<a class="card ${isVideo ? "card--video" : "card--image"}" href="${esc(isCase(it) ? caseHref(it) : it.video || it.image)}" data-i="${i}" ${id ? 'data-scrub' : ""}>
         <div class="card__frame" style="aspect-ratio:${r}">
@@ -444,19 +441,20 @@
       grid.classList.add("is-packed");
       measure();
       place($$(".card", grid));
-      if (window.ScrollTrigger) ScrollTrigger.refresh();
     }
 
+    // YouTube answers a missing size with a 120px placeholder (with srcset the browser reports the width it was laid out for)
+    const small = (im) => im.naturalWidth < (im.srcset ? innerWidth * 0.1 : 600);
     let cardIO = null;
     function watch(cards) {
       cards.forEach((card, k) => {
         const img = card.querySelector(".card__img");
         const done = () => card.classList.add("is-loaded");
         img.addEventListener("load", function () {
-          if (this.dataset.yt && this.naturalWidth < 600 && !this.dataset.fb) { this.dataset.fb = 1; this.src = yt(this.dataset.yt, "hqdefault"); return; }
+          if (this.dataset.yt && !this.dataset.fb && small(this)) { this.dataset.fb = 1; this.removeAttribute("srcset"); this.src = yt(this.dataset.yt, "hqdefault"); return; }
           done();
         });
-        img.addEventListener("error", function () { if (this.dataset.yt && !this.dataset.fb) { this.dataset.fb = 1; this.src = yt(this.dataset.yt, "hqdefault"); } else done(); });
+        img.addEventListener("error", function () { if (this.dataset.yt && !this.dataset.fb) { this.dataset.fb = 1; this.removeAttribute("srcset"); this.src = yt(this.dataset.yt, "hqdefault"); } else done(); });
         if (img.complete && img.naturalWidth) img.dispatchEvent(new Event("load"));
         if (!motion()) { card.classList.add("is-in"); return; }
         card.style.transitionDelay = `${(+card.dataset.col || 0) * 70 + Math.min(k, 6) * 15}ms`;
@@ -473,7 +471,7 @@
       grid.insertAdjacentHTML("beforeend", next.map((it, k) => cardHTML(it, start + k)).join(""));
       state.shown += next.length;
       const cards = $$(".card", grid).slice(start);
-      if (start === 0) packAll(); else { grid.classList.add("is-packed"); place(cards); if (window.ScrollTrigger) ScrollTrigger.refresh(); }
+      if (start === 0) packAll(); else { grid.classList.add("is-packed"); place(cards); }
       watch(cards);
       syncMore();
     }
@@ -680,12 +678,14 @@
         pause(true);
         LB.open([{ title: "שואוריל", video: reel.youtube, ratio: "16 / 9", group: D.site.name }], 0, $(".hero__frame"), () => { if (!userPaused) pause(false); });
       }));
-      // the reel tightens into a framed clip as the gallery arrives
-      if (motion() && window.ScrollTrigger) {
-        ScrollTrigger.create({ trigger: ".hero__frame", start: "top bottom", end: "bottom top",
-          onLeave: () => { onScreen = false; if (!userPaused) pause(true); },
-          onEnterBack: () => { onScreen = true; if (!userPaused && !LB.isOpen) pause(false); } });
-      }
+      // the background reel rests while it is off the screen
+      const frame = $(".hero__frame");
+      if (motion() && frame) new IntersectionObserver((es) => {
+        const on = es[es.length - 1].isIntersecting;
+        if (on === onScreen) return;
+        onScreen = on;
+        if (!userPaused && !(on && LB.isOpen)) pause(!on);
+      }).observe(frame);
     }
     return { init, render };
   })();
@@ -1039,6 +1039,13 @@
   const tagLabel = (t) => TAG_HE[t] || t;
   // a post with its own designed page (href) opens that page instead of the shared post template
   const postHref = (p) => p.href || `post.html?slug=${encodeURIComponent(p.slug)}`;
+  // pictures made by _tools/opt-images.js carry their size in the file name (x.1640x922.webp, with an 800px "-s" copy):
+  // the browser saves their place before they load, and a phone or a card takes the small one
+  const picAttrs = (src, sizes) => {
+    const m = /^media\/blog\/opt\/.+\.(\d+)x(\d+)\.webp$/.exec(src || "");
+    if (!m) return `src="${esc(src)}"`;
+    return `src="${esc(src)}" width="${m[1]}" height="${m[2]}"${+m[1] > 800 ? ` srcset="${esc(src.replace(/\.webp$/, "-s.webp"))} 800w, ${esc(src)} ${m[1]}w" sizes="${sizes}"` : ""}`;
+  };
   const postCover = (p) => p.cover || ((p.body || []).find((b) => b.type === "img") || {}).src || "";
 
   function renderBlog() {
@@ -1062,7 +1069,7 @@
     const card = (p) => {
       const c = postCover(p);
       return `<a class="post-card" href="${postHref(p)}">
-        <span class="post-card__cover">${c ? `<img src="${esc(c)}" alt="" loading="lazy" decoding="async">` : ""}</span>
+        <span class="post-card__cover">${c ? `<img ${picAttrs(c, "(max-width: 699px) 94vw, 420px")} alt="" loading="lazy" decoding="async">` : ""}</span>
         <span class="post-card__meta"><span class="post-card__tag">${esc(tagLabel(p.tag))}</span>${p.date ? `<span class="mono">${esc(p.date)}</span>` : ""}</span>
         <span class="post-card__title" dir="auto">${esc(p.title)}</span>
         ${p.excerpt ? `<span class="post-card__excerpt" dir="auto">${esc(p.excerpt)}</span>` : ""}
@@ -1140,7 +1147,7 @@
       if (b.type === "note") return `<p class="post-note" dir="${dir(b)}">${b.text || ""}</p>`;
       if (b.type === "p") return `<p dir="${dir(b)}" style="${look(b)}">${b.text || ""}</p>`;
       if (b.type === "quote") return `<blockquote dir="${dir(b)}">${b.text || ""}</blockquote>`;
-      if (b.type === "img") return b.src ? `<figure><img src="${esc(b.src)}" alt="${esc(b.alt || "")}" loading="lazy" decoding="async"></figure>` : "";
+      if (b.type === "img") return b.src ? `<figure><img ${picAttrs(b.src, "(max-width: 860px) 94vw, 1400px")} alt="${esc(b.alt || "")}" loading="lazy" decoding="async"></figure>` : "";
       if (b.type === "video") { const v = b.url || b.src || "", e = embed(v); return v ? `<figure class="post-video">${e ? `<iframe src="${esc(e)}" title="${esc(b.alt || "וידאו")}" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>` : `<video src="${esc(v)}" controls playsinline preload="metadata"></video>`}</figure>` : ""; }
       if (b.type === "file") return `<p class="post-file"><a class="btn" data-fill href="${esc(b.href || "#")}" download="${esc(b.name || b.text || "")}"><span aria-hidden="true">↓</span> <span dir="auto">${esc(b.text || "הורדה")}</span></a></p>`;
       return "";
@@ -1152,10 +1159,10 @@
         <h1 class="post-head__title display" dir="auto">${esc(p.title)}</h1>
         ${p.excerpt ? `<p class="post-head__lead" dir="auto">${esc(p.excerpt)}</p>` : ""}
       </header>
-      ${p.cover ? `<figure class="post-cover"><img src="${esc(p.cover)}" alt="" fetchpriority="high"></figure>` : ""}
+      ${p.cover ? `<figure class="post-cover"><img ${picAttrs(p.cover, "(max-width: 860px) 94vw, 1400px")} alt="" fetchpriority="high"></figure>` : ""}
       <div class="post-body">${(p.body || []).map(block).join("")}</div>
       ${posts.length > 1 ? `<a class="post-next" href="${postHref(next)}">
-        ${postCover(next) ? `<span class="post-next__img" aria-hidden="true"><img src="${esc(postCover(next))}" alt="" loading="lazy"></span>` : ""}
+        ${postCover(next) ? `<span class="post-next__img" aria-hidden="true"><img ${picAttrs(postCover(next), "320px")} alt="" loading="lazy" decoding="async"></span>` : ""}
         <span class="post-next__txt">
           <span class="post-next__label">הפוסט הבא</span>
           <span class="post-next__title" dir="auto">${esc(next.title)}</span>
@@ -1225,7 +1232,7 @@
         ? `<li class="post-toc__group" dir="auto">${esc(n.group)}</li>`
         : `<li><a href="#${esc(n.id)}" dir="auto">${esc(n.text)}</a></li>`).join("")}</ol>`;
     document.body.appendChild(toc);
-    const list = $(".post-toc__list", toc);
+    const list = $(".post-toc__list", toc), rail = $(".post-toc__track i", toc);
     const links = $$("a", toc);
     const targets = links.map((a) => document.getElementById(decodeURIComponent(a.hash.slice(1))));
     toc.addEventListener("click", (e) => {
@@ -1240,7 +1247,7 @@
     const update = () => {
       const r = host.getBoundingClientRect();
       const p = Math.min(1, Math.max(0, -r.top / Math.max(1, r.height - innerHeight)));
-      toc.style.setProperty("--p", p.toFixed(4));
+      rail.style.transform = `scaleY(${p.toFixed(4)})`;
       let i = -1;
       for (let k = 0; k < targets.length; k++) if (targets[k] && targets[k].getBoundingClientRect().top < innerHeight * 0.3) i = k;
       if (i !== cur) {
@@ -1308,7 +1315,7 @@
     renderAll();
     Hero.init();
     initForm();
-    const go = () => { intro(); if (window.ScrollTrigger) ScrollTrigger.refresh(); };
+    const go = () => { intro(); };
     if (document.fonts && motion()) Promise.race([document.fonts.ready, new Promise((r) => setTimeout(r, 900))]).then(go);
     else go();
     // a hash on load (#contact, or a gallery tab like #3d) after layout settles; #3d/<id> scrolls itself
@@ -1337,7 +1344,6 @@
           if (PAGE === "home") { Hero.render(); initForm(); }
           $$("[data-reveal]").forEach((x) => x.classList.add("is-in"));
           scrollTo(0, y);
-          if (window.ScrollTrigger) ScrollTrigger.refresh();
         } else if (e.data.type === "mg:scroll") {
           const t = $(e.data.to); if (t) scrollToEl(t, 60);
         }

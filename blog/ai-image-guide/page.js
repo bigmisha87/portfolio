@@ -29,7 +29,7 @@
     $(".empty").hidden = shown > 0;
     toc.classList.toggle("is-searching", !!filtered);
     highlight(words);
-    tocUpdate();
+    tocUpdate(); restSoon();
   }
   // mark the words that were searched for (only inside visible sections, never inside prompts' copy text)
   function highlight(words) {
@@ -84,10 +84,11 @@
   }
 
   // ---------- contents: open chapter, current section, red reading line ----------
-  var cur = null;
+  var cur = null, rail = $(".toc__track i"), tocTop = "";
   function tocUpdate() {
     var barH = bar.getBoundingClientRect().bottom;
-    document.documentElement.style.setProperty("--toc-top", Math.round(bar.offsetHeight + 8) + "px");
+    var tt = Math.round(bar.offsetHeight + 8) + "px";
+    if (tt !== tocTop) document.documentElement.style.setProperty("--toc-top", tocTop = tt);
     var line = Math.max(barH, 0) + window.innerHeight * 0.25, on = null;
     secs.forEach(function (s) { if (!s.hidden && s.getBoundingClientRect().top < line) on = s; });
     if (on !== cur) {
@@ -102,11 +103,25 @@
     }
     var c = $(".content"), top = c.getBoundingClientRect().top + window.scrollY, end = top + c.offsetHeight;
     var p = (window.scrollY + window.innerHeight * 0.4 - top) / Math.max(1, end - top - window.innerHeight * 0.6);
-    toc.style.setProperty("--p", Math.min(1, Math.max(0, p)).toFixed(4));
+    rail.style.transform = "scaleY(" + Math.min(1, Math.max(0, p)).toFixed(4) + ")";
   }
   var ticking = false;
   window.addEventListener("scroll", function () { if (!ticking) { ticking = true; requestAnimationFrame(function () { ticking = false; tocUpdate(); }); } }, { passive: true });
   window.addEventListener("resize", tocUpdate);
+
+  // a very long page: sections far from the screen are not drawn until they come near. Each keeps its real,
+  // measured height, so the scrollbar and the links in the contents stay exact.
+  var restW = 0, restT = 0;
+  function rest() {
+    if (!window.CSS || !CSS.supports("content-visibility", "auto")) return;
+    restW = window.innerWidth;
+    secs.forEach(function (s) { s.style.contentVisibility = ""; });
+    var hs = secs.map(function (s) { var c = getComputedStyle(s); return s.hidden ? 0 : s.getBoundingClientRect().height - parseFloat(c.paddingTop) - parseFloat(c.paddingBottom); });
+    secs.forEach(function (s, i) { if (hs[i] > 0) { s.style.containIntrinsicSize = "auto none auto " + hs[i].toFixed(2) + "px"; s.style.contentVisibility = "auto"; } });
+  }
+  function restSoon() { clearTimeout(restT); restT = setTimeout(rest, 250); }
+  window.addEventListener("load", function () { (document.fonts ? document.fonts.ready : Promise.resolve()).then(restSoon); });
+  window.addEventListener("resize", function () { if (window.innerWidth !== restW) restSoon(); });
 
   // drawer on smaller screens
   var tocBtn = $(".tocbtn"), shade = $(".toc-shade");

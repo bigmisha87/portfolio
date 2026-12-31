@@ -42,9 +42,7 @@
 *, *::before, *::after { box-sizing: border-box; }
 [hidden] { display: none !important; }
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; background: var(--ground); }
-html.lenis, html.lenis body { height: auto; }
-.lenis.lenis-smooth { scroll-behavior: auto !important; }
-.lenis.lenis-stopped { overflow: hidden; }
+@media (hover: hover) { html { scrollbar-gutter: stable; } } /* the page does not jump sideways when a viewer opens and scrolling stops */
 body {
   margin: 0;
   background: var(--ground);
@@ -110,7 +108,7 @@ html.curtain-in .curtain { clip-path: inset(0 0 0 0); }
   background: linear-gradient(to bottom, rgba(11, 11, 12, 0.7), rgba(11, 11, 12, 0));
   transition: opacity 0.4s;
 }
-.hdr.is-solid { background: rgba(11, 11, 12, 0.88); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+.hdr.is-solid { background: rgb(11, 11, 12); } /* no blur behind bars that sit over scrolling content: it is recomputed on every frame */
 .hdr.is-solid::before { opacity: 0; }
 html.hdr-away .hdr { translate: 0 -105%; }
 
@@ -274,7 +272,7 @@ html.hdr-away .hdr { translate: 0 -105%; }
   display: flex; align-items: center; gap: var(--space-xs);
   padding: var(--space-2xs); padding-inline-start: var(--space-s);
   border: 1px solid var(--line); border-radius: 99px;
-  background: rgba(20, 20, 22, 0.86); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+  background: rgb(20, 20, 22);
   transition: top 0.6s var(--ease-out), border-color 0.3s;
 }
 .prompt__label { flex: none; font-size: var(--t-s); color: var(--muted); }
@@ -331,21 +329,21 @@ html.motion .card.is-in { opacity: 1; translate: 0 0; }
 .card__frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .card__lo { image-rendering: pixelated; opacity: 0.9; }
 .card__img { opacity: 0; transition: scale 0.9s var(--ease-out); }
-.card.is-loaded .card__img { opacity: 1; animation: resolve 0.9s var(--ease-out) both; }
+.card.is-loaded .card__img { opacity: 1; animation: resolve 0.9s var(--ease-out); }
 .card__scrub { opacity: 0; pointer-events: none; }
 .card.is-scrubbing .card__scrub { opacity: 1; }
 .card__scan {
   position: absolute; inset-inline: 0; top: 0; height: 2px; z-index: 3; pointer-events: none;
   background: var(--accent); box-shadow: 0 0 14px 2px rgba(255, 59, 47, 0.55); opacity: 0;
 }
-.card.is-loaded .card__scan { animation: scan 0.9s var(--ease-out) both; }
+.card.is-loaded .card__scan { animation: scan 0.9s var(--ease-out); }
 .card__bar { position: absolute; inset-inline: 0; bottom: 0; height: 3px; z-index: 3; background: rgba(0, 0, 0, 0.35); opacity: 0; transition: opacity 0.25s; }
 .card__bar i { position: absolute; left: 0; top: 0; bottom: 0; width: 0; background: var(--accent); }
 .card.is-scrubbing .card__bar { opacity: 1; }
 .card__play {
   position: absolute; z-index: 2; left: 12px; bottom: 12px;
   width: 42px; height: 42px; border-radius: 50%;
-  background: rgba(11, 11, 12, 0.55); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+  background: rgba(11, 11, 12, 0.72);
   display: grid; place-items: center;
   transition: background-color 0.3s, scale 0.45s var(--ease-out);
 }
@@ -778,7 +776,7 @@ html { font-size: var(--t-root); }
 .post-head__title { font-size: var(--t-xl); line-height: 1.05; }
 .post-head__lead { color: var(--muted); font-size: var(--t-m); font-weight: 300; }
 .post-cover { margin-bottom: var(--space-l); border-radius: var(--radius); overflow: clip; }
-.post-cover img { width: 100%; }
+.post-cover img { width: 100%; height: auto; }
 .post-body { display: grid; gap: 1.1em; font-size: var(--t-body); line-height: 1.8; }
 .post-body h2 { font-family: var(--f-display); font-weight: 700; font-size: var(--t-l); line-height: 1.1; margin-top: 0.8em; }
 .post-body p { color: rgba(242, 239, 233, 0.86); }
@@ -786,7 +784,7 @@ html { font-size: var(--t-root); }
 .post-body a { color: var(--accent-2); text-decoration: underline; text-decoration-color: var(--accent-2); text-underline-offset: 0.2em; }
 .post-body b, .post-body strong { color: var(--ink); font-weight: 600; }
 .post-body figure { margin: 0.6em 0; }
-.post-body figure img { width: 100%; border-radius: var(--radius); }
+.post-body figure img { width: 100%; height: auto; border-radius: var(--radius); }
 .post-body blockquote { margin: 0.4em 0; padding-inline-start: var(--space-s); border-inline-start: 3px solid rgba(242, 239, 233, 0.35); font-size: var(--t-m); }
 .post-video { aspect-ratio: 16 / 9; border-radius: var(--radius); overflow: clip; background: #000; }
 .post-video iframe, .post-video video { width: 100%; height: 100%; border: 0; }
@@ -925,7 +923,7 @@ html { font-size: var(--t-root); }
 }
 .post-toc.is-hidden { opacity: 0; pointer-events: none; }
 .post-toc__track { flex: none; position: relative; width: 2px; border-radius: 2px; background: var(--line); overflow: hidden; }
-.post-toc__track i { position: absolute; inset: 0; background: var(--accent); transform: scaleY(var(--p, 0)); transform-origin: top; }
+.post-toc__track i { position: absolute; inset: 0; background: var(--accent); transform: scaleY(0); transform-origin: top; will-change: transform; }
 .post-toc__list { list-style: none; margin: 0; padding: 0 0 var(--space-m); overflow-y: auto; scrollbar-width: none; display: grid; align-content: start; font-size: var(--t-xs); line-height: 1.35; }
 .post-toc__list::-webkit-scrollbar { display: none; }
 .post-toc__group { margin-top: var(--space-xs); padding-bottom: 2px; color: var(--ink); font-size: var(--t-xxs); font-weight: 600; }
@@ -958,8 +956,9 @@ body[data-page="blog"] { --page: 100vw; }
    viewport or a screening room. Static (no animation), never coloured, never red. */
 body::after {
   content: ""; position: fixed; inset: 0; z-index: 149; pointer-events: none;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-  opacity: 0.07;
+  background-image: image-set(url("../img/grain-a.webp") 1x, url("../img/grain-a@2x.webp") 2x);
+  background-size: 180px; opacity: 0.07;
+  will-change: transform; /* its own layer: a ready-made picture (assets/img/grain-a), so scrolling never redraws the noise */
 }
 
 /* 10.11.2026: "דברו איתי" in the header: smaller (the scale's --t-s), no frame, turquoise on hover (no fill) */

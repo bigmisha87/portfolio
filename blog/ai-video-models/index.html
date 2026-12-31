@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karantina:wght@700&family=IBM+Plex+Sans+Hebrew:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="page.css?v=6">
+<link rel="stylesheet" href="page.css?v=7">
 <link rel="stylesheet" href="../../assets/css/blog-nav.css?v=7">
 </head>
 <body>
@@ -378,7 +378,7 @@ Avoid: music, subtitles, on-screen text, extra speech, mouth moving in silence, 
     if (now && now !== last) { var r = now.a.getBoundingClientRect(), l = list.getBoundingClientRect(); if (r.top < l.top || r.bottom > l.bottom) list.scrollTop += r.top - l.top - l.height / 3; }
     last = now;
     var b = layout.getBoundingClientRect();
-    toc.style.setProperty("--p", Math.min(1, Math.max(0, -b.top / Math.max(1, b.height - innerHeight))).toFixed(4));
+    toc.querySelector(".toc__track i").style.transform = "scaleY(" + Math.min(1, Math.max(0, -b.top / Math.max(1, b.height - innerHeight))).toFixed(4) + ")";
     btn.hidden = b.top > innerHeight * 0.6;
   }
   function open(on) {

@@ -44,7 +44,7 @@ p { margin: 0; }
 
 /* red reading line on the right edge */
 .progress { position: fixed; z-index: 40; top: 0; bottom: 0; right: 0; width: 3px; background: var(--line); pointer-events: none; }
-.progress i { position: absolute; inset: 0; background: var(--accent); transform: scaleY(var(--p, 0)); transform-origin: top; }
+.progress i { position: absolute; inset: 0; background: var(--accent); transform: scaleY(0); transform-origin: top; will-change: transform; }
 
 /* ---------- hero ---------- */
 .hero { padding: var(--space-l-2xl) 0 var(--space-m-l); display: grid; gap: var(--space-s); }
@@ -73,7 +73,7 @@ pre { margin: 0; padding: var(--space-xs) var(--space-s); border-radius: 8px; ba
 .btn.is-done { border-color: var(--s-a); color: var(--s-a); }
 
 /* ---------- toolbars ---------- */
-.tools { position: sticky; top: 0; z-index: 20; display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2xs) var(--space-s); padding: var(--space-xs) 0; margin-bottom: var(--space-xs); background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+.tools { position: sticky; top: 0; z-index: 20; display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2xs) var(--space-s); padding: var(--space-xs) 0; margin-bottom: var(--space-xs); background: var(--bg); border-bottom: 1px solid var(--line); }
 .tools--research { position: static; }
 .seg { display: inline-flex; padding: 3px; border-radius: 99px; border: 1px solid var(--line-2); background: var(--card); }
 .seg button { border: 0; background: transparent; padding: var(--space-2xs) var(--space-s); border-radius: 99px; cursor: pointer; font-size: var(--t-xs); color: var(--muted); transition: background .2s, color .2s; }
@@ -272,6 +272,6 @@ h2 { font-size: var(--t-mid); }
 /* film grain over the dark page (same as the main site); the light theme stays clean */
 :root:not([data-theme="light"]) body::after {
   content: ""; position: fixed; inset: 0; z-index: 90; pointer-events: none;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-  opacity: 0.07;
+  background-image: image-set(url("../../assets/img/grain-a.webp") 1x, url("../../assets/img/grain-a@2x.webp") 2x);
+  background-size: 180px; opacity: 0.07; will-change: transform;
 }

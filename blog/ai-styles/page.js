@@ -35,10 +35,11 @@
 
   // ---------- side navigation with a track ----------
   var nav = $(".fnav"), navLinks = $$(".fnav__list a"), bar = $(".bar");
-  var navCur = -1;
+  var navCur = -1, rail = $(".fnav__track i"), navTop = "", navWait = false;
   function navUpdate() {
     var barRect = bar.getBoundingClientRect(), anchorTop = $(".bar-anchor").getBoundingClientRect().top;
-    nav.style.setProperty("--fnav-top", Math.round(Math.max(barRect.bottom, 0) + 24) + "px");
+    var nt = Math.round(Math.max(barRect.bottom, 0) + 24) + "px";
+    if (nt !== navTop) nav.style.setProperty("--fnav-top", navTop = nt);
     // only beside the gallery: hidden over the intro
     nav.classList.toggle("is-hidden", anchorTop > window.innerHeight * 0.5);
     // the full menu only where it fits beside the centred gallery
@@ -49,7 +50,7 @@
     if (shown.length) {
       var top = shown[0].getBoundingClientRect().top + window.scrollY, end = shown[shown.length - 1].getBoundingClientRect().bottom + window.scrollY;
       var p = (window.scrollY + window.innerHeight * 0.4 - top) / Math.max(1, end - top);
-      nav.style.setProperty("--p", Math.min(1, Math.max(0, p)).toFixed(4));
+      rail.style.transform = "scaleY(" + Math.min(1, Math.max(0, p)).toFixed(4) + ")";
     }
     navLinks.forEach(function (a) { a.parentNode.hidden = $(a.hash).hidden; });
     var i = -1;
@@ -63,7 +64,7 @@
       window.scrollTo({ top: y, behavior: "smooth" });
     });
   });
-  window.addEventListener("scroll", navUpdate, { passive: true });
+  window.addEventListener("scroll", function () { if (!navWait) { navWait = true; requestAnimationFrame(function () { navWait = false; navUpdate(); }); } }, { passive: true });
   window.addEventListener("resize", navUpdate);
   navUpdate();
 

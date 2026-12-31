@@ -156,7 +156,7 @@
   function progress() {
     tick = false;
     var max = document.documentElement.scrollHeight - innerHeight;
-    bar.style.setProperty("--p", max > 0 ? Math.min(1, scrollY / max).toFixed(4) : 0);
+    if (bar) bar.querySelector("i").style.transform = "scaleY(" + (max > 0 ? Math.min(1, scrollY / max).toFixed(4) : 0) + ")";
   }
   addEventListener("scroll", function () { if (!tick) { tick = true; requestAnimationFrame(progress); } }, { passive: true });
   addEventListener("resize", progress);

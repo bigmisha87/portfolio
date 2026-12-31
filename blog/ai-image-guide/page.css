@@ -19,7 +19,7 @@ body { overflow-x: clip; }
 }
 
 /* ---------- sticky bar: contents button, search, model filter ---------- */
-.bar { position: sticky; top: 0; z-index: 30; display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2xs) var(--space-s); padding: var(--space-xs) 0; margin-top: var(--space-s); background: color-mix(in srgb, var(--bg) 93%, transparent); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+.bar { position: sticky; top: 0; z-index: 30; display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2xs) var(--space-s); padding: var(--space-xs) 0; margin-top: var(--space-s); background: var(--bg); border-bottom: 1px solid var(--line); }
 .find input { min-height: 40px; width: min(340px, 70vw); padding: 0 var(--space-s); border-radius: 99px; border: 1px solid var(--line-2); background: var(--card); color: var(--ink); font: inherit; font-size: var(--t-xs); }
 .find input:focus { outline: none; border-color: var(--accent-2); }
 .count { margin: 0; font-size: var(--t-xs); }
@@ -42,7 +42,7 @@ body { overflow-x: clip; }
 .toc { position: sticky; top: var(--toc-top, 120px); align-self: start; max-height: calc(100svh - var(--toc-top, 120px) - var(--space-s)); display: grid; grid-template-columns: 2px minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); gap: 0 var(--space-xs); padding-top: var(--space-l); }
 .toc__top { display: none; }
 .toc__track { grid-row: 2; grid-column: 1; position: relative; width: 2px; border-radius: 2px; background: var(--line); overflow: hidden; }
-.toc__track i { position: absolute; inset: 0; background: var(--accent); transform: scaleY(var(--p, 0)); transform-origin: top; }
+.toc__track i { position: absolute; inset: 0; background: var(--accent); transform: scaleY(0); transform-origin: top; will-change: transform; }
 .toc__list { grid-row: 2; grid-column: 2; list-style: none; margin: 0; padding: 0 0 var(--space-l); overflow-y: auto; scrollbar-width: thin; font-size: var(--t-xs); line-height: 1.35; }
 .toc__ch { margin-bottom: var(--space-2xs); }
 .toc__ch[hidden], .toc__ch li[hidden] { display: none; }

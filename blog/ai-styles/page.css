@@ -9,7 +9,7 @@
 .how__style { color: var(--accent-2); }
 
 /* filter + search: stays on screen while scrolling the gallery */
-.bar { position: sticky; top: 0; z-index: 20; display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2xs) var(--space-s); padding: var(--space-xs) 0; margin-top: var(--space-s); background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+.bar { position: sticky; top: 0; z-index: 20; display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2xs) var(--space-s); padding: var(--space-xs) 0; margin-top: var(--space-s); background: var(--bg); border-bottom: 1px solid var(--line); }
 .chips { display: flex; flex-wrap: wrap; gap: var(--space-3xs); }
 .chip { border: 1px solid var(--line-2); background: transparent; padding: var(--space-3xs) var(--space-xs); border-radius: 99px; cursor: pointer; font-size: var(--t-xs); color: var(--muted); min-height: 36px; transition: color .2s, border-color .2s, background .2s; }
 .chip:hover { color: var(--ink); border-color: var(--ink); }
@@ -117,7 +117,7 @@ html.sv-open { overflow: hidden; }
 .fnav { position: fixed; z-index: 15; top: var(--fnav-top, 120px); bottom: 28px; right: var(--space-s-m); width: 10.5rem; display: flex; gap: var(--space-xs); transition: opacity .35s ease; }
 .fnav.is-hidden { opacity: 0; pointer-events: none; }
 .fnav__track { flex: none; position: relative; width: 2px; border-radius: 2px; background: var(--line); overflow: hidden; }
-.fnav__track i { position: absolute; inset: 0; background: var(--accent); transform: scaleY(var(--p, 0)); transform-origin: top; }
+.fnav__track i { position: absolute; inset: 0; background: var(--accent); transform: scaleY(0); transform-origin: top; will-change: transform; }
 .fnav__list { list-style: none; margin: 0; padding: 0; display: grid; align-content: start; gap: 2px; font-size: var(--t-xs); line-height: 1.35; overflow-y: auto; scrollbar-width: none; }
 .fnav__list li[hidden] { display: none; }
 .fnav__list a { display: block; padding: var(--space-3xs) 0; color: var(--muted); text-decoration: none; text-align: right; transition: color .2s; }
