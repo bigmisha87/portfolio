@@ -5837,6 +5837,17 @@ window.MG = {
  ],
  "posts": [
   {
+   "slug": "inspiration-pages",
+   "title": "51 עמודים להשראה: פוטושופ, איור ותלת מימד",
+   "excerpt": "עמודי אינסטגרם ותיקי עבודות ששווה לעקוב אחריהם: אמני פוטושופ, קבוצות, מאיירים, תלת מימד וסגנון מינימליסטי. עם טעימה מהעבודות של כל אחד.",
+   "tag": "Inspiration",
+   "date": "31.12.2026",
+   "read": "אוסף של 51 עמודים",
+   "cover": "media/blog/covers/inspiration-pages.webp",
+   "href": "blog/inspiration-pages/index.html",
+   "body": []
+  },
+  {
    "slug": "ai-video-models",
    "title": "מצעד מודלי הווידאו: ששת המחוללים החזקים",
    "excerpt": "הדירוג שלי למודלי AI שיוצרים וידאו, מהחזק לחלש, עם מחיר לכל אחד. ולידו: מה מספרים מי שבדקו אותם על פרומפטים, רפרנסים, ליפסינק ותנועה. וגם: איך גורמים לדמות לדבר עברית.",
@@ -8674,7 +8685,7 @@ window.MG = {
    "excerpt": "טריקים מהנים שכיף להראות בפוטושופ.",
    "tag": "Design",
    "date": "25.11.2022",
-   "read": "דקת קריאה אחת",
+   "read": "2 דקות קריאה",
    "cover": "",
    "body": [
     {
@@ -8683,8 +8694,144 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "Benny Productions (https://www.youtube.com/c/BennyProductions)<br>Phase runner (https://www.youtube.com/c/PhaseRunner)<br>Walid Feghali (https://www.youtube.com/channel/UC87ZzP3z2vlmj70FJFVfocA)<br>Encreate (https://www.youtube.com/c/Encreate)<br>Imad Awan (https://www.youtube.com/c/ImadAwan)<br>Learning Screen (https://www.youtube.com/c/LearningScreen)<br>Mr 23 (https://www.youtube.com/c/Mr23Design)<br>Panjoool art (https://www.youtube.com/c/panjooolart)<br>Nemanja sekulic (https://www.youtube.com/c/NemanjaSekulic)<br>HUMBLE - Aleksandr Pronin (https://www.youtube.com/channel/UCMD-2JgWDj2MkjaL1oKs_6Q)<br>Photo Manipulation (https://www.youtube.com/c/PhotoManipulation/videos)<br>jason kim (https://www.youtube.com/c/fantasyart0102)",
-     "dir": "ltr"
+     "text": "ערוצי יוטיוב שכיף לראות גם בלי ללמוד: כרזות, אתגרים ומניפולציות צילום.",
+     "dir": "rtl"
+    },
+    {
+     "type": "img",
+     "src": "media/blog/ps-channels/nemanja-sekulic.webp"
+    },
+    {
+     "type": "h",
+     "text": "Nemanja Sekulic"
+    },
+    {
+     "type": "p",
+     "text": "ערוץ שהוא לימודי וגם בידור. אם תצליחו להתגבר על המבטא הסרבי שלו, אז הוא מצוין, ואני אישית למדתי ממנו המון!",
+     "dir": "rtl"
+    },
+    {
+     "type": "p",
+     "text": "<a href=\"https://www.youtube.com/c/NemanjaSekulic\" target=\"_blank\" rel=\"noopener\">לערוץ ביוטיוב</a>",
+     "dir": "rtl"
+    },
+    {
+     "type": "img",
+     "src": "media/blog/ps-channels/phase-runner.webp"
+    },
+    {
+     "type": "h",
+     "text": "Phase Runner"
+    },
+    {
+     "type": "p",
+     "text": "אני מעריץ. ראיתי כל סרטון שהוא אי פעם הוציא.",
+     "dir": "rtl"
+    },
+    {
+     "type": "p",
+     "text": "<a href=\"https://www.youtube.com/c/PhaseRunner\" target=\"_blank\" rel=\"noopener\">לערוץ ביוטיוב</a>",
+     "dir": "rtl"
+    },
+    {
+     "type": "note",
+     "text": "הסרטון המלא האחרון עלה ב־20.07.2024. ביוני 2026 הערוץ חזר עם סרטונים קצרים.",
+     "dir": "rtl"
+    },
+    {
+     "type": "img",
+     "src": "media/blog/ps-channels/benny-productions.webp"
+    },
+    {
+     "type": "h",
+     "text": "Benny Productions"
+    },
+    {
+     "type": "p",
+     "text": "בעיקר הסרטונים הראשונים הישנים שלו די טובים.",
+     "dir": "rtl"
+    },
+    {
+     "type": "p",
+     "text": "<a href=\"https://www.youtube.com/c/BennyProductions\" target=\"_blank\" rel=\"noopener\">לערוץ ביוטיוב</a>",
+     "dir": "rtl"
+    },
+    {
+     "type": "img",
+     "src": "media/blog/ps-channels/mr23.webp"
+    },
+    {
+     "type": "h",
+     "text": "Mr23"
+    },
+    {
+     "type": "p",
+     "text": "מניפולציות צילום ופנטזיה בפוטושופ, עם טיפים וטריקים.",
+     "dir": "rtl"
+    },
+    {
+     "type": "p",
+     "text": "<a href=\"https://www.youtube.com/c/Mr23Design\" target=\"_blank\" rel=\"noopener\">לערוץ ביוטיוב</a>",
+     "dir": "rtl"
+    },
+    {
+     "type": "note",
+     "text": "הערוץ לא מתעדכן, וכנראה שהיוצר נטש אותו כרגע. הסרטון האחרון עלה ב־02.10.2024. הסרטונים הישנים עדיין זמינים.",
+     "dir": "rtl"
+    },
+    {
+     "type": "img",
+     "src": "media/blog/ps-channels/encreate.webp"
+    },
+    {
+     "type": "h",
+     "text": "Encreate"
+    },
+    {
+     "type": "p",
+     "text": "דמויות מצוירות שהופכות לריאליסטיות, וסצנות קולנועיות בפוטושופ.",
+     "dir": "rtl"
+    },
+    {
+     "type": "p",
+     "text": "<a href=\"https://www.youtube.com/c/Encreate\" target=\"_blank\" rel=\"noopener\">לערוץ ביוטיוב</a>",
+     "dir": "rtl"
+    },
+    {
+     "type": "note",
+     "text": "הערוץ לא מתעדכן, וכנראה שהיוצר נטש אותו כרגע. הסרטון האחרון עלה ב־30.05.2023. הסרטונים הישנים עדיין זמינים.",
+     "dir": "rtl"
+    },
+    {
+     "type": "h",
+     "text": "עוד ערוצים שפעילים היום"
+    },
+    {
+     "type": "p",
+     "text": "<a href=\"https://www.youtube.com/c/ImadAwan\" target=\"_blank\" rel=\"noopener\"><bdi>Imad Awan</bdi></a><br><a href=\"https://www.youtube.com/c/LearningScreen\" target=\"_blank\" rel=\"noopener\"><bdi>Learning Screen</bdi></a><br><a href=\"https://www.youtube.com/channel/UC87ZzP3z2vlmj70FJFVfocA\" target=\"_blank\" rel=\"noopener\"><bdi>Walid Feghali</bdi></a><br><a href=\"https://www.youtube.com/c/fantasyart0102\" target=\"_blank\" rel=\"noopener\"><bdi>jason kim</bdi></a>",
+     "dir": "rtl"
+    },
+    {
+     "type": "h",
+     "text": "ערוצים שכנראה ננטשו"
+    },
+    {
+     "type": "p",
+     "text": "הסרטונים הישנים עדיין שם, אבל כבר שנתיים ויותר לא עלה סרטון חדש.",
+     "dir": "rtl"
+    },
+    {
+     "type": "p",
+     "text": "<a href=\"https://www.youtube.com/channel/UCMD-2JgWDj2MkjaL1oKs_6Q\" target=\"_blank\" rel=\"noopener\"><bdi>HUMBLE - Aleksandr Pronin</bdi></a>: סרטון אחרון ב־27.08.2024. היום הערוץ נקרא <bdi>Frame Zero Studio</bdi><br><a href=\"https://www.youtube.com/c/PhotoManipulation/videos\" target=\"_blank\" rel=\"noopener\"><bdi>Photo Manipulation</bdi></a>: סרטון אחרון ב־29.03.2024<br><a href=\"https://www.youtube.com/c/panjooolart\" target=\"_blank\" rel=\"noopener\"><bdi>Panjoool art</bdi></a>: סרטון אחרון ב־09.11.2022",
+     "dir": "rtl"
+    },
+    {
+     "type": "hr"
+    },
+    {
+     "type": "p",
+     "text": "עוד השראה: <a href=\"post.html?slug=best-photoshop-youtube-channels\">ערוצי יוטיוב ללימוד פוטושופ</a> ו־<a href=\"blog/inspiration-pages/index.html\">51 עמודים להשראה: פוטושופ, איור ותלת מימד</a>.",
+     "dir": "rtl"
     }
    ]
   },
@@ -10584,7 +10731,8 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://www.youtube.com/piximperfect"
+     "text": "<a href=\"https://www.youtube.com/piximperfect\" target=\"_blank\" rel=\"noopener\">לערוץ ביוטיוב</a>",
+     "dir": "rtl"
     },
     {
      "type": "img",
@@ -10600,7 +10748,8 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://www.youtube.com/channel/UCdf6WtVkThVyEFARiUbr5yQ"
+     "text": "<a href=\"https://www.youtube.com/channel/UCdf6WtVkThVyEFARiUbr5yQ\" target=\"_blank\" rel=\"noopener\">לערוץ ביוטיוב</a>",
+     "dir": "rtl"
     },
     {
      "type": "img",
@@ -10616,7 +10765,8 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://www.youtube.com/channel/UC48fSJKMFBka3Zl0u7DGf0A"
+     "text": "<a href=\"https://www.youtube.com/channel/UC48fSJKMFBka3Zl0u7DGf0A\" target=\"_blank\" rel=\"noopener\">לערוץ ביוטיוב</a>",
+     "dir": "rtl"
     },
     {
      "type": "img",
@@ -10632,7 +10782,8 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://www.youtube.com/channel/UC47XN5bhLTBH5TRFyKaUpKg"
+     "text": "<a href=\"https://www.youtube.com/channel/UC47XN5bhLTBH5TRFyKaUpKg\" target=\"_blank\" rel=\"noopener\">לערוץ ביוטיוב</a>",
+     "dir": "rtl"
     },
     {
      "type": "img",
@@ -10648,7 +10799,13 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://www.youtube.com/user/tutvid"
+     "text": "<a href=\"https://www.youtube.com/user/tutvid\" target=\"_blank\" rel=\"noopener\">לערוץ ביוטיוב</a>",
+     "dir": "rtl"
+    },
+    {
+     "type": "note",
+     "text": "הערוץ לא מתעדכן, וכנראה שהיוצר נטש אותו כרגע. הסרטון האחרון עלה ב־17.02.2023. הסרטונים הישנים עדיין זמינים.",
+     "dir": "rtl"
     },
     {
      "type": "img",
@@ -10664,7 +10821,8 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://www.youtube.com/user/photoshoptrainingch"
+     "text": "<a href=\"https://www.youtube.com/user/photoshoptrainingch\" target=\"_blank\" rel=\"noopener\">לערוץ ביוטיוב</a>",
+     "dir": "rtl"
     },
     {
      "type": "img",
@@ -10680,7 +10838,13 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://www.youtube.com/user/Manniphotography2"
+     "text": "<a href=\"https://www.youtube.com/user/Manniphotography2\" target=\"_blank\" rel=\"noopener\">לערוץ ביוטיוב</a>",
+     "dir": "rtl"
+    },
+    {
+     "type": "note",
+     "text": "הערוץ לא מתעדכן, וכנראה שהיוצר נטש אותו כרגע. הסרטון האחרון עלה ב־13.03.2021. הסרטונים הישנים עדיין זמינים.",
+     "dir": "rtl"
     },
     {
      "type": "img",
@@ -10696,7 +10860,8 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://www.youtube.com/user/Photoshop"
+     "text": "<a href=\"https://www.youtube.com/user/Photoshop\" target=\"_blank\" rel=\"noopener\">לערוץ ביוטיוב</a>",
+     "dir": "rtl"
     },
     {
      "type": "p",
@@ -10716,8 +10881,8 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://www.behance.net/jackusephot<br>https://www.youtube.com/user/Jackusephot?pbjreload=10",
-     "dir": "ltr"
+     "text": "<a href=\"https://www.behance.net/jackusephot\" target=\"_blank\" rel=\"noopener\">לתיק העבודות ב־Behance</a><br><a href=\"https://www.youtube.com/user/Jackusephot?pbjreload=10\" target=\"_blank\" rel=\"noopener\">לערוץ ביוטיוב</a>",
+     "dir": "rtl"
     },
     {
      "type": "img",
@@ -10733,7 +10898,21 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://www.youtube.com/user/CreativeStation"
+     "text": "<a href=\"https://www.youtube.com/user/CreativeStation\" target=\"_blank\" rel=\"noopener\">לערוץ ביוטיוב</a>",
+     "dir": "rtl"
+    },
+    {
+     "type": "note",
+     "text": "הערוץ לא מתעדכן, וכנראה שהיוצר נטש אותו כרגע. הסרטון האחרון עלה ב־18.10.2023. הסרטונים הישנים עדיין זמינים.",
+     "dir": "rtl"
+    },
+    {
+     "type": "hr"
+    },
+    {
+     "type": "p",
+     "text": "עוד השראה: <a href=\"post.html?slug=photoshop-entertainment\">ערוצי יוטיוב לבידור עם פוטושופ</a> ו־<a href=\"blog/inspiration-pages/index.html\">51 עמודים להשראה: פוטושופ, איור ותלת מימד</a>.",
+     "dir": "rtl"
     }
    ]
   }
