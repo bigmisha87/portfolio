@@ -7923,7 +7923,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "Midjourney - discord<br>https://discord.com/app/invite-with-guild-onboarding/midjourney",
+     "text": "Midjourney - discord<br><a href=\"https://discord.com/app/invite-with-guild-onboarding/midjourney\" target=\"_blank\" rel=\"noopener\">https://discord.com/app/invite-with-guild-onboarding/midjourney</a>",
      "dir": "ltr"
     },
     {
@@ -7932,7 +7932,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://www.youtube.com/@mreflow"
+     "text": "<a href=\"https://www.youtube.com/@mreflow\" target=\"_blank\" rel=\"noopener\">https://www.youtube.com/@mreflow</a>"
     },
     {
      "type": "p",
@@ -7940,7 +7940,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://docs.midjourney.com/docs/models"
+     "text": "<a href=\"https://docs.midjourney.com/docs/models\" target=\"_blank\" rel=\"noopener\">https://docs.midjourney.com/docs/models</a>"
     },
     {
      "type": "p",
@@ -7948,7 +7948,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://prompt.noonshot.com/midjourney"
+     "text": "<a href=\"https://prompt.noonshot.com/midjourney\" target=\"_blank\" rel=\"noopener\">https://prompt.noonshot.com/midjourney</a>"
     },
     {
      "type": "p",
@@ -7956,7 +7956,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/tree/main/Pages/MJ_V4/Style_Pages"
+     "text": "<a href=\"https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/tree/main/Pages/MJ_V4/Style_Pages\" target=\"_blank\" rel=\"noopener\">https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference/tree/main/Pages/MJ_V4/Style_Pages</a>"
     },
     {
      "type": "p",
@@ -7964,7 +7964,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://openart.ai/<br>https://lexica.art/<br>https://playgroundai.com/",
+     "text": "<a href=\"https://openart.ai/\" target=\"_blank\" rel=\"noopener\">https://openart.ai/</a><br><a href=\"https://lexica.art/\" target=\"_blank\" rel=\"noopener\">https://lexica.art/</a><br><a href=\"https://playgroundai.com/\" target=\"_blank\" rel=\"noopener\">https://playgroundai.com/</a>",
      "dir": "ltr"
     },
     {
@@ -7973,7 +7973,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://docs.google.com/spreadsheets/u/0/d/1MsX0NYYqhv4ZhZ7-50cXH1gvYE2FKLixLBvAkI40ha0/htmlview"
+     "text": "<a href=\"https://docs.google.com/spreadsheets/u/0/d/1MsX0NYYqhv4ZhZ7-50cXH1gvYE2FKLixLBvAkI40ha0/htmlview\" target=\"_blank\" rel=\"noopener\">https://docs.google.com/spreadsheets/u/0/d/1MsX0NYYqhv4ZhZ7-50cXH1gvYE2FKLixLBvAkI40ha0/htmlview</a>"
     },
     {
      "type": "p",
@@ -7981,7 +7981,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://www.futuretools.io/"
+     "text": "<a href=\"https://www.futuretools.io/\" target=\"_blank\" rel=\"noopener\">https://www.futuretools.io/</a>"
     },
     {
      "type": "p",
@@ -7990,7 +7990,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://discord.com/"
+     "text": "<a href=\"https://discord.com/\" target=\"_blank\" rel=\"noopener\">https://discord.com/</a>"
     },
     {
      "type": "p",
@@ -8863,7 +8863,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "mockups-design.com (https://mockups-design.com/)<br>freedesignresources.net (https://freedesignresources.net/)<br>freemockupzone.com (http://freemockupzone.com/)<br>graphberry.com (https://www.graphberry.com/)<br>pixpine.com (https://www.pixpine.com/)<br>graphicsfamily.com (https://graphicsfamily.com/)<br>mockupsforfree.com (https://mockupsforfree.com/)",
+     "text": "<a href=\"https://mockups-design.com/\" target=\"_blank\" rel=\"noopener\">mockups-design.com (https://mockups-design.com/)</a><br><a href=\"https://freedesignresources.net/\" target=\"_blank\" rel=\"noopener\">freedesignresources.net (https://freedesignresources.net/)</a><br><a href=\"http://freemockupzone.com/\" target=\"_blank\" rel=\"noopener\">freemockupzone.com (http://freemockupzone.com/)</a><br><a href=\"https://www.graphberry.com/\" target=\"_blank\" rel=\"noopener\">graphberry.com (https://www.graphberry.com/)</a><br><a href=\"https://www.pixpine.com/\" target=\"_blank\" rel=\"noopener\">pixpine.com (https://www.pixpine.com/)</a><br><a href=\"https://graphicsfamily.com/\" target=\"_blank\" rel=\"noopener\">graphicsfamily.com (https://graphicsfamily.com/)</a><br>mockupsforfree.com (https://mockupsforfree.com/)",
      "dir": "ltr"
     },
     {
@@ -8876,7 +8876,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "psdrepo.com (https://psdrepo.com/)<br>themockup.club (https://themockup.club/)<br>mockupworld.co (https://www.mockupworld.co/)<br>unblast.com (https://unblast.com/mockups/)<br>free-mockup.com (https://www.free-mockup.com/all-templates/)<br>psdmockups.com (https://www.psdmockups.com/)<br>goodmockups.com (https://goodmockups.com/)<br>freemockup.net (https://freemockup.net/)",
+     "text": "<a href=\"https://psdrepo.com/\" target=\"_blank\" rel=\"noopener\">psdrepo.com (https://psdrepo.com/)</a><br><a href=\"https://themockup.club/\" target=\"_blank\" rel=\"noopener\">themockup.club (https://themockup.club/)</a><br><a href=\"https://www.mockupworld.co/\" target=\"_blank\" rel=\"noopener\">mockupworld.co (https://www.mockupworld.co/)</a><br><a href=\"https://unblast.com/mockups/\" target=\"_blank\" rel=\"noopener\">unblast.com (https://unblast.com/mockups/)</a><br><a href=\"https://www.free-mockup.com/all-templates/\" target=\"_blank\" rel=\"noopener\">free-mockup.com (https://www.free-mockup.com/all-templates/)</a><br>psdmockups.com (https://www.psdmockups.com/)<br><a href=\"https://goodmockups.com/\" target=\"_blank\" rel=\"noopener\">goodmockups.com (https://goodmockups.com/)</a><br><a href=\"https://freemockup.net/\" target=\"_blank\" rel=\"noopener\">freemockup.net (https://freemockup.net/)</a>",
      "dir": "ltr"
     },
     {
@@ -8885,7 +8885,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "Behance (https://www.behance.net/search/projects?search=free%20mockup&tracking_source=typeahead_nav_direct)"
+     "text": "<a href=\"https://www.behance.net/search/projects?search=free%20mockup&amp;tracking_source=typeahead_nav_direct\" target=\"_blank\" rel=\"noopener\">Behance (https://www.behance.net/search/projects?search=free%20mockup&tracking_source=typeahead_nav_direct)</a>"
     },
     {
      "type": "p",
@@ -8902,7 +8902,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "medialoot.com (https://medialoot.com/)"
+     "text": "<a href=\"https://medialoot.com/\" target=\"_blank\" rel=\"noopener\">medialoot.com (https://medialoot.com/)</a>"
     },
     {
      "type": "p",
@@ -8911,7 +8911,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "freepik.com (https://www.freepik.com/pricing)"
+     "text": "<a href=\"https://www.freepik.com/pricing\" target=\"_blank\" rel=\"noopener\">freepik.com (https://www.freepik.com/pricing)</a>"
     },
     {
      "type": "p",
@@ -8920,7 +8920,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "ls.graphics (https://www.ls.graphics/free-mockups)"
+     "text": "<a href=\"https://www.ls.graphics/free-mockups\" target=\"_blank\" rel=\"noopener\">ls.graphics (https://www.ls.graphics/free-mockups)</a>"
     },
     {
      "type": "p",
@@ -8928,7 +8928,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "smartmockups.com (https://smartmockups.com/)"
+     "text": "<a href=\"https://smartmockups.com/\" target=\"_blank\" rel=\"noopener\">smartmockups.com (https://smartmockups.com/)</a>"
     },
     {
      "type": "p",
@@ -8936,7 +8936,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "mockuuups.studio (https://mockuuups.studio/)"
+     "text": "<a href=\"https://mockuuups.studio/\" target=\"_blank\" rel=\"noopener\">mockuuups.studio (https://mockuuups.studio/)</a>"
     }
    ]
   },
@@ -8963,7 +8963,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "Freepik (https://www.freepik.com/)"
+     "text": "<a href=\"https://www.freepik.com/\" target=\"_blank\" rel=\"noopener\">Freepik (https://www.freepik.com/)</a>"
     },
     {
      "type": "p",
@@ -8972,7 +8972,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "Envato Elements (https://elements.envato.com/)"
+     "text": "<a href=\"https://elements.envato.com/\" target=\"_blank\" rel=\"noopener\">Envato Elements (https://elements.envato.com/)</a>"
     },
     {
      "type": "p",
@@ -8981,7 +8981,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "Shutterstock (https://www.shutterstock.com/)"
+     "text": "<a href=\"https://www.shutterstock.com/\" target=\"_blank\" rel=\"noopener\">Shutterstock (https://www.shutterstock.com/)</a>"
     },
     {
      "type": "p",
@@ -8990,7 +8990,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "Adobe Stock (https://stock.adobe.com/)<br>(high-res) photos, vectors, illustrations, templates, 3D, and music tracks.",
+     "text": "<a href=\"https://stock.adobe.com/\" target=\"_blank\" rel=\"noopener\">Adobe Stock (https://stock.adobe.com/)</a><br>(high-res) photos, vectors, illustrations, templates, 3D, and music tracks.",
      "dir": "ltr"
     },
     {
@@ -9000,7 +9000,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "iStock (https://www.istockphoto.com/)"
+     "text": "<a href=\"https://www.istockphoto.com/\" target=\"_blank\" rel=\"noopener\">iStock (https://www.istockphoto.com/)</a>"
     },
     {
      "type": "p",
@@ -9009,7 +9009,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "Depositphotos (https://depositphotos.com/)"
+     "text": "<a href=\"https://depositphotos.com/\" target=\"_blank\" rel=\"noopener\">Depositphotos (https://depositphotos.com/)</a>"
     },
     {
      "type": "p",
@@ -9018,7 +9018,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "Getty Images (https://www.gettyimages.com/)"
+     "text": "<a href=\"https://www.gettyimages.com/\" target=\"_blank\" rel=\"noopener\">Getty Images (https://www.gettyimages.com/)</a>"
     },
     {
      "type": "p",
@@ -9113,7 +9113,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "Threadless (https://www.threadless.com/)"
+     "text": "<a href=\"https://www.threadless.com/\" target=\"_blank\" rel=\"noopener\">Threadless (https://www.threadless.com/)</a>"
     },
     {
      "type": "p",
@@ -9139,7 +9139,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "Printful (https://www.printful.com/)<br>Teespring (https://teespring.com/)<br>Wicked Milk (https://www.wickedmilk.com/)",
+     "text": "<a href=\"https://www.printful.com/\" target=\"_blank\" rel=\"noopener\">Printful (https://www.printful.com/)</a><br>Teespring (https://teespring.com/)<br>Wicked Milk (https://www.wickedmilk.com/)",
      "dir": "ltr"
     },
     {
@@ -9152,7 +9152,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "Displate (https://displate.com/)"
+     "text": "<a href=\"https://displate.com/\" target=\"_blank\" rel=\"noopener\">Displate (https://displate.com/)</a>"
     },
     {
      "type": "h",
@@ -9168,7 +9168,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "1. לעלות תוכן בתדירות גבוהה.<br>2. לצלם תמונות איכותיות.<br>3. לעצב עבור נישה ספציפית כמו כלבים, חתולים וכו'.<br>4. לא להשוות את עצמכם למעצבים אחרים.<br>5. לפרסם בכל הרשתות החברתיות את העבודות שלכם.<br>6. כמות > איכות = תיצור שיפור.<br>7. מגבלות מעודדות יצירתיות. בריף מוגבל חוסך במחשבה מה ליצור ובכך חוסך זמן.<br>8. פעולה מגיעה לפני מוטיבציה - Action Comes Before Motivation טכניקה זו מורידה את \"המחשבה על מה ליצור\" ובכך מבטלת את ההתלבטות. לחשוב על דברים זה לא לעשות דברים.<br>9. לא לשכוח את הרעיון של FIVERR (https://www.fiverr.com)! אתם יכולים להשתמש בשירותים של מעצבים מהעולם על מנת לקדם רעיונות עיצוביים בלי להזיע.",
+     "text": "1. לעלות תוכן בתדירות גבוהה.<br>2. לצלם תמונות איכותיות.<br>3. לעצב עבור נישה ספציפית כמו כלבים, חתולים וכו'.<br>4. לא להשוות את עצמכם למעצבים אחרים.<br>5. לפרסם בכל הרשתות החברתיות את העבודות שלכם.<br>6. כמות > איכות = תיצור שיפור.<br>7. מגבלות מעודדות יצירתיות. בריף מוגבל חוסך במחשבה מה ליצור ובכך חוסך זמן.<br>8. פעולה מגיעה לפני מוטיבציה - Action Comes Before Motivation טכניקה זו מורידה את \"המחשבה על מה ליצור\" ובכך מבטלת את ההתלבטות. לחשוב על דברים זה לא לעשות דברים.<br>9. לא לשכוח את הרעיון של FIVERR (<a href=\"https://www.fiverr.com\" target=\"_blank\" rel=\"noopener\">https://www.fiverr.com</a>)! אתם יכולים להשתמש בשירותים של מעצבים מהעולם על מנת לקדם רעיונות עיצוביים בלי להזיע.",
      "dir": "rtl"
     },
     {
@@ -9211,7 +9211,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://www.pixelsquid.com/"
+     "text": "<a href=\"https://www.pixelsquid.com/\" target=\"_blank\" rel=\"noopener\">https://www.pixelsquid.com/</a>"
     },
     {
      "type": "h",
@@ -9224,7 +9224,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "Photobash עוצב על ידי אמנים, עבור אמנים<br>https://photobash.co/",
+     "text": "Photobash עוצב על ידי אמנים, עבור אמנים<br><a href=\"https://photobash.org/\" target=\"_blank\" rel=\"noopener\">https://photobash.org/</a>",
      "dir": "ltr"
     },
     {
@@ -9245,7 +9245,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://acrylicpouring.com/how-to-sell-prints-on-etsy/"
+     "text": "<a href=\"https://acrylicpouring.com/how-to-sell-prints-on-etsy/\" target=\"_blank\" rel=\"noopener\">https://acrylicpouring.com/how-to-sell-prints-on-etsy/</a>"
     },
     {
      "type": "h",
@@ -9253,7 +9253,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://acrylicpouring.com/sell-printable-downloads-paintings-etsy/"
+     "text": "<a href=\"https://acrylicpouring.com/sell-printable-downloads-paintings-etsy/\" target=\"_blank\" rel=\"noopener\">https://acrylicpouring.com/sell-printable-downloads-paintings-etsy/</a>"
     },
     {
      "type": "h",
@@ -9261,7 +9261,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://shiftart.com/2017/01/05/using-stock-photos-artwork/"
+     "text": "<a href=\"https://shiftart.com/2017/01/05/using-stock-photos-artwork/\" target=\"_blank\" rel=\"noopener\">https://shiftart.com/2017/01/05/using-stock-photos-artwork/</a>"
     },
     {
      "type": "h",
@@ -9269,7 +9269,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://app.milanote.com/"
+     "text": "<a href=\"https://app.milanote.com/\" target=\"_blank\" rel=\"noopener\">https://app.milanote.com/</a>"
     }
    ]
   },
@@ -9301,7 +9301,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "האתר יכול להיות ב- WIX או כל פלטפורמת אתרים שתרצו ואפילו שירותים פשוטים כמו Behance שהוא חינמי לגמרי ונוח מאוד כי הוא מינימליסטי. בנוסף יש את ה Adobe Portfolio - אבל זה פעיל רק בזמן שיש לכם חשבון ADOBE.<br>קישור: https://portfolio.adobe.com/ זה כמו WIX. רק מאוד מאוד פשוט באפשרויות העיצוב שלו.<br>בכלל כדאי מאוד להציג מגוון עבודות גרפיות, להראות ניסיון ושליטה בהכנה לדפוס ודיגיטל.<br>בכל מקרה האתר שלכם זה הדבר האחרון שאתם עובדים עליו - מכיוון שהדבר הראשון והכי חשוב זה עבודות! ללא עבודות = אין מה להתחיל לעבוד על אתר אינטרנט.<br>אז קודם כל תבינו מה התחום שאתם רוצים לעבוד בו. איזה נישה מעניינת אתכם ותכינו כמה שיותר עבודות. לאחר מכן תבצעו סדר אצלכם במחשב ותמיינו הכל בתיקיות לפי נושאים וקטגוריות - זה יעזור לבניה והתכנון של האתר שלכם. אני מאוד ממליץ להציג כל עבודה במוקאפ מכיוון שזה מוסיף המון ומראה ישום פרקטי של הפרויקט עליו עבדתם - נותן לזה הרגשה אמיתית.",
+     "text": "האתר יכול להיות ב- WIX או כל פלטפורמת אתרים שתרצו ואפילו שירותים פשוטים כמו Behance שהוא חינמי לגמרי ונוח מאוד כי הוא מינימליסטי. בנוסף יש את ה Adobe Portfolio - אבל זה פעיל רק בזמן שיש לכם חשבון ADOBE.<br>קישור: <a href=\"https://portfolio.adobe.com/\" target=\"_blank\" rel=\"noopener\">https://portfolio.adobe.com/</a> זה כמו WIX. רק מאוד מאוד פשוט באפשרויות העיצוב שלו.<br>בכלל כדאי מאוד להציג מגוון עבודות גרפיות, להראות ניסיון ושליטה בהכנה לדפוס ודיגיטל.<br>בכל מקרה האתר שלכם זה הדבר האחרון שאתם עובדים עליו - מכיוון שהדבר הראשון והכי חשוב זה עבודות! ללא עבודות = אין מה להתחיל לעבוד על אתר אינטרנט.<br>אז קודם כל תבינו מה התחום שאתם רוצים לעבוד בו. איזה נישה מעניינת אתכם ותכינו כמה שיותר עבודות. לאחר מכן תבצעו סדר אצלכם במחשב ותמיינו הכל בתיקיות לפי נושאים וקטגוריות - זה יעזור לבניה והתכנון של האתר שלכם. אני מאוד ממליץ להציג כל עבודה במוקאפ מכיוון שזה מוסיף המון ומראה ישום פרקטי של הפרויקט עליו עבדתם - נותן לזה הרגשה אמיתית.",
      "dir": "rtl"
     },
     {
@@ -9343,7 +9343,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "רצוי לכמה שיותר נושאים שונים: סרט, הופעה, מסיבה, לתערוכה, כנס וכו'.<br>בחרו סגנון / עיצוב אשר מושך אתכם וטכנית אתם מאמינים שאתם מסוגלים לבצע. קחו תוכן ממודעה אחרת ותבצעו הלחמה ביניהם. הסגנון העיצובי של הפוסטר הראשון עם התוכן של המודעה השניה.<br>סרטון רלוונטי: https://youtu.be/m3ekLHZNRfA<br>השראה אינסופית לסגנון עיצובי: מגדיאל לופז - https://www.pinterest.com/magdiellopez/a-poster-a-day",
+     "text": "רצוי לכמה שיותר נושאים שונים: סרט, הופעה, מסיבה, לתערוכה, כנס וכו'.<br>בחרו סגנון / עיצוב אשר מושך אתכם וטכנית אתם מאמינים שאתם מסוגלים לבצע. קחו תוכן ממודעה אחרת ותבצעו הלחמה ביניהם. הסגנון העיצובי של הפוסטר הראשון עם התוכן של המודעה השניה.<br>סרטון רלוונטי: <a href=\"https://youtu.be/m3ekLHZNRfA\" target=\"_blank\" rel=\"noopener\">https://youtu.be/m3ekLHZNRfA</a><br>השראה אינסופית לסגנון עיצובי: מגדיאל לופז - <a href=\"https://www.pinterest.com/magdiellopez/a-poster-a-day\" target=\"_blank\" rel=\"noopener\">https://www.pinterest.com/magdiellopez/a-poster-a-day</a>",
      "dir": "rtl"
     },
     {
@@ -9352,7 +9352,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "1. תפריט מסעדה / בית קפה - 4 עמודים. להלן קישור לתפריטי מסעדה שאני אספתי: https://drive.google.com/open?id=1iyBpjbhtCnY-oiwyj1Geed87_FcNqxGy&authuser=hub%40acc-grannot.co.il&usp=drive_fs\n\n2. קטלוג (מרובה עמודים. הכוונה ל- 4, 8, 12 עמודים וכו'. קפיצות של 4 עמודים כל פעם.) אפשר אחד. קטלוג מוצרים, קטלוג חנות, קטלוג רכב אפשר לעשות לכל דבר! כולל קטלוג על חברה/מותג."
+     "text": "1. תפריט מסעדה / בית קפה - 4 עמודים. להלן קישור לתפריטי מסעדה שאני אספתי: <a href=\"https://drive.google.com/open?id=1iyBpjbhtCnY-oiwyj1Geed87_FcNqxGy\" target=\"_blank\" rel=\"noopener\">https://drive.google.com/open?id=1iyBpjbhtCnY-oiwyj1Geed87_FcNqxGy</a>\n\n2. קטלוג (מרובה עמודים. הכוונה ל- 4, 8, 12 עמודים וכו'. קפיצות של 4 עמודים כל פעם.) אפשר אחד. קטלוג מוצרים, קטלוג חנות, קטלוג רכב אפשר לעשות לכל דבר! כולל קטלוג על חברה/מותג."
     },
     {
      "type": "img",
@@ -9421,7 +9421,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "1. סט באנרים אחד של גוגל בכל המידות\n\n2. קמפיין פוסטים בגודל 1000x1000px. קמפיין הכוונה לגנט מוכן לכל השנה. לדוגמה: פוסט לכל חג בשנה למותג שבחרתם עם קריאטיב מעניין ושפה עיצובית עקבית לאורך כל הקמפיין.\n\n3. כדאי לעצב גם בגודל של 1200x628px שזה הבאנרים הרחבים של פייסבוק ולינקדין.\n\n4. עמוד נחיתה / אתר אינטרנט: הכי טוב עבורכם זה להכין עמוד נחיתה מכירתי שהוא חלק מקמפיין פרסומי.\n\n5. הדבר הכי טוב שאתם יכולים לעשות זה להכין פוסטים מונפשים לרשתות חברתיות. טיפוגרפיה קינטית. אנימציות פשוטות. אפילו לא חייבים להכניס וידאו. היום להראות ידע והבנה באפטר אפקטס שווה זהב! תמיד יעדיפו לקחת עובד עם ידע באפטר על עובד ללא ידע באפטר אפילו אם הוא יקר יותר.<br>רעיון טוב זה להמשיך את המשימה הקודמת של המיתוג והפעם עם פוסטים מונפשים\n\nבגדלים הבאים: Story 1080x1920px | Post 1080x1080px כמובן לשמור בפורמט MP4 ולא GIF!<br>דוגמאות: https://pixteller.com/templates/animated-posts",
+     "text": "1. סט באנרים אחד של גוגל בכל המידות\n\n2. קמפיין פוסטים בגודל 1000x1000px. קמפיין הכוונה לגנט מוכן לכל השנה. לדוגמה: פוסט לכל חג בשנה למותג שבחרתם עם קריאטיב מעניין ושפה עיצובית עקבית לאורך כל הקמפיין.\n\n3. כדאי לעצב גם בגודל של 1200x628px שזה הבאנרים הרחבים של פייסבוק ולינקדין.\n\n4. עמוד נחיתה / אתר אינטרנט: הכי טוב עבורכם זה להכין עמוד נחיתה מכירתי שהוא חלק מקמפיין פרסומי.\n\n5. הדבר הכי טוב שאתם יכולים לעשות זה להכין פוסטים מונפשים לרשתות חברתיות. טיפוגרפיה קינטית. אנימציות פשוטות. אפילו לא חייבים להכניס וידאו. היום להראות ידע והבנה באפטר אפקטס שווה זהב! תמיד יעדיפו לקחת עובד עם ידע באפטר על עובד ללא ידע באפטר אפילו אם הוא יקר יותר.<br>רעיון טוב זה להמשיך את המשימה הקודמת של המיתוג והפעם עם פוסטים מונפשים\n\nבגדלים הבאים: Story 1080x1920px | Post 1080x1080px כמובן לשמור בפורמט MP4 ולא GIF!<br>דוגמאות: <a href=\"https://pixteller.com/templates/animated-posts\" target=\"_blank\" rel=\"noopener\">https://pixteller.com/templates/animated-posts</a>",
      "dir": "rtl"
     },
     {
@@ -9430,7 +9430,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "סרטון לדוגמא של עבודה על סט באנרים של גוגל: https://youtu.be/tpbW3CjH_QM סרטון הסבר על עבודה של באנרים ושיטות עבודה - סרטון מרוחב: https://youtu.be/rVBtZtXLkW0<br>השראה טובה זה להיכנס לעסקים ומותגים ישראלים ולחקור את העמודים שלהם, לדוגמה העמוד של קניון שבעת הכוכבים:",
+     "text": "סרטון לדוגמא של עבודה על סט באנרים של גוגל: <a href=\"https://youtu.be/tpbW3CjH_QM\" target=\"_blank\" rel=\"noopener\">https://youtu.be/tpbW3CjH_QM</a> סרטון הסבר על עבודה של באנרים ושיטות עבודה - סרטון מרוחב: <a href=\"https://youtu.be/rVBtZtXLkW0\" target=\"_blank\" rel=\"noopener\">https://youtu.be/rVBtZtXLkW0</a><br>השראה טובה זה להיכנס לעסקים ומותגים ישראלים ולחקור את העמודים שלהם, לדוגמה העמוד של קניון שבעת הכוכבים:",
      "dir": "rtl"
     },
     {
@@ -9443,7 +9443,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "1. שיטה 1 היא לבחור קמפיין שאהבתם ולהמשיך אותו. לעשות עוד 1-3 מודעות המשך משלכם עם אותו טריק קריאטיבי בעיקר מצריך פוטושופ.\n\n2. שיטה 2 - לכו ליוטיוב ותלמדו שיטות חדשות מהמאסטרים של פוטושופ. אחרי שלמדתם טכניקה מדליקה, חפשו קריאטיב למותג שאפשר לחבר את זה אליו - וצרו מודעה מהממת. לדוגמה עכשיו למדתם כיצד לבצע התאמת צבעים ממש טובה של אור-צל, צבע וכו' - השימוש הכי נפוץ של זה הוא בעולם הרכב. קחו רכב סטטי ושימו אותו על כביש מהיר או שטח נוסע במהירות עם כל העבודת פוטושופ המדוייקת שלמדתם.<br>וכמובן שעבודות בהשראת מגדיאל לופז זה תמיד טוב - https://www.pinterest.com/magdiellopez/a-poster-a-day",
+     "text": "1. שיטה 1 היא לבחור קמפיין שאהבתם ולהמשיך אותו. לעשות עוד 1-3 מודעות המשך משלכם עם אותו טריק קריאטיבי בעיקר מצריך פוטושופ.\n\n2. שיטה 2 - לכו ליוטיוב ותלמדו שיטות חדשות מהמאסטרים של פוטושופ. אחרי שלמדתם טכניקה מדליקה, חפשו קריאטיב למותג שאפשר לחבר את זה אליו - וצרו מודעה מהממת. לדוגמה עכשיו למדתם כיצד לבצע התאמת צבעים ממש טובה של אור-צל, צבע וכו' - השימוש הכי נפוץ של זה הוא בעולם הרכב. קחו רכב סטטי ושימו אותו על כביש מהיר או שטח נוסע במהירות עם כל העבודת פוטושופ המדוייקת שלמדתם.<br>וכמובן שעבודות בהשראת מגדיאל לופז זה תמיד טוב - <a href=\"https://www.pinterest.com/magdiellopez/a-poster-a-day\" target=\"_blank\" rel=\"noopener\">https://www.pinterest.com/magdiellopez/a-poster-a-day</a>",
      "dir": "rtl"
     },
     {
@@ -9452,7 +9452,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://www.behance.net/fabioaraujo"
+     "text": "<a href=\"https://www.behance.net/fabioaraujo\" target=\"_blank\" rel=\"noopener\">https://www.behance.net/fabioaraujo</a>"
     },
     {
      "type": "img",
@@ -9472,7 +9472,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://www.behance.net/jackusephot"
+     "text": "<a href=\"https://www.behance.net/jackusephot\" target=\"_blank\" rel=\"noopener\">https://www.behance.net/jackusephot</a>"
     },
     {
      "type": "img",
@@ -9589,7 +9589,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "useum (https://useum.org/download-artworks)"
+     "text": "<a href=\"https://useum.org/download-artworks\" target=\"_blank\" rel=\"noopener\">useum (https://useum.org/download-artworks)</a>"
     },
     {
      "type": "p",
@@ -9601,7 +9601,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "National Gallery of Art (https://www.nga.gov/collection-search-result.html?sortOrder=DEFAULT&artobj_downloadable=Image_download_available&pageSize=30&pageNumber=1&lastFacet=artobj_downloadable)"
+     "text": "<a href=\"https://www.nga.gov/collection-search-result.html?sortOrder=DEFAULT&amp;artobj_downloadable=Image_download_available&amp;pageSize=30&amp;pageNumber=1&amp;lastFacet=artobj_downloadable\" target=\"_blank\" rel=\"noopener\">National Gallery of Art (https://www.nga.gov/collection-search-result.html?sortOrder=DEFAULT&artobj_downloadable=Image_download_available&pageSize=30&pageNumber=1&lastFacet=artobj_downloadable)</a>"
     },
     {
      "type": "p",
@@ -9617,7 +9617,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "RAW Pixel - Public-Domain (https://www.rawpixel.com/public-domain)"
+     "text": "<a href=\"https://www.rawpixel.com/public-domain\" target=\"_blank\" rel=\"noopener\">RAW Pixel - Public-Domain (https://www.rawpixel.com/public-domain)</a>"
     },
     {
      "type": "p",
@@ -9650,7 +9650,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "0xvertigo (https://www.instagram.com/0xvertigo/?igshid=YmMyMTA2M2Y%3D)"
+     "text": "<a href=\"https://www.instagram.com/0xvertigo/?igshid=YmMyMTA2M2Y%3D\" target=\"_blank\" rel=\"noopener\">0xvertigo (https://www.instagram.com/0xvertigo/?igshid=YmMyMTA2M2Y%3D)</a>"
     },
     {
      "type": "img",
@@ -9677,7 +9677,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "Ross Bugden (https://www.youtube.com/channel/UCQKGLOK2FqmVgVwYferltKQ/playlists)<br>Audio Library — Music for content creators (https://www.youtube.com/channel/UCht8qITGkBvXKsR1Byln-wA)",
+     "text": "<a href=\"https://www.youtube.com/channel/UCQKGLOK2FqmVgVwYferltKQ\" target=\"_blank\" rel=\"noopener\">Ross Bugden (https://www.youtube.com/channel/UCQKGLOK2FqmVgVwYferltKQ)</a><br><a href=\"https://www.youtube.com/channel/UCht8qITGkBvXKsR1Byln-wA\" target=\"_blank\" rel=\"noopener\">Audio Library — Music for content creators (https://www.youtube.com/channel/UCht8qITGkBvXKsR1Byln-wA)</a>",
      "dir": "ltr"
     },
     {
@@ -9686,7 +9686,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "PIXABAY MUSIC (https://pixabay.com/music/)<br>FREE MUSIC ARCHIVE (https://freemusicarchive.org/home)<br>CC MIXTER (http://ccmixter.org/)<br>DIG CC MIXTER (http://dig.ccmixter.org/)<br>FREE SOUND (https://freesound.org/)<br>AUDIO AUTIX (https://audionautix.com/)<br>SOUND CLOUDף FREE MUSIC FOR VLOGS (https://soundcloud.com/freemusicforvlogs)",
+     "text": "<a href=\"https://pixabay.com/music/\" target=\"_blank\" rel=\"noopener\">PIXABAY MUSIC (https://pixabay.com/music/)</a><br><a href=\"https://freemusicarchive.org/home\" target=\"_blank\" rel=\"noopener\">FREE MUSIC ARCHIVE (https://freemusicarchive.org/home)</a><br><a href=\"http://ccmixter.org/\" target=\"_blank\" rel=\"noopener\">CC MIXTER (http://ccmixter.org/)</a><br><a href=\"http://dig.ccmixter.org/\" target=\"_blank\" rel=\"noopener\">DIG CC MIXTER (http://dig.ccmixter.org/)</a><br><a href=\"https://freesound.org/\" target=\"_blank\" rel=\"noopener\">FREE SOUND (https://freesound.org/)</a><br><a href=\"https://audionautix.com/\" target=\"_blank\" rel=\"noopener\">AUDIO AUTIX (https://audionautix.com/)</a><br><a href=\"https://soundcloud.com/freemusicforvlogs\" target=\"_blank\" rel=\"noopener\">SOUND CLOUDף FREE MUSIC FOR VLOGS (https://soundcloud.com/freemusicforvlogs)</a>",
      "dir": "ltr"
     }
    ]
@@ -9714,7 +9714,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "Adobe Typekit (https://fonts.adobe.com/)"
+     "text": "<a href=\"https://fonts.adobe.com/\" target=\"_blank\" rel=\"noopener\">Adobe Typekit (https://fonts.adobe.com/)</a>"
     },
     {
      "type": "p",
@@ -9723,7 +9723,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "Google Fonts (https://fonts.google.com/)"
+     "text": "<a href=\"https://fonts.google.com/\" target=\"_blank\" rel=\"noopener\">Google Fonts (https://fonts.google.com/)</a>"
     },
     {
      "type": "p",
@@ -9731,7 +9731,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "Recommended fonts: Rubik, Heebo<br>DaFont (https://www.dafont.com/)",
+     "text": "Recommended fonts: Rubik, Heebo<br><a href=\"https://www.dafont.com/\" target=\"_blank\" rel=\"noopener\">DaFont (https://www.dafont.com/)</a>",
      "dir": "ltr"
     },
     {
@@ -9740,11 +9740,11 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "Free Fonts (http://freefonts.co.il/)"
+     "text": "<a href=\"http://freefonts.co.il/\" target=\"_blank\" rel=\"noopener\">Free Fonts (http://freefonts.co.il/)</a>"
     },
     {
      "type": "p",
-     "text": "פונטים בחינם (https://alefalefalef.co.il/resources/%D7%A4%D7%95%D7%A0%D7%98%D7%99%D7%9D-%D7%91%D7%97%D7%99%D7%A0%D7%AA/)<br>69 פונטים בעברית (http://www.imarketer.co.il/designing/free-hebrew-fonts)",
+     "text": "<a href=\"https://alefalefalef.co.il/resources/%D7%A4%D7%95%D7%A0%D7%98%D7%99%D7%9D-%D7%91%D7%97%D7%99%D7%A0%D7%9D/\" target=\"_blank\" rel=\"noopener\">פונטים בחינם (https://alefalefalef.co.il/resources/%D7%A4%D7%95%D7%A0%D7%98%D7%99%D7%9D-%D7%91%D7%97%D7%99%D7%A0%D7%9D/)</a><br>69 פונטים בעברית (http://www.imarketer.co.il/designing/free-hebrew-fonts)",
      "dir": "rtl"
     },
     {
@@ -9773,7 +9773,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "Landingfolio (https://landingfolio.com/)<br>Land Book (https://land-book.com/)<br>One Page Love (https://onepagelove.com/)",
+     "text": "<a href=\"https://landingfolio.com/\" target=\"_blank\" rel=\"noopener\">Landingfolio (https://landingfolio.com/)</a><br><a href=\"https://land-book.com/\" target=\"_blank\" rel=\"noopener\">Land Book (https://land-book.com/)</a><br><a href=\"https://onepagelove.com/\" target=\"_blank\" rel=\"noopener\">One Page Love (https://onepagelove.com/)</a>",
      "dir": "ltr"
     }
    ]
@@ -9801,7 +9801,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://tanaorjewelry.co.il/"
+     "text": "<a href=\"https://tanaorjewelry.co.il/\" target=\"_blank\" rel=\"noopener\">https://tanaorjewelry.co.il/</a>"
     },
     {
      "type": "p",
@@ -9819,7 +9819,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://www.nodcallu.com/"
+     "text": "<a href=\"https://www.nodcallu.com/\" target=\"_blank\" rel=\"noopener\">https://www.nodcallu.com/</a>"
     },
     {
      "type": "p",
@@ -9848,7 +9848,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "Patrick Brown<br>https://www.instagram.com/patrickbrownart/",
+     "text": "Patrick Brown<br><a href=\"https://www.instagram.com/patrickbrownart/\" target=\"_blank\" rel=\"noopener\">https://www.instagram.com/patrickbrownart/</a>",
      "dir": "ltr"
     },
     {
@@ -9861,7 +9861,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "Gabriel Picolo<br>https://www.instagram.com/_picolo/",
+     "text": "Gabriel Picolo<br><a href=\"https://www.instagram.com/_picolo/\" target=\"_blank\" rel=\"noopener\">https://www.instagram.com/_picolo/</a>",
      "dir": "ltr"
     },
     {
@@ -9882,7 +9882,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "Temi Coker<br>https://www.instagram.com/temi.coker/",
+     "text": "Temi Coker<br><a href=\"https://www.instagram.com/temi.coker/\" target=\"_blank\" rel=\"noopener\">https://www.instagram.com/temi.coker/</a>",
      "dir": "ltr"
     },
     {
@@ -9891,7 +9891,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "Mauro Martins<br>https://www.instagram.com/mauromartinscom/?igshid=1xubyx6bd5itu",
+     "text": "Mauro Martins<br><a href=\"https://www.instagram.com/mauromartinscom/?igshid=1xubyx6bd5itu\" target=\"_blank\" rel=\"noopener\">https://www.instagram.com/mauromartinscom/?igshid=1xubyx6bd5itu</a>",
      "dir": "ltr"
     },
     {
@@ -9900,7 +9900,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "romain trystram<br>https://www.instagram.com/romaintrystram/",
+     "text": "romain trystram<br><a href=\"https://www.instagram.com/romaintrystram/\" target=\"_blank\" rel=\"noopener\">https://www.instagram.com/romaintrystram/</a>",
      "dir": "ltr"
     },
     {
@@ -9914,7 +9914,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://serious-about.com/"
+     "text": "<a href=\"https://serious-about.com/\" target=\"_blank\" rel=\"noopener\">https://serious-about.com/</a>"
     },
     {
      "type": "p",
@@ -9922,7 +9922,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://www.youtube.com/c/LazySquare/featured"
+     "text": "<a href=\"https://www.youtube.com/c/LazySquare/featured\" target=\"_blank\" rel=\"noopener\">https://www.youtube.com/c/LazySquare/featured</a>"
     }
    ]
   },
@@ -10068,11 +10068,11 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "אנשים שואלים אותי: \"מה צריך להגיש ללקוח בסיום עבודה של עיצוב לוגו?\" אז הינה דוגמה למייל ששלחתי ללקוח עם תיאור של כל החומרים המצורפים. חשוב לציין!!! אסור בשום פנים ואופן להעביר פונטים ללקוח. אלה אם!!!! אלה פונטים חינמיים כמו מהפרוייקט של fonts.google.com אז הם מותרים לשימוש מסחרי ושיתוף. לי אישית אין בעיה למסור קובץ AI סופי הרי גם ככה אני משתח את האפקטים ולא משאיר אותם \"חיים\" אז זה כמו להגיש PDF."
+     "text": "אנשים שואלים אותי: \"מה צריך להגיש ללקוח בסיום עבודה של עיצוב לוגו?\" אז הינה דוגמה למייל ששלחתי ללקוח עם תיאור של כל החומרים המצורפים. חשוב לציין!!! אסור בשום פנים ואופן להעביר פונטים ללקוח. אלה אם!!!! אלה פונטים חינמיים כמו מהפרוייקט של <a href=\"https://fonts.google.com/\" target=\"_blank\" rel=\"noopener\">fonts.google.com</a> אז הם מותרים לשימוש מסחרי ושיתוף. לי אישית אין בעיה למסור קובץ AI סופי הרי גם ככה אני משתח את האפקטים ולא משאיר אותם \"חיים\" אז זה כמו להגיש PDF."
     },
     {
      "type": "p",
-     "text": "https://fonts.google.com/"
+     "text": "<a href=\"https://fonts.google.com/\" target=\"_blank\" rel=\"noopener\">https://fonts.google.com/</a>"
     },
     {
      "type": "p",
@@ -10197,7 +10197,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://youtu.be/t6f-wPFViTE"
+     "text": "<a href=\"https://youtu.be/t6f-wPFViTE\" target=\"_blank\" rel=\"noopener\">https://youtu.be/t6f-wPFViTE</a>"
     }
    ]
   },
@@ -10220,7 +10220,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://astutegraphics.com/learn/tutorial/top-free-must-have-scripts-plugins-extensions-for-illustrator"
+     "text": "<a href=\"https://astutegraphics.com/learn/tutorial/top-free-must-have-scripts-plugins-extensions-for-illustrator\" target=\"_blank\" rel=\"noopener\">https://astutegraphics.com/learn/tutorial/top-free-must-have-scripts-plugins-extensions-for-illustrator</a>"
     },
     {
      "type": "img",
@@ -10251,7 +10251,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://www.vecteezy.com/<br>https://www.freepik.com/<br>https://www.vectorstock.com/free-vectors<br>https://pixabay.com/vectors/",
+     "text": "<a href=\"https://www.vecteezy.com/\" target=\"_blank\" rel=\"noopener\">https://www.vecteezy.com/</a><br><a href=\"https://www.freepik.com/\" target=\"_blank\" rel=\"noopener\">https://www.freepik.com/</a><br><a href=\"https://www.vectorstock.com/free-vectors\" target=\"_blank\" rel=\"noopener\">https://www.vectorstock.com/free-vectors</a><br><a href=\"https://pixabay.com/vectors/\" target=\"_blank\" rel=\"noopener\">https://pixabay.com/vectors/</a>",
      "dir": "ltr"
     },
     {
@@ -10260,7 +10260,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://undraw.co/illustrations<br>https://www.humaaans.com/<br>https://www.opendoodles.com/<br>https://www.openpeeps.com/<br>https://iradesign.io/<br>https://www.scribbbles.design/<br>https://icons8.com/illustrations<br>https://icons8.com/vector-creator<br>https://iconscout.com/paper-illustrations/<br>https://www.manypixels.co/gallery/<br>https://woobro.design/<br>https://fresh-folk.com/<br>https://www.isometriclove.com/<br>https://lukaszadam.com/illustrations<br>https://illlustrations.co/<br>https://isometric.online/<br>https://www.drawkit.io/<br>https://absurd.design/<br>https://usesmash.com/<br>https://avataaars.com/<br>https://bottts.com/<br>https://growwwkit.com/illustrations/phonies<br>https://isoflat.com/isobuild/<br>https://www.abstrakt.design/<br>https://www.kapwing.com/404-illustrations<br>https://error404.fun/<br>https://lab.streamlineicons.com/<br>https://control.rocks/<br>https://www.blackillustrations.com/<br>https://deliciousdesign.store/<br>https://itg.digital/<br>https://getillustrations.com/<br>https://blush.design/<br>https://holla.today/characters<br>https://products.ls.graphics/pof-pof/<br>https://sleekbundle.com/product/pulse-illustration-kit/<br>https://www.karthiksrinivas.in/charco<br>https://geeme.now.sh/<br>https://delesign.com/free-designs/graphics/<br>https://freellustrations.com/<br>https://www.freevector.com/<br>https://selfspace.design/<br>https://storytale.io/",
+     "text": "<a href=\"https://undraw.co/illustrations\" target=\"_blank\" rel=\"noopener\">https://undraw.co/illustrations</a><br><a href=\"https://www.humaaans.com/\" target=\"_blank\" rel=\"noopener\">https://www.humaaans.com/</a><br><a href=\"https://www.opendoodles.com/\" target=\"_blank\" rel=\"noopener\">https://www.opendoodles.com/</a><br><a href=\"https://www.openpeeps.com/\" target=\"_blank\" rel=\"noopener\">https://www.openpeeps.com/</a><br><a href=\"https://iradesign.io/\" target=\"_blank\" rel=\"noopener\">https://iradesign.io/</a><br><a href=\"https://www.scribbbles.design/\" target=\"_blank\" rel=\"noopener\">https://www.scribbbles.design/</a><br><a href=\"https://icons8.com/illustrations\" target=\"_blank\" rel=\"noopener\">https://icons8.com/illustrations</a><br><a href=\"https://icons8.com/vector-creator\" target=\"_blank\" rel=\"noopener\">https://icons8.com/vector-creator</a><br><a href=\"https://iconscout.com/paper-illustrations/\" target=\"_blank\" rel=\"noopener\">https://iconscout.com/paper-illustrations/</a><br><a href=\"https://www.manypixels.co/gallery/\" target=\"_blank\" rel=\"noopener\">https://www.manypixels.co/gallery/</a><br><a href=\"https://woobro.design/\" target=\"_blank\" rel=\"noopener\">https://woobro.design/</a><br><a href=\"https://fresh-folk.com/\" target=\"_blank\" rel=\"noopener\">https://fresh-folk.com/</a><br>https://www.isometriclove.com/<br><a href=\"https://lukaszadam.com/illustrations\" target=\"_blank\" rel=\"noopener\">https://lukaszadam.com/illustrations</a><br><a href=\"https://illlustrations.co/\" target=\"_blank\" rel=\"noopener\">https://illlustrations.co/</a><br>https://isometric.online/<br><a href=\"https://www.drawkit.com/\" target=\"_blank\" rel=\"noopener\">https://www.drawkit.com/</a><br><a href=\"https://absurd.design/\" target=\"_blank\" rel=\"noopener\">https://absurd.design/</a><br>https://usesmash.com/<br><a href=\"https://avataaars.com/\" target=\"_blank\" rel=\"noopener\">https://avataaars.com/</a><br><a href=\"https://bottts.com/\" target=\"_blank\" rel=\"noopener\">https://bottts.com/</a><br>https://growwwkit.com/illustrations/phonies<br>https://isoflat.com/isobuild/<br><a href=\"https://www.abstrakt.design/\" target=\"_blank\" rel=\"noopener\">https://www.abstrakt.design/</a><br><a href=\"https://www.kapwing.com/404-illustrations\" target=\"_blank\" rel=\"noopener\">https://www.kapwing.com/404-illustrations</a><br>https://error404.fun/<br><a href=\"https://lab.streamlineicons.com/\" target=\"_blank\" rel=\"noopener\">https://lab.streamlineicons.com/</a><br>https://control.rocks/<br><a href=\"https://www.blackillustrations.com/\" target=\"_blank\" rel=\"noopener\">https://www.blackillustrations.com/</a><br>https://deliciousdesign.store/<br><a href=\"https://itg.digital/\" target=\"_blank\" rel=\"noopener\">https://itg.digital/</a><br><a href=\"https://getillustrations.com/\" target=\"_blank\" rel=\"noopener\">https://getillustrations.com/</a><br><a href=\"https://blush.design/\" target=\"_blank\" rel=\"noopener\">https://blush.design/</a><br>https://holla.today/characters<br><a href=\"https://products.ls.graphics/pof-pof/\" target=\"_blank\" rel=\"noopener\">https://products.ls.graphics/pof-pof/</a><br>https://sleekbundle.com/product/pulse-illustration-kit/<br>https://www.karthiksrinivas.in/charco<br><a href=\"https://geeme.now.sh/\" target=\"_blank\" rel=\"noopener\">https://geeme.now.sh/</a><br><a href=\"https://delesign.com/free-designs/graphics/\" target=\"_blank\" rel=\"noopener\">https://delesign.com/free-designs/graphics/</a><br>https://freellustrations.com/<br><a href=\"https://www.freevector.com/\" target=\"_blank\" rel=\"noopener\">https://www.freevector.com/</a><br>https://selfspace.design/<br><a href=\"https://storytale.io/\" target=\"_blank\" rel=\"noopener\">https://storytale.io/</a>",
      "dir": "ltr"
     }
    ]
@@ -10285,7 +10285,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "PEXELS Videos<br>https://videos.pexels.com/<br>Pixabay videos<br>https://pixabay.com/en/editors_choice/?media_type=video<br>Coverr",
+     "text": "PEXELS Videos<br><a href=\"https://videos.pexels.com/\" target=\"_blank\" rel=\"noopener\">https://videos.pexels.com/</a><br>Pixabay videos<br><a href=\"https://pixabay.com/en/editors_choice/?media_type=video\" target=\"_blank\" rel=\"noopener\">https://pixabay.com/en/editors_choice/?media_type=video</a><br>Coverr",
      "dir": "ltr"
     },
     {
@@ -10294,7 +10294,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://coverr.co/<br>Videvo<br>https://www.videvo.net/<br>Videezy<br>https://www.videezy.com/<br>Vidplay<br>https://www.vidsplay.com/<br>BeachFrontbroll<br>http://www.beachfrontbroll.com/<br>Viemo - Free HD stock footage<br>https://vimeo.com/groups/freehd/<br>Mazwai<br>http://mazwai.com/#/grid",
+     "text": "<a href=\"https://coverr.co/\" target=\"_blank\" rel=\"noopener\">https://coverr.co/</a><br>Videvo<br><a href=\"https://www.videvo.net/\" target=\"_blank\" rel=\"noopener\">https://www.videvo.net/</a><br>Videezy<br><a href=\"https://www.videezy.com/\" target=\"_blank\" rel=\"noopener\">https://www.videezy.com/</a><br>Vidplay<br><a href=\"https://www.vidsplay.com/\" target=\"_blank\" rel=\"noopener\">https://www.vidsplay.com/</a><br>BeachFrontbroll<br><a href=\"http://www.beachfrontbroll.com/\" target=\"_blank\" rel=\"noopener\">http://www.beachfrontbroll.com/</a><br>Viemo - Free HD stock footage<br><a href=\"https://vimeo.com/groups/freehd/\" target=\"_blank\" rel=\"noopener\">https://vimeo.com/groups/freehd/</a><br>Mazwai<br><a href=\"http://mazwai.com/#/grid\" target=\"_blank\" rel=\"noopener\">http://mazwai.com/#/grid</a>",
      "dir": "ltr"
     },
     {
@@ -10304,7 +10304,12 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://www.youtube.com/channel/UCa9A1fMA_NoRw1T0ABfJxqw/videos"
+     "text": "<a href=\"https://www.youtube.com/channel/UCa9A1fMA_NoRw1T0ABfJxqw/videos\" target=\"_blank\" rel=\"noopener\">https://www.youtube.com/channel/UCa9A1fMA_NoRw1T0ABfJxqw/videos</a>"
+    },
+    {
+     "type": "note",
+     "text": "הערוץ לא מתעדכן, וכנראה שהיוצר נטש אותו כרגע. הסרטון האחרון עלה ב־15.12.2017. הסרטונים הישנים עדיין זמינים.",
+     "dir": "rtl"
     },
     {
      "type": "p",
@@ -10379,7 +10384,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://www.youtube.com/channel/UC3DkFux8Iv-aYnTRWzwaiBA"
+     "text": "<a href=\"https://www.youtube.com/channel/UC3DkFux8Iv-aYnTRWzwaiBA\" target=\"_blank\" rel=\"noopener\">https://www.youtube.com/channel/UC3DkFux8Iv-aYnTRWzwaiBA</a>"
     },
     {
      "type": "img",
@@ -10395,7 +10400,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://www.youtube.com/user/GlynDewis/videos"
+     "text": "<a href=\"https://www.youtube.com/user/GlynDewis/videos\" target=\"_blank\" rel=\"noopener\">https://www.youtube.com/user/GlynDewis/videos</a>"
     },
     {
      "type": "img",
@@ -10411,7 +10416,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://www.youtube.com/channel/UCn5C6P1rxY6PEU6xUKapbCQ"
+     "text": "<a href=\"https://www.youtube.com/channel/UCn5C6P1rxY6PEU6xUKapbCQ\" target=\"_blank\" rel=\"noopener\">https://www.youtube.com/channel/UCn5C6P1rxY6PEU6xUKapbCQ</a>"
     },
     {
      "type": "img",
@@ -10427,7 +10432,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://www.youtube.com/channel/UCYaIdC5pbkpECxXLjf0Lzaw"
+     "text": "<a href=\"https://www.youtube.com/channel/UCYaIdC5pbkpECxXLjf0Lzaw\" target=\"_blank\" rel=\"noopener\">https://www.youtube.com/channel/UCYaIdC5pbkpECxXLjf0Lzaw</a>"
     },
     {
      "type": "img",
@@ -10443,7 +10448,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://www.youtube.com/user/tackochgodnatt/videos"
+     "text": "<a href=\"https://www.youtube.com/user/tackochgodnatt/videos\" target=\"_blank\" rel=\"noopener\">https://www.youtube.com/user/tackochgodnatt/videos</a>"
     },
     {
      "type": "img",
@@ -10459,7 +10464,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://www.youtube.com/user/FStoppers/featured"
+     "text": "<a href=\"https://www.youtube.com/user/FStoppers/featured\" target=\"_blank\" rel=\"noopener\">https://www.youtube.com/user/FStoppers/featured</a>"
     },
     {
      "type": "img",
@@ -10475,7 +10480,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://www.youtube.com/channel/UC5bp5_6h-ZxkBz6S_33ZUVg"
+     "text": "<a href=\"https://www.youtube.com/channel/UC5bp5_6h-ZxkBz6S_33ZUVg\" target=\"_blank\" rel=\"noopener\">https://www.youtube.com/channel/UC5bp5_6h-ZxkBz6S_33ZUVg</a>"
     },
     {
      "type": "img",
@@ -10491,7 +10496,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://www.youtube.com/channel/UCkD-9tfURAMfqyf-8U5dSxw"
+     "text": "<a href=\"https://www.youtube.com/channel/UCkD-9tfURAMfqyf-8U5dSxw\" target=\"_blank\" rel=\"noopener\">https://www.youtube.com/channel/UCkD-9tfURAMfqyf-8U5dSxw</a>"
     },
     {
      "type": "h",
@@ -10503,7 +10508,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://www.youtube.com/channel/UCir13Zf_KMjGIYikQh_BuUA"
+     "text": "<a href=\"https://www.youtube.com/channel/UCir13Zf_KMjGIYikQh_BuUA\" target=\"_blank\" rel=\"noopener\">https://www.youtube.com/channel/UCir13Zf_KMjGIYikQh_BuUA</a>"
     },
     {
      "type": "img",
@@ -10520,7 +10525,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://www.youtube.com/playlist?list=PLwm6LvGc5xq2ZN8bnxBtTIkhIUQ32YMwX"
+     "text": "<a href=\"https://www.youtube.com/playlist?list=PLwm6LvGc5xq2ZN8bnxBtTIkhIUQ32YMwX\" target=\"_blank\" rel=\"noopener\">https://www.youtube.com/playlist?list=PLwm6LvGc5xq2ZN8bnxBtTIkhIUQ32YMwX</a>"
     },
     {
      "type": "p",
@@ -10528,7 +10533,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://www.youtube.com/channel/UC8Pksdbj37CdE00kmE7Z1dw"
+     "text": "<a href=\"https://www.youtube.com/channel/UC8Pksdbj37CdE00kmE7Z1dw\" target=\"_blank\" rel=\"noopener\">https://www.youtube.com/channel/UC8Pksdbj37CdE00kmE7Z1dw</a>"
     }
    ]
   },
@@ -10556,7 +10561,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://www.pexels.com"
+     "text": "<a href=\"https://www.pexels.com\" target=\"_blank\" rel=\"noopener\">https://www.pexels.com</a>"
     },
     {
      "type": "p",
@@ -10573,7 +10578,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://unsplash.com/"
+     "text": "<a href=\"https://unsplash.com/\" target=\"_blank\" rel=\"noopener\">https://unsplash.com/</a>"
     },
     {
      "type": "p",
@@ -10582,7 +10587,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://chrome.google.com/webstore/detail/unsplash-instant/pejkokffkapolfffcgbmdmhdelanoaih?hl=en"
+     "text": "<a href=\"https://chrome.google.com/webstore/detail/unsplash-instant/pejkokffkapolfffcgbmdmhdelanoaih?hl=en\" target=\"_blank\" rel=\"noopener\">https://chrome.google.com/webstore/detail/unsplash-instant/pejkokffkapolfffcgbmdmhdelanoaih?hl=en</a>"
     },
     {
      "type": "img",
@@ -10594,7 +10599,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://gratisography.com"
+     "text": "<a href=\"https://gratisography.com\" target=\"_blank\" rel=\"noopener\">https://gratisography.com</a>"
     },
     {
      "type": "p",
@@ -10612,7 +10617,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://pixabay.com/"
+     "text": "<a href=\"https://pixabay.com/\" target=\"_blank\" rel=\"noopener\">https://pixabay.com/</a>"
     },
     {
      "type": "img",
@@ -10625,7 +10630,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://picjumbo.com/"
+     "text": "<a href=\"https://picjumbo.com/\" target=\"_blank\" rel=\"noopener\">https://picjumbo.com/</a>"
     },
     {
      "type": "img",
@@ -10638,7 +10643,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://www.stockvault.net/"
+     "text": "<a href=\"https://www.stockvault.net/\" target=\"_blank\" rel=\"noopener\">https://www.stockvault.net/</a>"
     },
     {
      "type": "img",
@@ -10663,7 +10668,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://stocksnap.io/"
+     "text": "<a href=\"https://stocksnap.io/\" target=\"_blank\" rel=\"noopener\">https://stocksnap.io/</a>"
     },
     {
      "type": "img",
@@ -10676,7 +10681,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://burst.shopify.com/"
+     "text": "<a href=\"https://burst.shopify.com/\" target=\"_blank\" rel=\"noopener\">https://burst.shopify.com/</a>"
     },
     {
      "type": "img",
@@ -10684,11 +10689,11 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "צריכים תמונות של אוכל? אל דאגה! ל https://www.foodiesfeed.com יש מבחר ענק של תמונות מזון מכל הסוגים! והכל חינמי."
+     "text": "צריכים תמונות של אוכל? אל דאגה! ל <a href=\"https://www.foodiesfeed.com\" target=\"_blank\" rel=\"noopener\">https://www.foodiesfeed.com</a> יש מבחר ענק של תמונות מזון מכל הסוגים! והכל חינמי."
     },
     {
      "type": "p",
-     "text": "https://www.foodiesfeed.com/"
+     "text": "<a href=\"https://www.foodiesfeed.com/\" target=\"_blank\" rel=\"noopener\">https://www.foodiesfeed.com/</a>"
     },
     {
      "type": "img",
@@ -10700,7 +10705,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "https://blog.snappa.com/free-stock-photos/"
+     "text": "<a href=\"https://blog.snappa.com/free-stock-photos/\" target=\"_blank\" rel=\"noopener\">https://blog.snappa.com/free-stock-photos/</a>"
     }
    ]
   },

@@ -782,6 +782,7 @@ html { font-size: var(--t-root); }
 .post-body { display: grid; gap: 1.1em; font-size: var(--t-body); line-height: 1.8; }
 .post-body h2 { font-family: var(--f-display); font-weight: 700; font-size: var(--t-l); line-height: 1.1; margin-top: 0.8em; }
 .post-body p { color: rgba(242, 239, 233, 0.86); }
+.post-body p { overflow-wrap: anywhere; } /* a long web address breaks to the next line instead of widening the page on a phone */
 .post-body a { color: var(--accent-2); text-decoration: underline; text-decoration-color: var(--accent-2); text-underline-offset: 0.2em; }
 .post-body b, .post-body strong { color: var(--ink); font-weight: 600; }
 .post-body figure { margin: 0.6em 0; }
