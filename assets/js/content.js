@@ -5843,7 +5843,7 @@ window.MG = {
    "tag": "AI",
    "date": "31.12.2026",
    "read": "מדריך והמלצות",
-   "cover": "media/blog/opt/ai-learning.1600x900.webp",
+   "cover": "media/blog/opt/ai-learning-sketchbook.1280x800.webp",
    "href": "blog/ai-learning/index.html",
    "body": []
   },
