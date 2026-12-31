@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>איך ללמוד וליצור עם AI בלי לבזבז כסף על קורסים | מישה קרץ'</title>
+<meta name="description" content="שווה להירשם לקורס AI? ברוב המקרים לא. מה באמת צריך לדעת, מה לתרגל, עם אילו כלים אני עובד, כמה זה עולה וממי כדאי ללמוד.">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="he_IL">
+<meta property="og:title" content="איך ללמוד וליצור עם AI בלי לבזבז כסף על קורסים">
+<meta property="og:description" content="שווה להירשם לקורס AI? ברוב המקרים לא. מה באמת צריך לדעת, מה לתרגל, עם אילו כלים אני עובד, כמה זה עולה וממי כדאי ללמוד.">
+<meta property="og:image" content="https://www.misha.co.il/media/blog/covers/ai-learning.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://www.misha.co.il/blog/ai-learning/">
+<script>try { if (localStorage.getItem('theme') === 'light') document.documentElement.setAttribute('data-theme', 'light'); } catch (e) {}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karantina:wght@700&family=IBM+Plex+Sans+Hebrew:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="page.css?v=2">
+<link rel="stylesheet" href="../../assets/css/blog-nav.css?v=7">
+</head>
+<body>
+<script src="../../assets/js/blog-nav.js?v=4"></script>
+
+<main class="wrap" id="main">
+  <header class="hero">
+    <h1>ללמוד <bdi>AI</bdi> <span>בלי לבזבז כסף</span></h1>
+    <div class="hero__text">
+      <p class="lead">הרבה שואלים אותי אם שווה להירשם לקורס <bdi>AI</bdi>. האמת שלי? ברוב המקרים לא.</p>
+      <p>רוב המידע שמלמדים בקורסים בארץ קיים ביוטיוב בחינם. באנגלית יש שפע מטורף של תוכן, מסודר ומעודכן, שמגיע ישירות מהמקורות שמהם גם המרצים לומדים. צריך פשוט לאסוף אותו נכון ולעבוד מסודר.</p>
+      <p>אז אספתי לכם פה הכל: מה באמת צריך לדעת, מה לתרגל, עם אילו כלים אני עובד וממי כדאי ללמוד.</p>
+      <p class="muted hero__meta"><span>עודכן ב־<span class="num">31.12.2026</span></span><a href="#sources">לכל 13 המקורות בעברית</a></p>
+    </div>
+    <img class="still hero__image" src="../../media/blog/ai-learning/sketchbook.webp"
+      srcset="../../media/blog/ai-learning/sketchbook-s.webp 800w, ../../media/blog/ai-learning/sketchbook.webp 1923w"
+      sizes="96vw" width="1923" height="818" fetchpriority="high"
+      alt="גלים מצוירים במחברת קמים לתחייה וסירת גרר צהובה מפליגה ביניהם">
+  </header>
+
+  <div class="layout">
+    <nav class="toc" id="toc" aria-label="ניווט במאמר">
+      <div class="toc__top"><b>ניווט במאמר</b><button class="toc__x" type="button" aria-label="סגירה">✕</button></div>
+      <span class="toc__track" aria-hidden="true"><i></i></span>
+      <ol class="toc__list"><li><a href="#data">קורס, תעודה או תיק עבודות</a></li><li><a href="#know">מה באמת צריך לדעת</a></li><li><a href="#practice">מה כן צריך: לתרגל</a></li><li><a href="#tools">הכלים ותהליך העבודה שלי</a></li><li><a href="#prompts">טיפים לפרומפטים טובים יותר</a></li><li><a href="#cost">כמה זה עולה</a></li><li><a href="#burn">איך לא לשרוף קרדיטים</a></li><li><a href="#publish">לפני שמפרסמים</a></li><li><a href="#who">ממי ללמוד</a></li><li><a href="#end">בשורה התחתונה</a></li><li><a href="#sources">המקורות בעברית</a></li></ol>
+    </nav>
+    <div class="content">
+
+  <section class="sec sec--first" id="data">
+    <div class="sec__head"><h2>קורס, תעודה או תיק עבודות</h2></div>
+<div class="split"><div class="prose">
+<p>מעסיקים רוצים לראות מה אתם יודעים לעשות. בסקר של <bdi>Resume Genius</bdi> מ־2026, בקרב 1,000 מנהלים מגייסים בארה"ב, <a class="read-link" href="#read-hiring">רק 15% העדיפו שמועמד יוכיח ידע ב־<bdi>AI</bdi> דרך תעודה או קורס</a>.</p>
+<p>תעודה לא חסרת ערך. באותו סקר <a class="read-link" href="#read-certificates">82% אמרו שהסמכה מקצועית יכולה להיות שווה כמו תואר ראשון</a>. היא פשוט לא מחליפה עבודות. הסקר גם כללי, ולא עסק במעצבים או ביוצרי וידאו.</p>
+<p>גם ללמידה לבד יש חיסרון: רוב האנשים לא מסיימים. במחקר על תשעה קורסים מקוונים של הרווארד, <a class="read-link" href="#read-completion">רק כ־22% מאלה שהתכוונו לסיים באמת קיבלו תעודה</a>. המחקר מ־2014, אבל הבעיה מוכרת לכל מי ששמר פלייליסט ולא חזר אליו.</p>
+</div><figure class="fig"><figcaption>איך מנהלים מגייסים מעדיפים שמועמד יראה ידע ב־<bdi>AI</bdi></figcaption><ul class="bars"><li><span>בריאיון או במשימה</span><i style="--w:100.0%" aria-hidden="true"></i><b>26%</b></li><li><span>עדיף שלא ידגיש <bdi>AI</bdi> בכלל</span><i style="--w:80.8%" aria-hidden="true"></i><b>21%</b></li><li><span>אזכור קצר בקורות החיים</span><i style="--w:73.1%" aria-hidden="true"></i><b>19%</b></li><li><span>דוגמאות עבודה ותוצאות</span><i style="--w:73.1%" aria-hidden="true"></i><b>19%</b></li><li class="is-me"><span>תעודה או קורס</span><i style="--w:57.7%" aria-hidden="true"></i><b>15%</b></li></ul></figure></div>
+<div class="note"><h3>מתי קורס כן משתלם</h3><p>כשיש בו לפחות אחד מאלה:</p><ul class="dots"><li>משוב אישי על העבודות שלכם, ולא רק הרצאות</li><li>מסגרת ודדליינים, אם אתם יודעים שלבד לא תתמידו</li><li>פרויקט גמור שנכנס לתיק העבודות</li><li>תוכן שהתעדכן בחודשים האחרונים</li></ul></div>
+  </section>
+
+  <section class="sec" id="know">
+    <div class="sec__head"><h2>מה באמת צריך לדעת</h2></div>
+<div class="prose"><p>בסוף, התחום הזה די פשוט בהגדרה שלו:</p></div>
+<ul class="four"><li>תמונה</li><li>וידאו</li><li>מוזיקה</li><li>דיבוב <small>לפעמים</small></li></ul>
+<div class="prose"><p>כל הדיבורים על סוכנים, אימון מודלים ובניית אפליקציות הם כבר נישה מאוד ספציפית. רוב האנשים לא באמת הולכים לבנות מוצר <bdi>AI</bdi>. מי שרוצה ליצור תוכן, לעבוד קריאייטיבית או לשלב <bdi>AI</bdi> בעיצוב ובשיווק, לא צריך להיכנס עמוק לכל זה.</p></div>
+<figure class="study">
+  <div class="study__frames">
+    <img class="still" src="../../media/blog/ai-image-guide/t/091.webp?v=1" width="760" height="428" loading="lazy" decoding="async" alt="תמונת המקור של רכב כחול על מסלול מרוצים באור יום">
+    <img class="still" src="../../media/blog/ai-image-guide/t/092.webp?v=1" width="760" height="428" loading="lazy" decoding="async" alt="אור השקיעה משתקף במכסה המנוע ובשמשות">
+    <img class="still" src="../../media/blog/ai-image-guide/t/093.webp?v=1" width="760" height="428" loading="lazy" decoding="async" alt="אותו רכב בלילה, עם פנסים דולקים והשתקפויות על האספלט">
+  </div>
+  <figcaption>נסו לקחת צילום אחד באור יום ולהעביר את הסצנה לשקיעה ואז ללילה. <a href="../ai-image-guide/index.html#light">לפרומפטים של התרגיל</a></figcaption>
+</figure>
+  </section>
+
+  <section class="sec" id="practice">
+    <div class="sec__head"><h2>מה כן צריך: לתרגל</h2></div>
+<div class="prose"><p>לראות סרטון, לעצור, לנסות לבד. ואז לעשות לעצמך מיני־פרויקטים, מהקל לקשה:</p></div>
+<ol class="drill">
+<li><h3>ליצור תמונה מאפס</h3><p><a href="../ai-image-guide/index.html#ch-prompts">פרומפטים מוכנים להעתקה</a></p></li>
+<li><h3>ליצור תמונה לפי רפרנס שאתם מעלים</h3><p><a href="../ai-image-guide/index.html#ch-edit">עריכה של תמונה קיימת</a></p></li>
+<li><h3>לעצב לוגו</h3><p><a href="../ai-image-guide/index.html#logo-prompts">פרומפטים ללוגואים ופונטים</a></p></li>
+<li><h3>לבנות דמות עקבית, ולייצר איתה סיפור או קומיקס קצר</h3><p><a href="../ai-image-guide/index.html#sheets">דפי דמות</a> · <a href="../ai-image-guide/index.html#comics">קומיקס וסטוריבורד</a></p></li>
+<li><h3>לעשות סרטון קטן</h3><p><a href="../ai-video-models/">איזה מודל וידאו לבחור</a></p></li>
+<li><h3>לייצר פרסומת שלמה</h3><p><a href="../ai-image-guide/index.html#campaign">קמפיין שלם מתמונה אחת</a></p></li>
+</ol>
+<div class="prose"><p>אלה הדברים שבאמת משתמשים בהם. הטרנדים של חתול שרוכב על קורקינט ושוטר רודף אחריו זה נחמד לדקה בשביל הלייקים, אבל אין לזה ערך מקצועי אמיתי.</p></div>
+<img class="still" src="../../media/blog/ai-learning/scooter.webp"
+  srcset="../../media/blog/ai-learning/scooter-s.webp 800w, ../../media/blog/ai-learning/scooter.webp 1774w"
+  sizes="auto, (min-width: 1200px) 76vw, 94vw" width="1774" height="887" loading="lazy" decoding="async"
+  alt="חתול ג׳ינג׳י בקסדה צהובה דוהר על קורקינט טורקיז וניידת משטרה בעקבותיו">
+  </section>
+
+  <section class="sec" id="tools">
+    <div class="sec__head"><h2>הכלים ותהליך העבודה שלי</h2></div>
+<div class="pair"><div><h3>לתמונות: <bdi>Nano Banana 3</bdi></h3><p>פה אני בונה את הדמויות, הרקעים והסצנות.</p></div>
+<div><h3>לווידאו: <bdi>Seedance 2.6</bdi></h3><p>מבחינתי זה הכלי שנותן את התוצאות הכי יציבות, ריאליסטיות ונקיות, בתנאי שעובדים איתו נכון. קליפ אחד מגיע עד 30 שניות, ואפשר להעלות אליו עד 30 תמונות רפרנס, 10 סרטונים ו־10 קטעי אודיו. <a href="../ai-video-models/">הדירוג המלא שלי</a></p></div></div>
+<div class="prose"><h3 class="sub3">לא כותבים פרומפט ומקווים לטוב. עובדים בשלבים</h3></div>
+<ol class="flow"><li><span>בונים תמונות בסיס טובות: דמויות, רקעים וסצנות</span></li><li><span>מעבירים אותן ל־<bdi>Seedance</bdi> כקיפריימים או כרפרנסים</span></li><li><span>כותבים הוראות ברורות: תנועה, מצלמה, פיזיקה, קצב וריאליזם</span></li><li><span>מגדירים מה בדיוק אסור למודל לשנות</span></li><li><span>מריצים טיוטה זולה, מתקנים, ורק אז מרנדרים באיכות מלאה</span></li></ol>
+<div class="prose"><p>ככה יש שליטה על המראה, זהות הדמויות, הקומפוזיציה, התאורה והתנועה. התוצאה יוצאת מקצועית, עקבית והרבה פחות אקראית.</p>
+<h3 class="sub3">למה דרך <bdi>Higgsfield</bdi></h3><p>המודל <bdi>Seedance</bdi> זמין היום בהרבה מקומות. אני משתמש בו בעיקר דרך <bdi>Higgsfield</bdi>, כי שם אני מרגיש שיש לי הכי הרבה חופש ושליטה. כל המודלים יושבים במקום אחד, ואפשר לכתוב פרומפטים ארוכים ומפורטים. את רוב הפרומפטים שלי אני כותב עם <bdi>Claude</bdi>, אז זה יתרון ענק עבורי.</p></div>
+  </section>
+
+  <section class="sec" id="prompts">
+    <div class="sec__head"><h2>טיפים לפרומפטים טובים יותר</h2></div>
+<div class="prose"><p>הכלל שחוזר כמעט בכל מדריך: פרומפט טוב נראה כמו בריף הפקה, לא כמו רשימת תארים.</p></div>
+<figure class="brief">
+  <img class="still" src="../../media/blog/ai-learning/doorway.webp"
+    srcset="../../media/blog/ai-learning/doorway-s.webp 800w, ../../media/blog/ai-learning/doorway.webp 1672w"
+    sizes="auto, (min-width: 800px) 54vw, 94vw" width="1672" height="941" loading="lazy" decoding="async"
+    alt="אישה במעיל אדום בפתח דלת. האור מהחדר מטיל צל ארוך על רצפת המסדרון הכחול.">
+  <figcaption>
+    <h3 class="sub3">איך כותבים את השוט הזה?</h3>
+    <p>״אישה במעיל אדום עומדת בגבה למצלמה בקצה מסדרון כחול. הדלת נפתחת לאט. פס אור זהוב מהחדר מתרחב על הרצפה. רק כשהדלת נעצרת, המצלמה נעה בגובה הברכיים לעבר האישה.״</p>
+  </figcaption>
+</figure>
+<ul class="save"><li><h3>סדר קבוע</h3><p><a class="read-link" href="#read-structure">דמות, פעולה, סצנה, סגנון, מצלמה וסאונד</a>. מה שלא צריך, לא כותבים.</p></li><li><h3>תפקיד אחד לכל רפרנס</h3><p><a class="read-link" href="#read-references">כתבו מה לקחת מכל תמונה, ומה לא</a>. למשל: התמונה הזו רק לפנים, הסרטון הזה רק לתנועת המצלמה.</p></li><li><h3>מצלמה שמגיבה לאירוע</h3><p>במקום "תנועה קולנועית", כתבו שהמצלמה זזה רק אחרי שהדלת נפתחת.</p></li><li><h3>תאורה פיזית</h3><p>מקור, כיוון וצבע, במקום "אווירה דרמטית".</p></li><li><h3>ניסוח חיובי</h3><p>לפי סיכום ההנחיות של <bdi>ByteDance</bdi>, <a class="read-link" href="#read-structure">שלילה נתמכת רק בכתוביות ובסאונד</a>. במקום "אל תשנה את הפנים", עדיף "הפנים נשארות זהות לתמונה 1".</p></li><li><h3>שינוי אחד בכל ניסיון</h3><p><a class="read-link" href="#read-continuity">אם משנים חמישה דברים יחד</a>, לא יודעים מה עבד.</p></li><li><h3>בדיקת ידיים</h3><p>באותו מדריך מספרים על חפץ שנעלם כי שתי הידיים של הדמות כבר היו תפוסות.</p></li><li><h3>פחות עומס</h3><p>אם נוספים חיתוכים או שחלק מהעלילה נעלם, הכניסו פחות פעולות לכל קטע זמן.</p></li><li><h3>אורך סביר</h3><p>מגבלת האורך משתנה מאוד מפלטפורמה לפלטפורמה. ובפרומפט ארוך מדי המודל מתחיל לפספס פרטים.</p></li></ul>
+<p class="foot"><a class="btn" href="../claude-skills/#seedance-25-misha">הסקיל שלי לפרומפטים ל־<bdi>Seedance</bdi></a></p>
+  </section>
+
+  <section class="sec" id="cost">
+    <div class="sec__head"><h2>כמה זה עולה</h2></div>
+<div class="prose"><p>המודל הזה זללן: בערך פי 3 עד 4 יותר יקר מ־<bdi>Kling 4.0</bdi>. אלה המחירים ב־<bdi>Higgsfield</bdi> לקליפ של 10 שניות, בקרדיטים, נכון לסוף דצמבר 2026:</p></div>
+<table class="tbl"><caption class="sr">מחירים בקרדיטים לקליפ של 10 שניות</caption><thead><tr><th scope="col">רזולוציה</th><th scope="col"><span dir="ltr"><bdi>Seedance 2.5</bdi> / 2.6</span></th><th scope="col"><bdi>Kling 4.0</bdi></th></tr></thead><tbody><tr><th scope="row">טיוטה ב־<bdi>480p</bdi></th><td><b>30</b> <small>רק ב־2.5</small></td><td>אין</td></tr><tr><th scope="row">איכות <bdi>720p</bdi></th><td><b>70</b></td><td><b>25</b></td></tr><tr><th scope="row">איכות <bdi>1080p</bdi></th><td><b>160</b></td><td><b>37.5</b></td></tr></tbody></table>
+<div class="prose"><p>צריך מנוי <bdi>Plus</bdi> ומעלה כדי לעבוד עם שתי הגרסאות. <a class="read-link" href="#read-credits">איך מחשבים את עלות השוט בשקלים?</a></p></div>
+  </section>
+
+  <section class="sec" id="burn">
+    <div class="budget">
+    <div>
+    <div class="sec__head"><h2>איך לא לשרוף קרדיטים</h2></div>
+<div class="prose"><p>המחיר האמיתי הוא לא של קליפ אחד, אלא של כל הניסיונות עד שיש שוט טוב.</p></div>
+<figure class="sheet"><div class="sheet__grid" role="img" aria-label="164 משבצות, 41 מהן מוארות"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+<figcaption><b>41 מתוך 164</b><span>כל משבצת היא קליפ שנוצר בשביל <a class="read-link" href="#read-takes">פרק אנימציה אחד של 3 דקות</a> ב־<bdi>Seedance 2.0</bdi>. המוארות הן אלה שנכנסו. הפרק עלה בערך 950 דולר.</span></figcaption></figure>
+    </div>
+    <img class="still" src="../../media/blog/ai-learning/credits.webp"
+      srcset="../../media/blog/ai-learning/credits-s.webp 800w, ../../media/blog/ai-learning/credits.webp 1536w"
+      sizes="auto, (min-width: 800px) 40vw, 94vw" width="1536" height="1024" loading="lazy" decoding="async"
+      alt="ערמת מטבעות עם סמלי הפעלה עולה באש בתוך לולאה של סרט צילום">
+    </div>
+<div class="prose"><p>ויש גרוע מזה: בפרסומת של <bdi>Kalshi</bdi> לגמר ה־<bdi>NBA</bdi> ב־2025, שנעשתה ב־<bdi>Veo 3</bdi>, <a class="read-link" href="#read-kalshi">נדרשו 300 עד 400 ניסיונות בשביל 15 קליפים</a>. אז אל תבנו תקציב על ניסיון אחד.</p></div>
+<ul class="save"><li><h3>סוגרים הכל בתמונות</h3><p>ליהוק, קומפוזיציה וסגנון הרבה יותר זול לתקן בתמונה מאשר בווידאו.</p></li><li><h3>נועלים דמות לפני שמתחילים</h3><p>בפרק האנימציה, 11 תמונות רפרנס הספיקו לארבע דמויות ואביזר אחד.</p></li><li><h3>עובדים בטיוטות</h3><p>שלוש טיוטות של 10 שניות ב־<bdi>480p</bdi> ועוד גרסה סופית ב־<bdi>1080p</bdi> הן בערך 250 קרדיטים. שלושה ניסיונות ישר ב־<bdi>1080p</bdi> הם 480.</p></li><li><h3>מחברים טייקים</h3><p>יותר מ־40% מהשוטים בפרק נתפרו משני ניסיונות או יותר. לא חייבים טייק אחד מושלם.</p></li></ul>
+  </section>
+
+  <section class="sec" id="publish">
+    <div class="sec__head"><h2>לפני שמפרסמים</h2></div>
+<div class="split"><div class="prose"><h3 class="sub3">זכויות יוצרים</h3><p>מי שמפרסם תוצר <bdi>AI</bdi> יכול לשאת באחריות עליו, ולא רק החברה שמפעילה את הכלי. כך עולה <a class="read-link" href="#read-copyright">מטיוטת חוות דעת במשרד המשפטים ממאי 2026</a>. זו טיוטה ולא חוק, וזה לא ייעוץ משפטי.</p>
+<p>ומה לגבי בעלות? <a class="read-link" href="#read-ownership">עו״ד סער גרשוני מסביר את ההבדל בין פלט אוטומטי לעריכה יצירתית של אדם</a> ואת המשמעות האפשרית לזכויות היוצרים בישראל. שווה להגדיר את זה מראש בחוזה עם הלקוח.</p></div>
+<div class="note"><h3>מה כדאי לעשות</h3><ul class="dots"><li>לא לבקש דמויות מוכרות, לוגואים או סגנון של יוצר מסוים</li><li>להריץ חיפוש תמונה הפוך לפני שמפרסמים עבודה ללקוח</li><li>לבדוק אם הכלי מתחייב לשימוש מסחרי או נותן שיפוי</li><li>לקבל אישור מכל אדם אמיתי שהפנים או הקול שלו מופיעים</li></ul></div></div>
+<div class="prose"><h3 class="sub3">סימון <bdi>AI</bdi> ברשתות</h3><p>גם הרשתות דורשות סימון של תוכן ריאליסטי:</p></div>
+<table class="tbl"><caption class="sr">כללי סימון <bdi>AI</bdi> לפי רשת</caption><thead><tr><th scope="col">רשת</th><th scope="col">מה צריך לסמן</th><th scope="col">מה קורה בלי סימון</th></tr></thead><tbody><tr><th scope="row"><a class="read-link" href="#read-disclosure">פייסבוק ואינסטגרם</a></th><td>תמונות, סרטונים או קולות שנוצרו ב־<bdi>AI</bdi> ואפשר לטעות ולחשוב שהם אמיתיים</td><td>עלול שלא להופיע בהמלצות</td></tr><tr><th scope="row"><a class="read-link" href="#read-platforms">יוטיוב</a></th><td>תוכן <bdi>AI</bdi> שנראה ריאליסטי</td><td>הפרות חוזרות עלולות להשעות מתוכנית השותפים</td></tr><tr><th scope="row"><a class="read-link" href="#read-platforms">טיקטוק</a></th><td>אנשים או סצנות שנראים אמיתיים</td><td>הסרה, הגבלה או סימון אוטומטי</td></tr></tbody></table>
+  </section>
+
+  <section class="sec" id="who">
+    <div class="sec__head"><h2>ממי ללמוד</h2></div>
+<a class="screening" href="https://www.youtube.com/playlist?list=PLN6gUiEVqUtohZr4EwUmasWZniocfO_dN" target="_blank" rel="noopener">
+  <img class="still" src="../../media/blog/ai-learning/cinema.webp"
+    srcset="../../media/blog/ai-learning/cinema-s.webp 800w, ../../media/blog/ai-learning/cinema.webp 1860w"
+    sizes="auto, (min-width: 1200px) 76vw, 94vw" width="1860" height="845" loading="lazy" decoding="async"
+    alt="לצפייה בפלייליסט שלי על Seedance ביוטיוב (נפתח בלשונית חדשה)">
+</a>
+<div class="pair"><div><h3><a href="https://www.youtube.com/playlist?list=PLN6gUiEVqUtohZr4EwUmasWZniocfO_dN" target="_blank" rel="noopener">הפלייליסט שלי</a></h3><p>סרטונים על <bdi>Seedance</bdi> שצפיתי בהם ואהבתי.</p></div><div><h3><a href="https://www.youtube.com/playlist?list=PLaQe6ms8V2M4-XeOfKo3aZbov0VRsiKiU" target="_blank" rel="noopener">הפלייליסט של <bdi>Higgsfield</bdi></a></h3><p>הדרכות על ריאליזם, רפרנסים, קיפריימים, תנועה ומצלמה.</p></div></div>
+<div class="prose"><h3 class="sub3">שני הערוצים האהובים עליי</h3><p>אם אתם עוקבים רק אחרי שניים, שיהיו אלה. אני אוהב את הקצב שלהם, הם לא חופרים, ואני לא סובל מהקול שלהם. יש ערוצים שמדברים מהר מדי או נשמעים כמו בוטים חסרי נשמה. פה יש בן אדם.</p></div>
+<ul class="chans"><li><h4><a href="https://www.youtube.com/@TheoreticallyMedia" target="_blank" rel="noopener"><bdi>Theoretically Media</bdi></a></h4><p>האבא'לה. חמוד, גם אם הוא דוחף יותר מדי בדיחות אבא. הכי פחות חופר מכולם, באמת מנסה מלא מודלים ומאוד מעודכן.</p></li><li><h4><a href="https://www.youtube.com/@curiousrefuge" target="_blank" rel="noopener"><bdi>Curious Refuge</bdi></a></h4><p>בעיקר הפקה של סרטים קצרים עם <bdi>AI</bdi>, ומדי פעם גם תמונה.</p></li></ul>
+<h3 class="sub3">עוד ערוצים על וידאו ותמונה</h3>
+<ul class="chans"><li><h4><a href="https://www.youtube.com/@HiggsfieldAI" target="_blank" rel="noopener"><bdi>Higgsfield AI</bdi></a></h4><p>בגדול רק מה שחדש אצלם בפלטפורמה, אבל אחלה מדריכים להפקת וידאו.</p></li><li><h4><a href="https://www.youtube.com/@JosephMartin" target="_blank" rel="noopener"><bdi>Joseph Martin</bdi></a></h4><p>רק וידאו ותמונה. שגריר של <bdi>Higgsfield</bdi>.</p></li><li><h4><a href="https://www.youtube.com/@yaroflasher" target="_blank" rel="noopener"><bdi>Yaroflasher</bdi></a></h4><p>המייסד של <bdi>FlashBoards</bdi>, שזה כמו <bdi>Higgsfield</bdi> רק על קנבס אינסופי.</p></li></ul>
+<h3 class="sub3">חדשות <bdi>AI</bdi> על הכל, כולל מודלים מקומיים</h3>
+<ul class="chans"><li><h4><a href="https://www.youtube.com/@theAIsearch" target="_blank" rel="noopener"><bdi>AI Search</bdi></a></h4><p>הכי יסודי שיש. ענייני, ומלמד הרבה איך להתקין תוכנות מ־<bdi>GitHub</bdi>, כמעט כל מודל שתחשבו עליו. החיסרון: הוא חופררר, נשמע קצת מתנשא, עם קול מונוטוני ואותן בדיחות בכל סרטון.</p></li><li><h4><a href="https://www.youtube.com/@mreflow" target="_blank" rel="noopener"><bdi>Matt Wolfe</bdi></a></h4><p>חותך את כל קטעי השקט בדיבור, אז הוא מאודדד מהיר וצריך סבלנות בשבילו.</p></li><li><h4><a href="https://www.youtube.com/@FutureTechPilot" target="_blank" rel="noopener"><bdi>Future Tech Pilot</bdi></a></h4><p>בעיקר חדשות על <bdi>Midjourney</bdi>.</p></li></ul>
+  </section>
+
+  <section class="sec" id="end">
+    <div class="sec__head"><h2>בשורה התחתונה</h2></div>
+<div class="say"><p>אם כבר להשקיע כסף, עדיף להשקיע במנויים לכלים טובים. את הזמן תשקיעו בתרגול, ובבניית תיק עבודות קטן שמראה שליטה אמיתית.</p><p>זה בעיניי הרבה יותר חזק מכל תעודה.</p></div>
+  </section>
+
+  <section class="sec" id="sources">
+    <div class="sec__head"><h2>המקורות בעברית</h2></div>
+    <div class="prose">
+      <p>כאן תמצאו עיבודים מקוצרים של 13 המאמרים שבמדריך. במאמרים באנגלית תמצאו גם קטע קצר בתרגום לעברית. הדוגמאות והתרגילים נכתבו במיוחד למדריך הזה.</p>
+      <p>חלק מהאתרים כאן מוכרים כלי <bdi>AI</bdi> או גישה למודלים, אז קחו את המספרים שלהם בערבון מוגבל.</p>
+    </div>
+    <h3 class="sub3">קורסים, תעודות ותיק עבודות</h3>
+    <details id="read-hiring" class="source">
+      <summary><span>איך מדגימים כישורי <bdi>AI</bdi> למעסיק?</span><bdi>Resume Genius</bdi></summary>
+      <div class="reading">
+        <p class="reading__by"><bdi>Resume Genius</bdi> · סקר גיוס, 2026</p>
+        <blockquote cite="https://resumegenius.com/blog/job-hunting/hiring-insights-report"><small>מתוך המאמר, בתרגום לעברית</small>״רוב המעסיקים רוצים לראות הוכחות לכישורי ה־<bdi>AI</bdi> שלכם.״</blockquote>
+        <p>בסקר של אלף מנהלים בארה״ב שאלו איך הם מעדיפים שמועמדים יציגו ניסיון עם בינה מלאכותית. התשובה הנפוצה ביותר, 26%, הייתה להדגים אותו בריאיון או במשימה. עוד 19% בחרו בדוגמאות עבודה ובתוצאות, ו־15% העדיפו קורס או תעודה.</p>
+        <p>גם התשובות האחרות מעניינות. 19% הסתפקו באזכור קצר בקורות החיים, ו־21% העדיפו שהמועמד בכלל לא ידגיש את הנושא. הסקר כלל מקצועות שונים בארה״ב, ולכן אי אפשר להסיק ממנו מה יעדיפו מנהלי קריאייטיב בישראל.</p>
+        <div class="reading__example">
+          <h4>מה לשלוח לסטודיו?</h4>
+          <p>נניח שהתבקשתם להכין סרטון למאפייה. ליד הסרטון הסופי צרפו את הסקיצה ופריים שנפסל. במשפט אחד הסבירו למה פסלתם אותו, למשל כי הכיתוב בעברית על השקית השתבש. הראו איך שמרתם על העיצוב המקורי בגרסה שנמסרה.</p>
+        </div>
+        <p class="reading__original"><a href="https://resumegenius.com/blog/job-hunting/hiring-insights-report" target="_blank" rel="noopener">דוח הגיוס לשנת 2026 על מערכות לסינון מועמדים, בינה מלאכותית וציפיות מעסיקים</a> <small>המאמר המקורי נפתח בלשונית חדשה</small></p>
+      </div>
+    </details>
+    <details id="read-certificates" class="source">
+      <summary><span>מתי שווה לשלם על תעודת <bdi>AI</bdi>?</span><bdi>InfoWorld</bdi></summary>
+      <div class="reading">
+        <p class="reading__by"><bdi>InfoWorld</bdi> · פול פרנקן, טור דעה, 2.11.2026</p>
+        <blockquote cite="https://www.infoworld.com/article/4242723/are-ai-certifications-still-worth-it-what-changed-in-2026.html"><small>מתוך המאמר, בתרגום לעברית</small>״האם בסוף ההכנה יישאר לכם משהו שתוכלו להראות?״</blockquote>
+        <p>פרנקן כותב לאנשי טכנולוגיה שמנסים לבחור הסמכה מקצועית. שתיים משש ההסמכות שהמליץ עליהן בתחילת השנה כבר יצאו משימוש כשחזר לבדוק אותן. הוא מציע לברר מתי עודכנה הבחינה, האם היא בודקת החלטות במצבים אמיתיים ומה יקרה כשהכלי ישתנה.</p>
+        <p>יש כאן שתי שאלות שונות. בסקר שהוא מצטט, 82% סברו שהסמכה מקצועית יכולה להיות שוות ערך לתואר ראשון. כששאלו איך להדגים דווקא מיומנות ב־<bdi>AI</bdi>, רק 15% בחרו בקורס או בתעודה. הנתון הראשון עוסק בהסמכות בכלל, כולל בחינות מקצועיות בפיקוח.</p>
+        <div class="reading__example">
+          <h4>לפני שמשלמים דמי הרשמה</h4>
+          <p>פתחו שלוש מודעות דרושים לתפקיד שמעניין אתכם. בדקו אילו כלים ומטלות חוזרים בהן. בקשו לראות פרויקט גמר מהמחזור האחרון, בררו מי נותן עליו משוב והאם תוכלו לפרסם את התוצאה בתיק העבודות.</p>
+        </div>
+        <p class="reading__original"><a href="https://www.infoworld.com/article/4242723/are-ai-certifications-still-worth-it-what-changed-in-2026.html" target="_blank" rel="noopener">האם הסמכות ב־<bdi>AI</bdi> עדיין משתלמות ומה השתנה ב־2026?</a> <small>המאמר המקורי נפתח בלשונית חדשה</small></p>
+      </div>
+    </details>
+    <details id="read-completion" class="source">
+      <summary><span>מי באמת מסיים קורס מקוון?</span><bdi>EDUCAUSE Review</bdi></summary>
+      <div class="reading">
+        <p class="reading__by"><bdi>EDUCAUSE Review</bdi> · ג׳סטין רייך, מחקר על קורסי <bdi>HarvardX</bdi>, ‏8.12.2014</p>
+        <blockquote cite="https://er.educause.edu/articles/2014/12/mooc-completion-and-retention-in-the-context-of-student-intent"><small>מתוך המאמר, בתרגום לעברית</small>״אנשים נרשמים לקורסים מקוונים פתוחים מסיבות רבות, ורבים מהם כלל לא מתכוונים לסיים את הקורסים שאליהם נרשמו.״</blockquote>
+        <p>חלק מהאנשים נרשמים לקורס רק כדי להציץ בשיעור אחד. כדי להבין מי עמד במטרה שלו, רייך השווה בין מה שהלומדים אמרו בתחילת הדרך לבין מה שעשו בפועל בתשעה קורסים מקוונים של הרווארד.</p>
+        <p>בממוצע בין הקורסים, כ־22% מהמשיבים שתכננו לסיים קיבלו תעודה. בקרב מי שתכננו רק להתרשם, כ־6% קיבלו תעודה בכל זאת. המחקר נערך ב־2014, והוא מדד קבלת תעודה. הוא לא בדק כמה אנשים למדו מיומנות שימושית מצפייה ביוטיוב.</p>
+        <div class="reading__example">
+          <h4>איך יודעים שלמדתם משהו?</h4>
+          <p>אם המטרה שלכם היא ללמוד תאורה, בחרו צילום של רחוב מוכר והכינו ממנו גרסת ערב עד יום חמישי. חזרו על התרגיל בשבוע הבא עם צילום אחר, הפעם בלי לפתוח את ההדרכה. בדקו אם אתם מצליחים להסביר מאיפה האור מגיע ומה השתנה בצללים.</p>
+        </div>
+        <p class="reading__original"><a href="https://er.educause.edu/articles/2014/12/mooc-completion-and-retention-in-the-context-of-student-intent" target="_blank" rel="noopener">השלמה והתמדה בקורסים מקוונים פתוחים לפי כוונת הלומדים</a> <small>המאמר המקורי נפתח בלשונית חדשה</small></p>
+      </div>
+    </details>
+    <h3 class="sub3">כתיבת פרומפטים ובימוי</h3>
+    <details id="read-structure" class="source">
+      <summary><span>איך הופכים רעיון להוראות צילום?</span><bdi>OmniaKey</bdi></summary>
+      <div class="reading">
+        <p class="reading__by"><bdi>OmniaKey</bdi> · קיקי, מדריך ל־<bdi>Seedance 2.5</bdi>, ‏26.10.2026</p>
+        <blockquote cite="https://omniakey.com/blog/seedance-2-5-prompt-guide"><small>מתוך המאמר, בתרגום לעברית</small>״תארו את מה שאתם רוצים לראות.״</blockquote>
+        <p>המדריך מפרק שישה סרטונים שנוצרו ב־<bdi>Seedance 2.5</bdi>. מתחילים במי שנמצא בפריים ובפעולה שהוא מבצע. מוסיפים מקום, תאורה וסגנון, ואז מחליטים מה המצלמה עושה ומה שומעים. אפשר לדלג על כל פרט שלא משנה את התוצאה.</p>
+        <p>בשוט קצר אפשר לתאר את רצף הפעולות במילים. אם יש כמה שוטים, כדאי לציין מתי כל אחד מתחיל ונגמר. לפי הסיכום של <bdi>OmniaKey</bdi> להנחיות המודל, הוראות שלילה נתמכות במפורש רק עבור כתוביות ושמע. לכן כדאי לכתוב איפה חפץ נשאר ומה בדיוק רואים.</p>
+        <div class="reading__example">
+          <h4>דוגמה לפרומפט של שש שניות</h4>
+          <p>״דוכן מיצים בשוק הכרמל בשעת בוקר. בשלוש השניות הראשונות המוכר סוחט חצי תפוז והמצלמה יורדת עם ידית המסחטה. בשלוש השניות הבאות המצלמה מתקרבת אל המיץ שזורם לכוס. שומעים את חריקת הידית וקולות מהשוק.״</p>
+        </div>
+        <p class="reading__original"><a href="https://omniakey.com/blog/seedance-2-5-prompt-guide" target="_blank" rel="noopener">מדריך לפרומפטים ב־<bdi>Seedance 2.5</bdi> עם מבנה, דוגמאות וסרטונים</a> <small>המאמר המקורי נפתח בלשונית חדשה</small></p>
+      </div>
+    </details>
+    <details id="read-references" class="source">
+      <summary><span>איך משתמשים בכמה תמונות בלי לבלבל את המודל?</span><bdi>Kapwing</bdi></summary>
+      <div class="reading">
+        <p class="reading__by"><bdi>Kapwing</bdi> · אמילי פנג, מדריך ל־<bdi>Seedance 2.5</bdi>, ‏21.8.2026</p>
+        <blockquote cite="https://www.kapwing.com/resources/how-to-prompt-seedance-2-5-a-guide-for-ai-video-creators/"><small>מתוך המאמר, בתרגום לעברית</small>״תנו לכל תמונה או סרטון לדוגמה תפקיד אחד מוגדר, וציינו על מה הם לא אמורים להשפיע.״</blockquote>
+        <p>רפרנס הוא תמונה, סרטון או קטע קול שמצרפים להוראות כדוגמה. בתצלום של שחקנית יש גם רקע, לבוש ותאורה. אם רק הפנים חשובות, כתבו את זה. גם לסרטון שמדגים תנועת מצלמה אפשר לתת תפקיד מוגבל.</p>
+        <p>במעבר בין שוטים צריך לעקוב גם אחרי מה שכבר קרה. אם מישהי פתחה אריזה, בשוט הבא המכסה אמור להיות פתוח. קִשרו את תנועת המצלמה לפעולה שהצופה רואה, כך שיהיה ברור מתי היא מתחילה.</p>
+        <div class="reading__example">
+          <h4>דוגמה לפרסומת לקפה</h4>
+          <p>״תמונה 1 קובעת את מראה הבריסטה. תמונה 2 קובעת את צבע הכוס ואת מיקום הלוגו בעברית. מסרטון 3 לוקחים רק את תנועת המצלמה. כשהבריסטה מניחה את הכוס על הדלפק, המצלמה גולשת ימינה. הידית נשארת משמאל.״</p>
+        </div>
+        <p class="reading__original"><a href="https://www.kapwing.com/resources/how-to-prompt-seedance-2-5-a-guide-for-ai-video-creators/" target="_blank" rel="noopener">כתיבת פרומפטים ל־<bdi>Seedance 2.5</bdi> למי שיוצר וידאו בעזרת <bdi>AI</bdi></a> <small>המאמר המקורי נפתח בלשונית חדשה</small></p>
+      </div>
+    </details>
+    <details id="read-continuity" class="source">
+      <summary><span>למה חפצים נעלמים באמצע השוט?</span><bdi>The Hype</bdi></summary>
+      <div class="reading">
+        <p class="reading__by"><bdi>The Hype</bdi> · אדי קריזי, מדריך מעשי, 27.9.2026</p>
+        <blockquote cite="https://thehype.news/seedance-prompts/"><small>מתוך המאמר, בתרגום לעברית</small>״לפני היצירה, בדקו מה כל יד מחזיקה בכל שלב.״</blockquote>
+        <p>באחת הבדיקות ביקשו מדמות ללטף חתול בזמן ששתי ידיה אחזו בחכה. בסרטון שהתקבל החכה נעלמה. ההוראה החדשה דרשה יד פנויה, והפרומפט לא הסביר איך היא מתפנה.</p>
+        <p>כשפריים משתבש, עברו על הפעולה לפי הסדר. בדקו מה כל דמות מחזיקה, לאן היא יכולה לזוז והאם התמונה שצירפתם מאפשרת את התנועה. שינוי של פרט אחד בכל פעם עוזר לזהות מה גרם לתקלה.</p>
+        <div class="reading__example">
+          <h4>נסו לבצע את זה בעצמכם</h4>
+          <p>שליח מחזיק קסדה ביד שמאל ושקית אוכל ביד ימין. איך הוא מקליד קוד בכניסה לבניין? תנו לו להניח את הקסדה על הספסל, להקיש ביד שמאל ולהרים אותה שוב. השאירו את הספסל בפריים כדי שהצופה יבין לאן הקסדה עברה.</p>
+        </div>
+        <p class="reading__original"><a href="https://thehype.news/seedance-prompts/" target="_blank" rel="noopener">תבנית בדוקה לפרסומת ב־<bdi>Seedance</bdi>, פתרון תקלות ודיוק הפרומפט</a> <small>המאמר המקורי נפתח בלשונית חדשה</small></p>
+      </div>
+    </details>
+    <h3 class="sub3">עלויות ועריכה</h3>
+    <details id="read-takes" class="source">
+      <summary><span>מה נשאר מ־164 קליפים אחרי העריכה?</span><bdi>invideo</bdi></summary>
+      <div class="reading">
+        <p class="reading__by"><bdi>invideo</bdi> · מקרה בוחן של צוות הפקה, 27.7.2026</p>
+        <blockquote cite="https://invideo.io/faq/how-do-you-reduce-ai-video-generation-waste-and-get-more/"><small>מתוך המאמר, בתרגום לעברית</small>״לפני שמנצלים קרדיטים, אשרו כל פרומפט.״</blockquote>
+        <p>לפרק אנימציה באורך שלוש דקות בחר הצוות 41 מתוך 164 קליפים שיצר ב־<bdi>Seedance 2.0</bdi>. לפעמים רק כמה שניות מתוך קליפ שנבחר התאימו לסרט. ב־17 שוטים חיברו העורכים חלקים משני ניסיונות או יותר.</p>
+        <p>הצוות הכין מראש 11 תמונות ייחוס לארבע דמויות ולאביזר אחד. השיטה מאפשרת לבדוק כבר בתמונות אם הבגד, הפנים והאביזר מתאימים. זו הפקה אחת של חברה שמוכרת כלי וידאו. שיעור הבחירה שלה, רבע מהקליפים, הוא דוגמה לתכנון ולא תחזית לפרויקט הבא.</p>
+        <div class="reading__example">
+          <h4>מה לספור בסרט הבא?</h4>
+          <p>לכל שוט רשמו כמה קרדיטים הוצאתם וכמה שניות ממנו נכנסו לעריכה. אם מתוך סרטון של 15 שניות בחרתם חמש, חשבו את המחיר לשנייה לפי חמש השניות האלה. כך תראו אילו שוטים באמת ייקרו את הפרויקט.</p>
+        </div>
+        <p class="reading__original"><a href="https://invideo.io/faq/how-do-you-reduce-ai-video-generation-waste-and-get-more/" target="_blank" rel="noopener">איך מצמצמים בזבוז בהפקת וידאו עם <bdi>AI</bdi> ומפיקים יותר מהקרדיטים?</a> <small>המאמר המקורי נפתח בלשונית חדשה</small></p>
+      </div>
+    </details>
+    <details id="read-kalshi" class="source">
+      <summary><span>איך הפיקו את הפרסומת של <bdi>Kalshi</bdi> לגמר ה־<bdi>NBA</bdi>?</span><bdi>MITPO</bdi></summary>
+      <div class="reading">
+        <p class="reading__by"><bdi>MITPO</bdi> · ניתוח הפקת פרסומת, 22.10.2026</p>
+        <blockquote cite="https://www.mitpo.io/blog/ai-ad-production-workflow-kalshi-case-2026"><small>מתוך המאמר, בתרגום לעברית</small>״נדרשו בין 300 ל־400 ניסיונות כדי לקבל 15 קליפים שמישים.״</blockquote>
+        <p>ביוני 2025 שודרה הפרסומת במשחק השלישי בסדרת הגמר. לפי הדיווחים שמרכז המאמר, היוצר השתמש בכלי כתיבה להכנת תסריט ראשוני, פירק אותו בעזרת <bdi>Gemini</bdi> לרשימת שוטים, יצר את הקטעים ב־<bdi>Veo 3</bdi> ובחר וחיבר אותם בעריכה ידנית.</p>
+        <p>היוצר דיווח על עלות הפקה של כ־2,000 דולר. בחלוקה גסה התקבלו כ־20 עד 27 ניסיונות לכל קליפ שנבחר. זו העלות המדווחת של ההפקה המסוימת הזו. אין כאן תמחור של זמן שידור או בסיס לקביעת מחיר קבוע ללקוח.</p>
+        <div class="reading__example">
+          <h4>מה להכניס להצעת מחיר?</h4>
+          <p>לסרטון של מסעדה אפשר לתכנן שלושה שוטים נפרדים של המטבח, המנה והשולחן. כתבו מראש מה הלקוח מאשר בכל שלב, כמה סבבי שינויים כלולים ומה קורה אם אחרי אישור התמונות מחליפים את המנה.</p>
+        </div>
+        <p class="reading__original"><a href="https://www.mitpo.io/blog/ai-ad-production-workflow-kalshi-case-2026" target="_blank" rel="noopener">מהסקיצה לפרסומת של 2,000 דולר בגמר ה־<bdi>NBA</bdi></a> <small>המאמר המקורי נפתח בלשונית חדשה</small></p>
+      </div>
+    </details>
+    <details id="read-credits" class="source">
+      <summary><span>כמה עולה שוט של עשר שניות בשקלים?</span><bdi>Aliteq</bdi></summary>
+      <div class="reading">
+        <p class="reading__by"><bdi>Aliteq</bdi> · בדיקת מחירים ב־<bdi>Higgsfield</bdi>, דצמבר 2026</p>
+        <blockquote cite="https://aliteq.com/higgsfield-seedance"><small>מתוך המאמר, בתרגום לעברית</small>״המחיר שמופיע על כפתור היצירה הוא הקובע.״</blockquote>
+        <p>בבדיקה של <bdi>Aliteq</bdi>, קליפ של עשר שניות ב־<bdi>Seedance 2.5</bdi> עלה 30 קרדיטים בטיוטה ו־160 באיכות <bdi>1080p</bdi>. שלוש טיוטות וגרסה סופית אחת עלו יחד 250 קרדיטים. שלוש גרסאות באיכות מלאה עלו 480. הפער הוא 230 קרדיטים.</p>
+        <p>כדי לתרגם קרדיטים לשקלים, חלקו את הסכום ששילמתם בפועל במספר הקרדיטים שקיבלתם לאותה תקופה. הכפילו את התוצאה בכמות שהפרויקט צרך. החישוב מניח ניצול מלא של המכסה. אם קרדיטים פוקעים בלי שהשתמשתם בהם, העלות בפועל לכל קרדיט שניצלתם עולה.</p>
+        <div class="reading__example">
+          <h4>כמה זה יוצא במנוי לדוגמה?</h4>
+          <p>במנוי של <bdi>120 ₪</bdi> ל־1,200 קרדיטים, כל קרדיט עולה 10 אגורות. במסלול הטיוטות השוט עולה <bdi>25 ₪</bdi>, לעומת <bdi>48 ₪</bdi> בשלושה ניסיונות מלאים. הפער הוא <bdi>23 ₪</bdi> לפני זמן העבודה והעריכה. אלה מספרים להמחשה בלבד. בדקו את המחיר בחשבון שלכם לפני ההפקה.</p>
+        </div>
+        <p class="reading__original"><a href="https://aliteq.com/higgsfield-seedance" target="_blank" rel="noopener">עלות השימוש ב־<bdi>Seedance 2.5</bdi> דרך <bdi>Higgsfield</bdi></a> <small>המאמר המקורי נפתח בלשונית חדשה</small></p>
+        <p class="policies">לטבלה שבמאמר שימשה גם <a href="https://aliteq.com/kling-4-on-higgsfield" target="_blank" rel="noopener">בדיקת המחירים של <bdi>Kling 4.0</bdi></a>. האתר מקבל עמלה על רכישות דרך הקישורים שלו.</p>
+      </div>
+    </details>
+    <h3 class="sub3">זכויות וסימון תוכן</h3>
+    <details id="read-copyright" class="source">
+      <summary><span>מה כדאי לבדוק לפני שמפרסמים תמונה ללקוח?</span><bdi>כלכליסט</bdi></summary>
+      <div class="reading">
+        <p class="reading__by"><bdi>כלכליסט</bdi> · עומר כביר, 28.5.2026</p>
+        <p>הכתבה עוסקת בטיוטת חוות דעת שנועדה לעובדי המדינה. השאלה היא מה קורה כשאדם מפרסם תוצר של בינה מלאכותית שמזכיר יצירה קיימת. לפי הטיוטה, גם מי שניסח את ההוראה בעצמו עלול להיתקל בטענה שחלק מהותי מיצירה מוגנת הועתק לתוצאה.</p>
+        <p>אחת ההצעות בכתבה היא לחפש ברשת יצירות דומות. חיפוש תמונה הפוך עשוי לחשוף דמיון שכדאי לבדוק. גם אם החיפוש לא מצא התאמה, עדיין צריך לברר באילו חומרים השתמשתם ובאילו תנאים.</p>
+        <div class="reading__example">
+          <h4>לפני שמעלים כרזה לאירוע</h4>
+          <p>שמרו את הסקיצה, את הקבצים שהלקוח שלח ואת פרטי הרישיון של כל צילום. אם הכרזה מזכירה מאוד קמפיין מוכר, עצרו לבירור לפני הפרסום. הטיוטה המתוארת בכתבה אינה חוק. במקרה של ספק לגבי עבודה מסוימת כדאי לפנות לייעוץ משפטי.</p>
+        </div>
+        <p class="reading__original"><a href="https://www.calcalist.co.il/calcalistech/article/sjz8inelgx" target="_blank" rel="noopener">כך תשתמשו ב־<bdi>AI</bdi> מבלי להפר זכויות יוצרים</a> <small>המאמר המקורי בעברית נפתח בלשונית חדשה</small></p>
+      </div>
+    </details>
+    <details id="read-ownership" class="source">
+      <summary><span>מה אפשר להבטיח ללקוח לגבי הבעלות על התוצר?</span><bdi>GSIP</bdi></summary>
+      <div class="reading">
+        <p class="reading__by"><bdi>GSIP</bdi> · עו״ד סער גרשוני, 7.8.2025</p>
+        <p>המאמר מבחין בין תוצר שהמערכת יצרה בעצמה לבין החלטות יצירתיות של אדם. לפי הניתוח של גרשוני באוגוסט 2025, שאלת ההגנה על תוצר שנוצר אוטומטית עדיין הייתה פתוחה בישראל. בחירה, עיבוד ועריכה מקוריים עשויים לקבל הגנה בפני עצמם.</p>
+        <p>בעבודה מול לקוח חשוב להפריד בין ההרשאה שהכלי נותן להשתמש בפלט באופן מסחרי לבין השאלה אם אפשר למנוע מאחרים להשתמש בו. לכל אחת מהשאלות דרושה בדיקה משלה.</p>
+        <div class="reading__example">
+          <h4>מה כדאי לסכם בכתב?</h4>
+          <p>נניח שעיצבתם עטיפת אלבום. פרטו איזה חלק הוא צילום שסיפק האמן, איזה רקע נוצר במודל ואיזו טיפוגרפיה עיצבתם בעצמכם. סכמו מי מקבל את קובצי העבודה, היכן מותר לפרסם ומה בדיוק כלול בבקשת בלעדיות. לפני שמתחייבים לבלעדיות כדאי לקבל ייעוץ משפטי.</p>
+        </div>
+        <p class="reading__original"><a href="https://www.gsip.co.il/who-owns-ai-generated-content/" target="_blank" rel="noopener">למי שייכות זכויות היוצרים בתוכן שנוצר בעזרת בינה מלאכותית?</a> <small>המאמר המקורי בעברית נפתח בלשונית חדשה</small></p>
+      </div>
+    </details>
+    <details id="read-disclosure" class="source">
+      <summary><span>איך יודעים אם פוסט של עסק צריך סימון <bdi>AI</bdi>?</span><bdi>LumisReach</bdi></summary>
+      <div class="reading">
+        <p class="reading__by"><bdi>LumisReach</bdi> · לינקולן מילר, מדריך לחשבונות עסקיים, 9.12.2026</p>
+        <blockquote cite="https://www.lumisreach.com/blog/how-to-label-ai-generated-content-on-social-media"><small>מתוך המאמר, בתרגום לעברית</small>״התוויות של הרשתות מציינות איך התוכן נוצר.״</blockquote>
+        <p>לפני הפרסום נסו לצפות בסרטון בעיניים של לקוח שראה את העסק בפעם הראשונה. האם הוא עלול לחשוב שהאדם המצולם אמיתי, שהקול הוקלט מפי אדם מסוים או שהאירוע אכן התרחש? אם אחד מהם נוצר או השתנה באופן משמעותי בעזרת <bdi>AI</bdi> ונראה או נשמע אמיתי, בדקו את אפשרות הסימון ברשת שבה אתם מפרסמים.</p>
+        <p>המדריך מפריד בין הסימון הטכני לבין מה שהפרסומת מבטיחה. תווית שמסבירה איך נוצר הסרטון עדיין משאירה לצופה את השאלה אם מה שהוא רואה באמת קיים בעסק.</p>
+        <div class="reading__example">
+          <h4>דוגמה מצימר בגליל</h4>
+          <p>צילמתם את החדר האמיתי והוספתם במודל מרפסת שפונה לכנרת. גם צופה שראה את סימון ה־<bdi>AI</bdi> עלול להזמין חדר בציפייה למרפסת. הציגו את החדר כפי שהוא, ואם מדובר בתכנון עתידי, הבהירו בגוף הסרטון שזו הדמיה. סעיפי המדריך על הדין בארה״ב מתייחסים לשוק האמריקאי.</p>
+        </div>
+        <p class="reading__original"><a href="https://www.lumisreach.com/blog/how-to-label-ai-generated-content-on-social-media" target="_blank" rel="noopener">איך מסמנים תוכן שנוצר ב־<bdi>AI</bdi> ברשתות החברתיות? מדריך לעסקים לשנת 2026</a> <small>המאמר המקורי נפתח בלשונית חדשה</small></p>
+      </div>
+    </details>
+    <details id="read-platforms" class="source">
+      <summary><span>איפה מסמנים שימוש ב־<bdi>AI</bdi> בכל רשת?</span><bdi>Post2All</bdi></summary>
+      <div class="reading">
+        <p class="reading__by"><bdi>Post2All</bdi> · בהאוויק אגרוואל, סקירת מדיניות, 2.12.2026</p>
+        <blockquote cite="https://www.post2all.com/blog/ai-content-labels-every-platform"><small>מתוך המאמר, בתרגום לעברית</small>״הפעילו את הסימון בכל פלטפורמה בנפרד.״</blockquote>
+        <p>המדריך משווה בין רשתות שמבקשות גילוי מהיוצר לבין כאלה שמסתמכות גם על מידע המוטמע בקובץ. כשמעלים את אותו הסרטון לכמה רשתות, בדקו את הגדרות הפרסום בכל אחת. סימון שנוסף באינסטגרם עלול שלא להופיע בקובץ שהעליתם בנפרד לטיקטוק.</p>
+        <p>ביוטיוב פתחו את <bdi>YouTube Studio</bdi>. תחת ״מאפיינים״ חפשו ״שימוש ב־<bdi>AI</bdi>״ ובחרו ״כן״ כשנדרש גילוי. באינסטגרם ובפייסבוק חפשו את האפשרות <bdi>Add AI label</bdi>. בטיקטוק חפשו את <bdi>AI-generated content</bdi> באפשרויות הנוספות לפני הפרסום.</p>
+        <div class="reading__example">
+          <h4>בדיקה של חצי דקה</h4>
+          <p>אם הפקתם סרטון על חיפה ובו רכבל דמיוני עובר מעל הנמל, שאלו אם הצופה עשוי לחשוב שמדובר בקו אמיתי. אם כן, סמנו אותו בהתאם ובדקו את הפוסט שפורסם. עזרה של כלי כתיבה בניסוח התיאור בלבד היא מקרה שונה מיצירה של אירוע שנראה מצולם.</p>
+        </div>
+        <p class="reading__original"><a href="https://www.post2all.com/blog/ai-content-labels-every-platform" target="_blank" rel="noopener">כללי הסימון של תוכני <bdi>AI</bdi> בפלטפורמות השונות ב־2026</a> <small>המאמר המקורי נפתח בלשונית חדשה</small></p>
+        <p class="policies">להנחיות הרשמיות של <a href="https://support.google.com/youtube/answer/14328491?hl=iw" target="_blank" rel="noopener">יוטיוב בעברית</a>, <a href="https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/" target="_blank" rel="noopener">מטא</a> ו<a href="https://newsroom.tiktok.com/new-labels-ai-generated-content?lang=en-150" target="_blank" rel="noopener">טיקטוק</a>.</p>
+      </div>
+    </details>
+  </section>
+
+    </div>
+  </div>
+</main>
+<button class="tocbtn" type="button" aria-expanded="false" aria-controls="toc" hidden><span class="tocbtn__i" aria-hidden="true"></span>ניווט</button>
+<div class="toc-shade" hidden></div>
+<dialog class="reader" aria-labelledby="reader-title">
+  <div class="reader__top">
+    <span>המקורות בעברית</span>
+    <form method="dialog"><button type="submit" autofocus>סגירה <span aria-hidden="true">✕</span></button></form>
+  </div>
+  <div class="reader__text">
+    <h2 id="reader-title"></h2>
+    <div class="reader__content"></div>
+  </div>
+</dialog>
+<script>
+(function () {
+  // The source list is the canonical copy. Deep links also work without the dialog.
+  function expandSource() {
+    var source = document.getElementById(location.hash.slice(1));
+    if (source && source.matches('details.source')) {
+      source.open = true;
+      source.scrollIntoView({block: 'start'});
+    }
+  }
+  addEventListener('hashchange', expandSource);
+  expandSource();
+
+  var reader = document.querySelector('.reader');
+  if (!reader.showModal) return;
+  document.querySelectorAll('a.read-link').forEach(function (link) {
+    var source = document.getElementById(link.hash.slice(1));
+    if (!source) return;
+    link.setAttribute('aria-haspopup', 'dialog');
+    link.addEventListener('click', function (event) {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return;
+      event.preventDefault();
+      reader.querySelector('h2').replaceChildren(source.querySelector('summary span').cloneNode(true));
+      reader.querySelector('.reader__content').replaceChildren(source.querySelector('.reading').cloneNode(true));
+      reader.showModal();
+      reader.scrollTop = 0;
+    });
+  });
+  reader.addEventListener('click', function (event) {
+    if (event.target !== reader) return;
+    var box = reader.getBoundingClientRect();
+    if (event.clientX < box.left || event.clientX > box.right ||
+        event.clientY < box.top || event.clientY > box.bottom) reader.close();
+  });
+})();
+</script>
+<script>
+// the side menu: marks where the reader is, and opens as a drawer on narrow screens
+(function () {
+  var toc = document.getElementById("toc"), list = toc.querySelector(".toc__list"), layout = document.querySelector(".layout"), root = document.documentElement;
+  var btn = document.querySelector(".tocbtn"), shade = document.querySelector(".toc-shade"), x = toc.querySelector(".toc__x");
+  function read(sel) { return [].map.call(toc.querySelectorAll(sel), function (a) { return { a: a, el: document.getElementById(a.hash.slice(1)) }; }); }
+  var chapters = read(".toc__list > li > a"), parts = read(".toc__list ol a"), picked = null, last = null;
+  // the lowest heading that already passed the upper part of the screen; of two side by side, the first
+  function current(items) {
+    var best = null, top = -Infinity;
+    items.forEach(function (i) { var y = i.el.getBoundingClientRect().top; if (y <= innerHeight * 0.35 && y > top + 2) { best = i; top = y; } });
+    return best;
+  }
+  function update() {
+    var ch = current(chapters), end = scrollY + innerHeight >= root.scrollHeight - 4;
+    if (end) ch = chapters[chapters.length - 1];
+    var part = ch && current(parts.filter(function (p) { return ch.el.contains(p.el); }));
+    if (picked && Math.abs(scrollY - picked.y) < 40) { if (picked.part) { part = picked.item; ch = chapters.filter(function (c) { return c.el.contains(part.el); })[0]; } else { ch = picked.item; part = null; } }
+    else picked = null;
+    chapters.forEach(function (c) { var on = c === ch; c.a.parentNode.classList.toggle("is-open", on); if (on) c.a.setAttribute("aria-current", "true"); else c.a.removeAttribute("aria-current"); });
+    parts.forEach(function (p) { if (p === part) p.a.setAttribute("aria-current", "true"); else p.a.removeAttribute("aria-current"); });
+    var now = part || ch;
+    if (now && now !== last) { var r = now.a.getBoundingClientRect(), l = list.getBoundingClientRect(); if (r.top < l.top || r.bottom > l.bottom) list.scrollTop += r.top - l.top - l.height / 3; }
+    last = now;
+    var b = layout.getBoundingClientRect();
+    toc.querySelector(".toc__track i").style.transform = "scaleY(" + Math.min(1, Math.max(0, -b.top / Math.max(1, b.height - innerHeight))).toFixed(4) + ")";
+    btn.hidden = b.top > innerHeight * 0.6;
+  }
+  function open(on) {
+    toc.classList.toggle("is-open", on); shade.hidden = !on; root.classList.toggle("toc-open", on);
+    btn.setAttribute("aria-expanded", on ? "true" : "false");
+    if (on) x.focus(); else if (toc.contains(document.activeElement)) btn.focus({ preventScroll: true });
+  }
+  btn.addEventListener("click", function () { open(true); });
+  x.addEventListener("click", function () { open(false); });
+  shade.addEventListener("click", function () { open(false); });
+  addEventListener("keydown", function (e) { if (e.key === "Escape" && toc.classList.contains("is-open")) open(false); });
+  chapters.concat(parts).forEach(function (i) { i.a.addEventListener("click", function () {
+    if (toc.classList.contains("is-open")) open(false);
+    setTimeout(function () { picked = { item: i, part: parts.indexOf(i) > -1, y: scrollY }; update(); }, 60);
+  }); });
+  var waiting = false;
+  function soon() { if (!waiting) { waiting = true; requestAnimationFrame(function () { waiting = false; update(); }); } }
+  addEventListener("scroll", soon, { passive: true }); addEventListener("resize", soon); addEventListener("load", update);
+  update();
+})();
+</script>
+</body>
+</html>
