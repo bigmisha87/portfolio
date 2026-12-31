@@ -8863,7 +8863,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "<a href=\"https://mockups-design.com/\" target=\"_blank\" rel=\"noopener\">mockups-design.com (https://mockups-design.com/)</a><br><a href=\"https://freedesignresources.net/\" target=\"_blank\" rel=\"noopener\">freedesignresources.net (https://freedesignresources.net/)</a><br><a href=\"http://freemockupzone.com/\" target=\"_blank\" rel=\"noopener\">freemockupzone.com (http://freemockupzone.com/)</a><br><a href=\"https://www.graphberry.com/\" target=\"_blank\" rel=\"noopener\">graphberry.com (https://www.graphberry.com/)</a><br><a href=\"https://www.pixpine.com/\" target=\"_blank\" rel=\"noopener\">pixpine.com (https://www.pixpine.com/)</a><br><a href=\"https://graphicsfamily.com/\" target=\"_blank\" rel=\"noopener\">graphicsfamily.com (https://graphicsfamily.com/)</a><br>mockupsforfree.com (https://mockupsforfree.com/)",
+     "text": "<a href=\"https://mockups-design.com/\" target=\"_blank\" rel=\"noopener\">mockups-design.com (https://mockups-design.com/)</a><br><a href=\"https://freedesignresources.net/\" target=\"_blank\" rel=\"noopener\">freedesignresources.net (https://freedesignresources.net/)</a><br><a href=\"http://freemockupzone.com/\" target=\"_blank\" rel=\"noopener\">freemockupzone.com (http://freemockupzone.com/)</a><br><a href=\"https://www.graphberry.com/\" target=\"_blank\" rel=\"noopener\">graphberry.com (https://www.graphberry.com/)</a><br><a href=\"https://www.pixpine.com/\" target=\"_blank\" rel=\"noopener\">pixpine.com (https://www.pixpine.com/)</a><br><a href=\"https://graphicsfamily.com/\" target=\"_blank\" rel=\"noopener\">graphicsfamily.com (https://graphicsfamily.com/)</a>",
      "dir": "ltr"
     },
     {
@@ -8876,7 +8876,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "<a href=\"https://psdrepo.com/\" target=\"_blank\" rel=\"noopener\">psdrepo.com (https://psdrepo.com/)</a><br><a href=\"https://themockup.club/\" target=\"_blank\" rel=\"noopener\">themockup.club (https://themockup.club/)</a><br><a href=\"https://www.mockupworld.co/\" target=\"_blank\" rel=\"noopener\">mockupworld.co (https://www.mockupworld.co/)</a><br><a href=\"https://unblast.com/mockups/\" target=\"_blank\" rel=\"noopener\">unblast.com (https://unblast.com/mockups/)</a><br><a href=\"https://www.free-mockup.com/all-templates/\" target=\"_blank\" rel=\"noopener\">free-mockup.com (https://www.free-mockup.com/all-templates/)</a><br>psdmockups.com (https://www.psdmockups.com/)<br><a href=\"https://goodmockups.com/\" target=\"_blank\" rel=\"noopener\">goodmockups.com (https://goodmockups.com/)</a><br><a href=\"https://freemockup.net/\" target=\"_blank\" rel=\"noopener\">freemockup.net (https://freemockup.net/)</a>",
+     "text": "<a href=\"https://psdrepo.com/\" target=\"_blank\" rel=\"noopener\">psdrepo.com (https://psdrepo.com/)</a><br><a href=\"https://themockup.club/\" target=\"_blank\" rel=\"noopener\">themockup.club (https://themockup.club/)</a><br><a href=\"https://www.mockupworld.co/\" target=\"_blank\" rel=\"noopener\">mockupworld.co (https://www.mockupworld.co/)</a><br><a href=\"https://unblast.com/mockups/\" target=\"_blank\" rel=\"noopener\">unblast.com (https://unblast.com/mockups/)</a><br><a href=\"https://www.free-mockup.com/all-templates/\" target=\"_blank\" rel=\"noopener\">free-mockup.com (https://www.free-mockup.com/all-templates/)</a><br><a href=\"https://goodmockups.com/\" target=\"_blank\" rel=\"noopener\">goodmockups.com (https://goodmockups.com/)</a><br><a href=\"https://freemockup.net/\" target=\"_blank\" rel=\"noopener\">freemockup.net (https://freemockup.net/)</a>",
      "dir": "ltr"
     },
     {
@@ -9121,14 +9121,6 @@ window.MG = {
      "dir": "rtl"
     },
     {
-     "type": "h",
-     "text": "הלבשה:"
-    },
-    {
-     "type": "p",
-     "text": "Design By Humans (https://www.designbyhumans.com/)"
-    },
-    {
      "type": "p",
      "text": "כמובן שיש יש עוד אתרים שעוד לא חקרתי.<br>יש הרבה אתרים המאפשרים ליצור חנות אבל אז צריך לקדם אותה בעצמכם.",
      "dir": "rtl"
@@ -9139,7 +9131,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "<a href=\"https://www.printful.com/\" target=\"_blank\" rel=\"noopener\">Printful (https://www.printful.com/)</a><br>Teespring (https://teespring.com/)<br>Wicked Milk (https://www.wickedmilk.com/)",
+     "text": "<a href=\"https://www.printful.com/\" target=\"_blank\" rel=\"noopener\">Printful (https://www.printful.com/)</a>",
      "dir": "ltr"
     },
     {
@@ -9174,31 +9166,6 @@ window.MG = {
     {
      "type": "h",
      "text": "אתרי סטוק"
-    },
-    {
-     "type": "h",
-     "text": "ModelPhotos4Sale"
-    },
-    {
-     "type": "p",
-     "text": "אתר סטוק ללא הגבלה, שייך לצלם אחד, מחיר אחד לכל החיים: 349$"
-    },
-    {
-     "type": "p",
-     "text": "https://www.modelphotos4sale.com/"
-    },
-    {
-     "type": "h",
-     "text": "Raw Exchange"
-    },
-    {
-     "type": "p",
-     "text": "אתר המוכר חבילות של תמונות, טקסטורות, מברשות וכו'.<br>כתוב שמותר לעשות שימוש מסחרי בתמונות.",
-     "dir": "rtl"
-    },
-    {
-     "type": "p",
-     "text": "http://raw.exchange/"
     },
     {
      "type": "h",
@@ -9744,12 +9711,8 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "<a href=\"https://alefalefalef.co.il/resources/%D7%A4%D7%95%D7%A0%D7%98%D7%99%D7%9D-%D7%91%D7%97%D7%99%D7%A0%D7%9D/\" target=\"_blank\" rel=\"noopener\">פונטים בחינם (https://alefalefalef.co.il/resources/%D7%A4%D7%95%D7%A0%D7%98%D7%99%D7%9D-%D7%91%D7%97%D7%99%D7%A0%D7%9D/)</a><br>69 פונטים בעברית (http://www.imarketer.co.il/designing/free-hebrew-fonts)",
+     "text": "<a href=\"https://alefalefalef.co.il/resources/%D7%A4%D7%95%D7%A0%D7%98%D7%99%D7%9D-%D7%91%D7%97%D7%99%D7%A0%D7%9D/\" target=\"_blank\" rel=\"noopener\">פונטים בחינם (https://alefalefalef.co.il/resources/%D7%A4%D7%95%D7%A0%D7%98%D7%99%D7%9D-%D7%91%D7%97%D7%99%D7%A0%D7%9D/)</a>",
      "dir": "rtl"
-    },
-    {
-     "type": "p",
-     "text": "Rony Borer - מרכז אתרי פונטים (https://www.ronyborer.co.il/web-site-center/%D7%90%D7%AA%D7%A8%D7%99-%D7%A4%D7%95%D7%A0%D7%98%D7%99%D7%9D/)"
     }
    ]
   },
@@ -9807,10 +9770,6 @@ window.MG = {
      "type": "p",
      "text": "למה לעזעזל אנשים צריכים את התנ\"ל בתוך התכשיט שלהם.. אין לי פאקינג מושג.<br>אבל החברה האלה עלו הרעיון ואני בטוח שזה יתפוס.<br>בשורה עולמית לטיפול בבעיות בריאות ושיפור איכות החיים.<br>פירמידה עם כוח ריפוי לצורכי טיפול אלטרנטיבי במגוון רחב של מחלות: כאבי ראש, נשירת שיער, בעיות בעור, חרדות, נדודי שינה....",
      "dir": "rtl"
-    },
-    {
-     "type": "p",
-     "text": "https://www.pyragnet.co.il/"
     },
     {
      "type": "p",
@@ -9874,7 +9833,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "burnttoastcreative https://www.instagram.com/burnttoastcreative/"
+     "text": "burnttoastcreative"
     },
     {
      "type": "img",
@@ -10260,7 +10219,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "<a href=\"https://undraw.co/illustrations\" target=\"_blank\" rel=\"noopener\">https://undraw.co/illustrations</a><br><a href=\"https://www.humaaans.com/\" target=\"_blank\" rel=\"noopener\">https://www.humaaans.com/</a><br><a href=\"https://www.opendoodles.com/\" target=\"_blank\" rel=\"noopener\">https://www.opendoodles.com/</a><br><a href=\"https://www.openpeeps.com/\" target=\"_blank\" rel=\"noopener\">https://www.openpeeps.com/</a><br><a href=\"https://iradesign.io/\" target=\"_blank\" rel=\"noopener\">https://iradesign.io/</a><br><a href=\"https://www.scribbbles.design/\" target=\"_blank\" rel=\"noopener\">https://www.scribbbles.design/</a><br><a href=\"https://icons8.com/illustrations\" target=\"_blank\" rel=\"noopener\">https://icons8.com/illustrations</a><br><a href=\"https://icons8.com/vector-creator\" target=\"_blank\" rel=\"noopener\">https://icons8.com/vector-creator</a><br><a href=\"https://iconscout.com/paper-illustrations/\" target=\"_blank\" rel=\"noopener\">https://iconscout.com/paper-illustrations/</a><br><a href=\"https://www.manypixels.co/gallery/\" target=\"_blank\" rel=\"noopener\">https://www.manypixels.co/gallery/</a><br><a href=\"https://woobro.design/\" target=\"_blank\" rel=\"noopener\">https://woobro.design/</a><br><a href=\"https://fresh-folk.com/\" target=\"_blank\" rel=\"noopener\">https://fresh-folk.com/</a><br>https://www.isometriclove.com/<br><a href=\"https://lukaszadam.com/illustrations\" target=\"_blank\" rel=\"noopener\">https://lukaszadam.com/illustrations</a><br><a href=\"https://illlustrations.co/\" target=\"_blank\" rel=\"noopener\">https://illlustrations.co/</a><br>https://isometric.online/<br><a href=\"https://www.drawkit.com/\" target=\"_blank\" rel=\"noopener\">https://www.drawkit.com/</a><br><a href=\"https://absurd.design/\" target=\"_blank\" rel=\"noopener\">https://absurd.design/</a><br>https://usesmash.com/<br><a href=\"https://avataaars.com/\" target=\"_blank\" rel=\"noopener\">https://avataaars.com/</a><br><a href=\"https://bottts.com/\" target=\"_blank\" rel=\"noopener\">https://bottts.com/</a><br>https://growwwkit.com/illustrations/phonies<br>https://isoflat.com/isobuild/<br><a href=\"https://www.abstrakt.design/\" target=\"_blank\" rel=\"noopener\">https://www.abstrakt.design/</a><br><a href=\"https://www.kapwing.com/404-illustrations\" target=\"_blank\" rel=\"noopener\">https://www.kapwing.com/404-illustrations</a><br>https://error404.fun/<br><a href=\"https://lab.streamlineicons.com/\" target=\"_blank\" rel=\"noopener\">https://lab.streamlineicons.com/</a><br>https://control.rocks/<br><a href=\"https://www.blackillustrations.com/\" target=\"_blank\" rel=\"noopener\">https://www.blackillustrations.com/</a><br>https://deliciousdesign.store/<br><a href=\"https://itg.digital/\" target=\"_blank\" rel=\"noopener\">https://itg.digital/</a><br><a href=\"https://getillustrations.com/\" target=\"_blank\" rel=\"noopener\">https://getillustrations.com/</a><br><a href=\"https://blush.design/\" target=\"_blank\" rel=\"noopener\">https://blush.design/</a><br>https://holla.today/characters<br><a href=\"https://products.ls.graphics/pof-pof/\" target=\"_blank\" rel=\"noopener\">https://products.ls.graphics/pof-pof/</a><br>https://sleekbundle.com/product/pulse-illustration-kit/<br>https://www.karthiksrinivas.in/charco<br><a href=\"https://geeme.now.sh/\" target=\"_blank\" rel=\"noopener\">https://geeme.now.sh/</a><br><a href=\"https://delesign.com/free-designs/graphics/\" target=\"_blank\" rel=\"noopener\">https://delesign.com/free-designs/graphics/</a><br>https://freellustrations.com/<br><a href=\"https://www.freevector.com/\" target=\"_blank\" rel=\"noopener\">https://www.freevector.com/</a><br>https://selfspace.design/<br><a href=\"https://storytale.io/\" target=\"_blank\" rel=\"noopener\">https://storytale.io/</a>",
+     "text": "<a href=\"https://undraw.co/illustrations\" target=\"_blank\" rel=\"noopener\">https://undraw.co/illustrations</a><br><a href=\"https://www.humaaans.com/\" target=\"_blank\" rel=\"noopener\">https://www.humaaans.com/</a><br><a href=\"https://www.opendoodles.com/\" target=\"_blank\" rel=\"noopener\">https://www.opendoodles.com/</a><br><a href=\"https://www.openpeeps.com/\" target=\"_blank\" rel=\"noopener\">https://www.openpeeps.com/</a><br><a href=\"https://iradesign.io/\" target=\"_blank\" rel=\"noopener\">https://iradesign.io/</a><br><a href=\"https://www.scribbbles.design/\" target=\"_blank\" rel=\"noopener\">https://www.scribbbles.design/</a><br><a href=\"https://icons8.com/illustrations\" target=\"_blank\" rel=\"noopener\">https://icons8.com/illustrations</a><br><a href=\"https://icons8.com/vector-creator\" target=\"_blank\" rel=\"noopener\">https://icons8.com/vector-creator</a><br><a href=\"https://iconscout.com/paper-illustrations/\" target=\"_blank\" rel=\"noopener\">https://iconscout.com/paper-illustrations/</a><br><a href=\"https://www.manypixels.co/gallery/\" target=\"_blank\" rel=\"noopener\">https://www.manypixels.co/gallery/</a><br><a href=\"https://woobro.design/\" target=\"_blank\" rel=\"noopener\">https://woobro.design/</a><br><a href=\"https://fresh-folk.com/\" target=\"_blank\" rel=\"noopener\">https://fresh-folk.com/</a><br><a href=\"https://lukaszadam.com/illustrations\" target=\"_blank\" rel=\"noopener\">https://lukaszadam.com/illustrations</a><br><a href=\"https://illlustrations.co/\" target=\"_blank\" rel=\"noopener\">https://illlustrations.co/</a><br><a href=\"https://www.drawkit.com/\" target=\"_blank\" rel=\"noopener\">https://www.drawkit.com/</a><br><a href=\"https://absurd.design/\" target=\"_blank\" rel=\"noopener\">https://absurd.design/</a><br><a href=\"https://avataaars.com/\" target=\"_blank\" rel=\"noopener\">https://avataaars.com/</a><br><a href=\"https://bottts.com/\" target=\"_blank\" rel=\"noopener\">https://bottts.com/</a><br><a href=\"https://www.abstrakt.design/\" target=\"_blank\" rel=\"noopener\">https://www.abstrakt.design/</a><br><a href=\"https://www.kapwing.com/404-illustrations\" target=\"_blank\" rel=\"noopener\">https://www.kapwing.com/404-illustrations</a><br><a href=\"https://lab.streamlineicons.com/\" target=\"_blank\" rel=\"noopener\">https://lab.streamlineicons.com/</a><br><a href=\"https://www.blackillustrations.com/\" target=\"_blank\" rel=\"noopener\">https://www.blackillustrations.com/</a><br><a href=\"https://itg.digital/\" target=\"_blank\" rel=\"noopener\">https://itg.digital/</a><br><a href=\"https://getillustrations.com/\" target=\"_blank\" rel=\"noopener\">https://getillustrations.com/</a><br><a href=\"https://blush.design/\" target=\"_blank\" rel=\"noopener\">https://blush.design/</a><br><a href=\"https://products.ls.graphics/pof-pof/\" target=\"_blank\" rel=\"noopener\">https://products.ls.graphics/pof-pof/</a><br><a href=\"https://geeme.now.sh/\" target=\"_blank\" rel=\"noopener\">https://geeme.now.sh/</a><br><a href=\"https://delesign.com/free-designs/graphics/\" target=\"_blank\" rel=\"noopener\">https://delesign.com/free-designs/graphics/</a><br><a href=\"https://www.freevector.com/\" target=\"_blank\" rel=\"noopener\">https://www.freevector.com/</a><br><a href=\"https://storytale.io/\" target=\"_blank\" rel=\"noopener\">https://storytale.io/</a>",
      "dir": "ltr"
     }
    ]
@@ -10313,19 +10272,7 @@ window.MG = {
     },
     {
      "type": "p",
-     "text": "על מנת להוריד את הסרטונים תצתרכו להשתמש בשירות חיצוני. ישנם הרבה אתרים המציעים אפשרות של הורדה של סרטונים מיוטיוב, הינה קישור לאתר שאני משתמש בו הרבה:"
-    },
-    {
-     "type": "p",
-     "text": "http://convert2mp3.net/en/"
-    },
-    {
-     "type": "p",
-     "text": "צילום מסך עם הסבר על השימוש:"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_b8908670c4c343b4ac42eb6262842e9e.jpg"
+     "text": "על מנת להוריד את הסרטונים תצתרכו להשתמש בשירות חיצוני. ישנם הרבה אתרים המציעים אפשרות של הורדה של סרטונים מיוטיוב."
     },
     {
      "type": "p",
@@ -10353,22 +10300,6 @@ window.MG = {
     {
      "type": "p",
      "text": "בין אם אתם צלמים מקצועיים, חובבנים או חושבים להתחיל לעסוק בצילום, תמיד יש מה ללמוד ואיזה מקור טוב יותר יש מאשר יוטיוב, הבעיה שישנם שפע של ערוצי יוטיוב בנושא צילום, קומפוזיציה, עריכה בפוטושופ ולייטרום. אז על מנת לעשות סדר אספתי עבורכם את הערוצים האהובים עלי בתחום."
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_2aeecd5fb9bf4f6381c7b73c6cc96787.jpg"
-    },
-    {
-     "type": "h",
-     "text": "Photography - Topic"
-    },
-    {
-     "type": "p",
-     "text": "נתחיל בקטגוריה כללית של יוטיוב על צילום. פה תמצאו את כל מה שחם בנושא."
-    },
-    {
-     "type": "p",
-     "text": "https://www.youtube.com/channel/UCqqMppXUKf_dBaKoF-6cXHg"
     },
     {
      "type": "img",
@@ -10644,19 +10575,6 @@ window.MG = {
     {
      "type": "p",
      "text": "<a href=\"https://www.stockvault.net/\" target=\"_blank\" rel=\"noopener\">https://www.stockvault.net/</a>"
-    },
-    {
-     "type": "img",
-     "src": "media/blog/21aa29_296a3c1e9328436fa6ed54d3493b1881.png"
-    },
-    {
-     "type": "p",
-     "text": "האתר עם השם הכי \"מקורי\": https://www.freeimages.com .... טוב לא באמת. בתחרות של קופירייטינג חכם האתר הזה לא יזכה אבל במגוון עשיר וחינם של תמונות כן!<br>האתר מסודר ופשוט לשימוש. המון תמונות STOCK כמעט בכל נושא שתצתרכו והכל ברזולוציה גבוהה.",
-     "dir": "rtl"
-    },
-    {
-     "type": "p",
-     "text": "http://www.freeimages.com/"
     },
     {
      "type": "img",
