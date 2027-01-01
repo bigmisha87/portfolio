@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Grabbit: הורדת וידאו, אודיו ותמונות | כלים | מישה קרץ'</title>
+<meta name="description" content="אפליקציה חינמית ל־Mac ול־Windows, בלי התקנה. מדביקים קישור מיוטיוב, אינסטגרם, טיקטוק, פייסבוק, פינטרסט ועוד, בוחרים MP4, MP3 או WAV ואיכות, וזה יורד לתיקיית ההורדות.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="he_IL">
+<meta property="og:title" content="Grabbit: מדביקים קישור. בוחרים. יורד.">
+<meta property="og:description" content="וידאו, אודיו ותמונות מיותר מ־1,800 אתרים. חינם, ל־Mac ול־Windows, בלי התקנה.">
+<meta property="og:image" content="https://www.misha.co.il/media/tools/grabbit.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karantina:wght@700&family=IBM+Plex+Sans+Hebrew:wght@300;400;500;600&family=IBM+Plex+Mono&display=swap">
+<link rel="stylesheet" href="../../assets/css/type-scale.css">
+<link rel="stylesheet" href="../page.css?v=1">
+<script>try{if(localStorage.getItem("mg-theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}</script>
+<style>
+  :root { --turq: #1d9cc3; }
+
+  .hero { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: var(--space-l-xl); }
+  .hero__icon { width: clamp(132px, 17vw, 236px); height: auto; border-radius: 23%; box-shadow: var(--shadow); }
+  .tp-title { font-size: var(--t-mega); }
+  .dl-note { color: var(--muted); font-size: var(--t-s); }
+  .dl-note b { color: var(--ink); font-weight: 500; }
+  .dl-mobile { padding: var(--space-xs) var(--space-s); border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); color: var(--ink); max-width: 46ch; }
+
+  /* the app, dark or light to match the page */
+  .app-shot { display: block; width: 100%; padding: 0; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: var(--card); box-shadow: var(--shadow); cursor: zoom-in; }
+  .app-shot img { width: 100%; }
+  .app-shot--light { display: none; }
+  :root[data-theme="light"] .app-shot--dark { display: none; }
+  :root[data-theme="light"] .app-shot--light { display: block; }
+
+  .sec { margin-top: var(--space-2xl-3xl); display: grid; gap: var(--space-s-m); }
+  .sec__title { font-family: var(--f-display); font-weight: 700; font-size: var(--t-big); line-height: 1; }
+  .sec__lead { color: var(--muted); max-width: 60ch; margin-top: 0; }
+
+  /* three steps */
+  .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-xs); counter-reset: step; list-style: none; padding: 0; }
+  .steps li { padding: var(--space-m); border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); display: grid; gap: var(--space-3xs); align-content: start; }
+  .steps li::before { counter-increment: step; content: counter(step); font-family: var(--f-display); font-size: var(--t-l); line-height: 0.9; color: var(--accent); }
+  .steps h3 { font-size: var(--t-m); font-weight: 600; }
+  .steps p { color: var(--muted); }
+
+  /* features */
+  .feats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-xs); }
+  .feat { padding: var(--space-m); border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); display: grid; gap: var(--space-2xs); align-content: start; }
+  .feat h3 { font-size: var(--t-m); font-weight: 600; }
+  .feat p { color: var(--muted); }
+
+  /* first run on each system */
+  .setup { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-xs); }
+  .setup__card { padding: var(--space-m-l); border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); display: grid; gap: var(--space-xs); align-content: start; }
+  .setup__card h3 { font-family: var(--f-display); font-weight: 700; font-size: var(--t-mid); line-height: 1; }
+  .setup__card ol { padding-inline-start: 1.3em; display: grid; gap: var(--space-2xs); color: var(--muted); }
+  .setup__card ol b { color: var(--ink); font-weight: 500; }
+  .setup__card li::marker { color: var(--accent); font-family: var(--f-mono); }
+  .setup__card .btn { justify-self: start; }
+  .ui { font-weight: 500; padding: 1px 6px; border-radius: 5px; background: var(--card-2); color: var(--ink); white-space: nowrap; }
+  .first-run { color: var(--muted); max-width: 70ch; }
+  .first-run b { color: var(--ink); font-weight: 500; }
+
+  /* credits */
+  .credits { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-2xs); list-style: none; padding: 0; }
+  .credits a { display: grid; gap: 2px; height: 100%; padding: var(--space-s); border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); text-decoration: none; transition: border-color .2s; }
+  .credits a:hover { border-color: var(--muted); }
+  .credits b { font-weight: 600; }
+  .credits span { color: var(--muted); font-size: var(--t-s); }
+  .credits .mono { font-size: var(--t-xxs); color: var(--muted); }
+  .legal { color: var(--muted); font-size: var(--t-s); max-width: 70ch; padding: var(--space-s); border-inline-start: 3px solid var(--accent); background: var(--card); border-radius: 0 var(--radius) var(--radius) 0; }
+  [dir="rtl"] .legal { border-radius: var(--radius) 0 0 var(--radius); }
+
+  @media (max-width: 1000px) { .feats, .credits { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 860px) {
+    .hero { grid-template-columns: 1fr; }
+    .hero__icon { grid-row: 1; width: 112px; margin-top: var(--space-l); }
+    .hero .tp-hero { padding-top: var(--space-xs); }
+    .steps, .setup { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 600px) {
+    .feats, .credits { grid-template-columns: 1fr; }
+  }
+</style>
+<script src="../../assets/js/pulse.js?v=1" async></script>
+</head>
+<body>
+<header class="tp-bar">
+  <a class="tp-bar__back" href="../../tools.html" data-back>→ לכל הכלים</a>
+  <a class="tp-bar__brand" href="../../index.html">מישה קרץ'</a>
+  <span class="tp-bar__sp"></span>
+  <button class="tp-theme" type="button" aria-label="מעבר למצב בהיר">☀</button>
+</header>
+
+<main class="tp-wrap">
+  <div class="hero">
+    <section class="tp-hero">
+      <p class="tp-eyebrow">כלי לעבודה · אפליקציה ל־Mac ול־Windows</p>
+      <h1 class="tp-title">Grabbit</h1>
+      <p class="tp-lead">מורידים <b>וידאו, אודיו ותמונות</b> מיוטיוב, אינסטגרם, טיקטוק, פייסבוק, פינטרסט ועוד יותר מ־1,800 אתרים. מדביקים קישור, בוחרים פורמט ואיכות, והקובץ נשמר בתיקיית ההורדות.</p>
+      <div class="tp-actions" id="dl">
+        <a class="btn btn--solid" data-os="win" href="../../media/files/Grabbit-Windows.zip" download="Grabbit-Windows.zip">הורדה ל־Windows <span class="btn__meta">ZIP · 1.4MB</span></a>
+        <a class="btn" data-os="mac" href="../../media/files/Grabbit-Mac.zip" download="Grabbit-Mac.zip">הורדה ל־Mac <span class="btn__meta">ZIP · 2.5MB</span></a>
+      </div>
+      <p class="dl-note">חינם · בלי התקנה · <b>Windows 10 ו־11</b> · <b>macOS 15 ומעלה</b>, גם M1 ומעלה וגם Intel · גרסה 1.0</p>
+      <p class="dl-mobile" id="dlMobile" hidden>Grabbit היא אפליקציה למחשב. שלחו לעצמכם את הקישור לעמוד הזה ופתחו אותו ב־Mac או ב־Windows.</p>
+    </section>
+    <img class="hero__icon" src="icon.png" alt="הסמל של Grabbit: אוזני ארנב וחץ הורדה" width="256" height="256">
+  </div>
+
+  <button class="app-shot app-shot--dark" type="button" data-view="shot-he.jpg" data-alt="המסך של Grabbit">
+    <img src="shot-he.jpg" alt="המסך של Grabbit: קישור מיוטיוב, בחירה בין וידאו MP4, אודיו MP3 ו־WAV, כפתורי איכות מ־360p עד 4K עם גודל משוער, וכפתור הורדה" width="2000" height="1360" decoding="async">
+  </button>
+  <button class="app-shot app-shot--light" type="button" data-view="shot-he-light.jpg" data-alt="המסך של Grabbit במצב בהיר">
+    <img src="shot-he-light.jpg" alt="המסך של Grabbit במצב בהיר" width="2000" height="1360" loading="lazy" decoding="async">
+  </button>
+
+  <section class="sec" aria-labelledby="h-how">
+    <h2 class="sec__title" id="h-how">איך זה עובד</h2>
+    <ol class="steps">
+      <li><h3>מעתיקים קישור</h3><p>מכל אתר. כשחוזרים לחלון, Grabbit קולט את הקישור לבד. אפשר גם להדביק או לגרור אותו פנימה.</p></li>
+      <li><h3>בוחרים</h3><p>וידאו MP4, אודיו MP3 או WAV, ואיכות. ליד כל איכות מופיע גודל הקובץ המשוער, עוד לפני שמורידים.</p></li>
+      <li><h3>לוחצים "הורדה"</h3><p>הקובץ נשמר בתיקיית ההורדות של המחשב. אפשר להוסיף עוד קישורים בזמן שהוא יורד.</p></li>
+    </ol>
+  </section>
+
+  <section class="sec" aria-labelledby="h-what">
+    <h2 class="sec__title" id="h-what">מה יש בפנים</h2>
+    <div class="chips" aria-label="חלק מהאתרים הנתמכים">
+      <span class="chip">YouTube</span><span class="chip">Instagram</span><span class="chip">TikTok</span><span class="chip">Facebook</span><span class="chip">Pinterest</span><span class="chip">X</span><span class="chip">Vimeo</span><span class="chip">SoundCloud</span><span class="chip">Reddit</span><span class="chip">Twitch</span><span class="chip">Dailymotion</span><span class="chip">Bandcamp</span><span class="chip">Behance</span><span class="chip">ArtStation</span><span class="chip">Flickr</span><span class="chip">Tumblr</span><span class="chip" style="--c: var(--turq)"><i></i>ועוד יותר מ־1,800</span>
+    </div>
+    <div class="feats">
+      <article class="feat"><h3>וידאו עד 8K</h3><p>בוחרים איכות מ־360p ועד הכי גבוהה שיש. במצב תאימות, שפועל מראש, Grabbit מעדיף H.264 כשהוא זמין, כדי שהקובץ ייפתח בפרמייר, באייפון ובוואטסאפ.</p></article>
+      <article class="feat"><h3>MP3 או WAV</h3><p>MP3 באיכות 320, 192 או 128, עם תמונת העטיפה והשם בתוך הקובץ. או WAV מלא לעריכה.</p></article>
+      <article class="feat"><h3>תמונות וגלריות</h3><p>פוסט עם כמה תמונות באינסטגרם, לוח בפינטרסט או פרויקט בביהאנס: כל התמונות יורדות לתיקייה אחת.</p></article>
+      <article class="feat"><h3>פלייליסט או סרטון</h3><p>קישור לסרטון בתוך פלייליסט? Grabbit שואל אם להוריד רק אותו או את כל הרשימה.</p></article>
+      <article class="feat"><h3>נשמר ב־Downloads</h3><p>תיקיית ההורדות של המחשב היא ברירת המחדל. רוצים אחרת? בוחרים תיקייה בהגדרות, והיא נשמרת לפעם הבאה.</p></article>
+      <article class="feat"><h3>מתעדכן לבד</h3><p>האתרים משתנים כל הזמן. Grabbit בודק עדכונים למנוע ההורדה, ואם הורדה נכשלת הוא מתעדכן ומנסה שוב בעצמו.</p></article>
+      <article class="feat"><h3>תוכן שדורש התחברות</h3><p>פוסט פרטי או סרטון עם הגבלת גיל? בוחרים בהגדרות את הדפדפן שבו אתם מחוברים, ו־Grabbit משתמש בהתחברות שלו.</p></article>
+      <article class="feat"><h3>הכל על המחשב שלכם</h3><p>בלי שרת, בלי חשבון, בלי פרסומות ובלי מעקב. הקבצים עוברים ישר מהאתר אליכם.</p></article>
+      <article class="feat"><h3>עברית ואנגלית</h3><p>ממשק בשתי השפות ומצב כהה או בהיר. שתי הורדות רצות במקביל, וכל אחת אפשר לבטל או לנסות שוב.</p></article>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="h-setup">
+    <h2 class="sec__title" id="h-setup">פתיחה ראשונה</h2>
+    <p class="sec__lead">אין התקנה. מורידים, פותחים את ה־ZIP ומפעילים. בפעם הראשונה המערכת שואלת אם לסמוך על האפליקציה, כי היא חדשה ולא חתומה בתעודה בתשלום. זה קורה פעם אחת בלבד.</p>
+    <div class="setup">
+      <article class="setup__card">
+        <h3>Windows</h3>
+        <ol>
+          <li>מורידים, לוחצים על ה־ZIP בקליק ימני ובוחרים <span class="ui">חלץ הכל</span>.</li>
+          <li>לוחצים פעמיים על <b>Grabbit.exe</b>. את התיקייה אפשר לשים בכל מקום.</li>
+          <li>אם מופיע מסך כחול של Windows, לוחצים <span class="ui">מידע נוסף</span> ואז <span class="ui">הפעל בכל זאת</span>.</li>
+        </ol>
+        <a class="btn" href="../../media/files/Grabbit-Windows.zip" download="Grabbit-Windows.zip">הורדה ל־Windows <span class="btn__meta">1.4MB</span></a>
+      </article>
+      <article class="setup__card">
+        <h3>Mac</h3>
+        <ol>
+          <li>מורידים ופותחים את ה־ZIP. גוררים את <b>Grabbit</b> לתיקיית <span class="ui">Applications</span> (לא חובה).</li>
+          <li>פותחים. מופיעה ההודעה <span class="ui" dir="ltr">"Grabbit" Not Opened</span>. לוחצים <span class="ui">Done</span>, ולא <span class="ui">Move to Trash</span>.</li>
+          <li>נכנסים ל־<span class="ui">System Settings</span> ← <span class="ui">Privacy &amp; Security</span>, גוללים למטה ולוחצים <span class="ui">Open Anyway</span>. מאשרים שוב, עם טביעת אצבע או סיסמה, ומעכשיו Grabbit נפתח רגיל.</li>
+        </ol>
+        <p class="first-run"><a href="https://github.com/bigmisha87/Grabbit_DOWNLOADER/blob/main/docs/mac/README.md" target="_blank" rel="noopener">מדריך עם צילומי מסך לכל שלב</a></p>
+        <a class="btn" href="../../media/files/Grabbit-Mac.zip" download="Grabbit-Mac.zip">הורדה ל־Mac <span class="btn__meta">2.5MB</span></a>
+      </article>
+    </div>
+    <p class="first-run">בפתיחה הראשונה Grabbit מוריד את המנועים שלו מהמקורות הרשמיים שלהם ב־GitHub: <b>כ־100MB, פעם אחת, דקה או שתיים</b>. משם הכל מוכן. ב־Mac עם מעבד Intel עובדים וידאו ואודיו, אבל הורדת גלריות תמונות זמינה רק במעבדי Apple (M1 ומעלה).</p>
+  </section>
+
+  <section class="sec" aria-labelledby="h-credits">
+    <h2 class="sec__title" id="h-credits">בנוי על קוד פתוח</h2>
+    <p class="sec__lead">Grabbit הוא ממשק שבניתי מעל כמה מהפרויקטים החינמיים הטובים שיש. כל הקרדיט להם. הרשימה המלאה, עם הרישיונות, נמצאת בקובץ CREDITS.txt שבתוך ה־ZIP.</p>
+    <ul class="credits">
+      <li><a href="https://github.com/yt-dlp/yt-dlp" target="_blank" rel="noopener"><b dir="ltr">yt-dlp</b><span>המנוע שמוריד וידאו ואודיו מאלפי אתרים</span><span class="mono" dir="ltr">Unlicense</span></a></li>
+      <li><a href="https://github.com/mikf/gallery-dl" target="_blank" rel="noopener"><b dir="ltr">gallery-dl</b><span>הורדת תמונות וגלריות</span><span class="mono" dir="ltr">GPL-2.0</span></a></li>
+      <li><a href="https://ffmpeg.org" target="_blank" rel="noopener"><b dir="ltr">FFmpeg</b><span>חיבור וידאו ואודיו והמרה ל־MP3 ו־WAV</span><span class="mono" dir="ltr">LGPL / GPL</span></a></li>
+      <li><a href="https://github.com/quickjs-ng/quickjs" target="_blank" rel="noopener"><b dir="ltr">QuickJS-ng</b><span>מנוע JavaScript קטן שיוטיוב דורש</span><span class="mono" dir="ltr">MIT</span></a></li>
+      <li><a href="https://github.com/neutralinojs/neutralinojs" target="_blank" rel="noopener"><b dir="ltr">Neutralinojs</b><span>המעטפת שהופכת את הממשק לאפליקציה קלה</span><span class="mono" dir="ltr">MIT</span></a></li>
+      <li><a href="https://github.com/IBM/plex" target="_blank" rel="noopener"><b dir="ltr">IBM Plex · Karantina</b><span>הפונטים של הממשק</span><span class="mono" dir="ltr">OFL</span></a></li>
+    </ul>
+    <p class="legal">Grabbit נועד לתוכן שמותר לכם להוריד: עבודות שלכם, תוכן ברישיון חופשי או תוכן שקיבלתם אישור להוריד. כבדו זכויות יוצרים ואת תנאי השימוש של כל אתר. Grabbit הוא פרויקט עצמאי ואינו קשור ל־YouTube, ל־Instagram או לאף אחד מהאתרים האחרים.</p>
+  </section>
+</main>
+
+<footer class="tp-foot">
+  <span>Grabbit · חינם לשימוש אישי ולעבודה.</span>
+  <a href="../../tools.html">עוד כלים וחומרי לימוד ←</a>
+</footer>
+
+<script>
+  /* put the visitor's system first; on a phone, say it is a desktop app */
+  (function () {
+    var ua = navigator.userAgent, p = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || "";
+    var mobile = /Android|iPhone|iPad|iPod/i.test(ua) || (/Mac/i.test(p) && navigator.maxTouchPoints > 1);
+    var os = mobile ? "" : /Mac/i.test(p) || /Mac OS X/.test(ua) ? "mac" : /Win/i.test(p) || /Windows/.test(ua) ? "win" : "";
+    var box = document.getElementById("dl");
+    if (mobile) document.getElementById("dlMobile").hidden = false;
+    if (!os) return;
+    box.querySelectorAll("[data-os]").forEach(function (a) {
+      var mine = a.getAttribute("data-os") === os;
+      a.classList.toggle("btn--solid", mine);
+      if (mine) box.insertBefore(a, box.firstChild);
+    });
+  })();
+</script>
+<script src="../page.js?v=1"></script>
+</body>
+</html>
