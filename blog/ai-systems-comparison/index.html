@@ -18,13 +18,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karantina:wght@700&family=IBM+Plex+Sans+Hebrew:wght@300;400;500;600;700&family=IBM+Plex+Mono&display=swap">
-<link rel="stylesheet" href="page.css?v=16">
+<link rel="stylesheet" href="page.css?v=17">
 <link rel="stylesheet" href="../../assets/css/blog-nav.css?v=7">
 </head>
 <body>
 <script src="../../assets/js/blog-nav.js?v=4"></script>
 <nav class="jump" data-bn-action="raw" hidden aria-label="קפיצה בתוך הדף">
-  <a href="#prompts">פרומפטים</a><a href="#gallery">גלריה</a><a href="#research">מחקר</a><a href="#test-2024">2024</a>
+  <a href="#prompts">פרומפטים</a><a href="#gallery">גלריה</a><a href="#sandworm">רפרנס</a><a href="#research">מחקר</a><a href="#test-2024">2024</a>
 </nav>
 <div class="progress" aria-hidden="true"><i></i></div>
 
@@ -34,7 +34,7 @@
     <h1>השוואת מחוללי תמונות: 30 מודלי AI על אותם פרומפטים</h1>
     <p class="lead">עברתי על כל מודלי יצירת התמונה שיש היום ב-Higgsfield (27 מודלים) ועל 3 המודלים של Adobe Firefly, והרצתי בכל אחד את אותם פרומפטים, ברזולוציה ובאיכות הגבוהות ביותר שהמודל מאפשר.</p>
     <div class="hero__art" aria-hidden="true"><img src="../../media/blog/ai-2026/cinematic-studio-2-5-bar-sm.webp" alt="" loading="eager" decoding="async"><img src="../../media/blog/ai-2026/gpt-image-2-6-logo-sm.webp" alt="" loading="eager" decoding="async"><img src="../../media/blog/ai-2026/nano-banana-2-1-logo-sm.webp" alt="" loading="eager" decoding="async"><img src="../../media/blog/ai-2026/grok-image-2-0-bar-sm.webp" alt="" loading="eager" decoding="async"></div>
-    <p class="muted small series">עוד בסדרה: <a href="../ai-sale-ad/">מודעת מבצע בעברית: איך המודלים מתמודדים עם טקסט ועיצוב</a></p>
+    <p class="muted small series"><a href="#sandworm">ניסוי נוסף עם ארבעה מודלים · מי שומר על הפנים של הרוכב?</a><br>עוד בסדרה: <a href="../ai-sale-ad/">מודעת מבצע בעברית: איך המודלים מתמודדים עם טקסט ועיצוב</a></p>
     <ul class="stats">
       <li><b>30</b><span>מודלים</span></li>
       <li><b>87</b><span>תמונות</span></li>
@@ -532,6 +532,90 @@
     <div class="verdict">
       <article class="v"><h3>הכי מציאותי</h3><p class="muted">נראה כמו צילום ולא כמו AI.</p><div class="pills"><a class="pill" href="#m-cinematic-studio-2-5" data-open>Cinema Studio Image 2.5</a><a class="pill" href="#m-gpt-image-2-6" data-open>GPT Image 2.6 (Sunburst)</a><a class="pill" href="#m-grok-image-2-0" data-open>Grok Image 2.0</a><a class="pill" href="#m-nano-banana-pro" data-open>Nano Banana Pro</a></div></article><article class="v"><h3>הכי טוב בלוגואים</h3><p class="muted">שישה סגנונות, איות נכון ורקע אפור.</p><div class="pills"><a class="pill" href="#m-gpt-image-2-6" data-open>GPT Image 2.6 (Sunburst)</a><a class="pill" href="#m-gpt-image-2-6-flare" data-open>GPT Image 2.6 Flare</a><a class="pill" href="#m-grok-image-2-0" data-open>Grok Image 2.0</a><a class="pill" href="#m-seedream-5-5" data-open>Seedream 5.5</a><a class="pill" href="#m-nano-banana-2-1" data-open>Nano Banana 2.1</a><a class="pill" href="#m-firefly-image-5" data-open>Firefly Image 5 (preview)</a></div></article><article class="v"><h3>הרזולוציה הכי גבוהה</h3><p class="muted">עד 5504 × 3072 פיקסלים.</p><div class="pills"><a class="pill" href="#m-nano-banana-2-1" data-open>Nano Banana 2.1</a><a class="pill" href="#m-nano-banana-2" data-open>Nano Banana 2</a><a class="pill" href="#m-nano-banana-pro" data-open>Nano Banana Pro</a><a class="pill" href="#m-cinematic-studio-2-5" data-open>Cinema Studio Image 2.5</a><a class="pill" href="#m-flux-3-image" data-open>FLUX 3</a></div></article><article class="v v--miss"><h3>פספסו</h3><p class="muted">טקסט שבור, ידיים אנושיות או רקע לא נכון.</p><div class="pills"><a class="pill" href="#m-soul-2" data-open>Higgsfield Soul 2.0</a><a class="pill" href="#m-z-image" data-open>Z Image</a><a class="pill" href="#m-kling-omni-image" data-open>Kling O1 Image</a><a class="pill" href="#m-firefly-image-4-ultra" data-open>Firefly Image 4 Ultra</a></div></article>
     </div>
+  </section>
+
+  <section class="sec" id="sandworm" aria-labelledby="sandworm-h">
+    <div class="sec__head">
+      <p class="kicker"><span class="mono">17.12.2026</span><span>ניסוי נוסף עם ארבעה מודלים</span></p>
+      <h2 id="sandworm-h">מי שומר על הפנים של הרוכב?</h2>
+      <p>נתתי לארבעה מודלים את אותה תמונה של אדם משלוש זוויות ואת אותו פרומפט. ביקשתי שיראו אותו רוכב על תולעת חול ענקית, עם חבל בכל יד ושני קרסי ברזל.</p>
+    </div>
+    <div class="task rider">
+      <div class="rider__source">
+        <button class="card__img" type="button" data-full="../../media/blog/ai-2026/sandworm/reference.webp" data-name="תמונת הרפרנס" data-meta="שלוש זוויות" aria-label="הגדלת תמונת הרפרנס">
+          <img src="../../media/blog/ai-2026/sandworm/reference-sm.webp" width="960" height="569" loading="lazy" decoding="async" alt="גבר עם זקן ומשקפיים במבט מלפנים ומשני הצדדים">
+        </button>
+        <h3>תמונת הרפרנס</h3>
+        <p class="muted">שימו לב לצורת המשקפיים, לקו הזקן ולהרחבה באוזן שמאל. לחצו על התמונה ודפדפו בין המקור לארבע התוצאות.</p>
+        <button class="btn btn--ghost" type="button" data-copy="Use the attached reference image (three views of the same man: right profile, front, left profile) as the strict identity reference. Create one single cinematic photograph, not a triptych or collage.
+
+IDENTITY: Keep his exact face and proportions: short dark brown hair swept up and slightly messy on top, thick full dark beard, strong dark eyebrows, light olive skin, hazel-brown eyes, small mole at his left temple, serious furrowed stare. Keep his thin matte black geometric glasses, the round amber wooden ear plug in his left earlobe and the small ring high on the same ear. He must be instantly recognizable as the man in the reference. No beautifying, no slimming, no age change.
+
+SCENE: He is a desert messiah riding a colossal sandworm across an endless ocean of dunes. He stands in a wide, low, braced stance on the worm's back, knees bent, leaning into the wind, gripping two long taut ropes tied to curved iron hooks wedged under the edge of one of the worm's armored ring segments. Commanding and completely calm, as if he does this every morning.
+
+WARDROBE: Original desert survival suit in matte charcoal and dusty brown: layered ribbed leather and woven fabric panels, worn straps, hand-stitched seams, fine moisture tubing along the chest and collar. A long torn sand-colored cloak whips violently behind him. A loose scarf sits around his neck, face and beard fully visible. Sand dust on his shoulders, beard and glasses. No shirt print, no text.
+
+THE WORM: Gigantic, hundreds of meters long, ancient cracked segmented hide like sun-baked stone, sand pouring off its sides in waterfalls. Its front rises ahead of him, plowing through a dune crest and throwing up a towering wall of sand. Its body curves far into the distance and disappears into the dust, making him look tiny against its scale while his face stays clearly readable.
+
+CAMERA: Low three-quarter front angle from just above the worm's back, medium-wide shot, 35mm anamorphic lens look, he is the sharp focal point in the foreground, the worm and dunes stretch deep behind him. Slight motion blur on the flying sand and cloak, face tack sharp.
+
+LIGHT AND COLOR: Low golden sun behind his shoulder, strong rim light on hair, beard and cloak, warm light bounced from the sand filling his face. Thick glowing orange haze, long shadows, two pale moons faint in the sky. Palette of burnt orange, ochre, sand and deep charcoal. Natural light reflections in the glasses with his eyes still visible.
+
+STYLE: Photorealistic epic science fiction film still, real skin texture and pores, individual beard hairs, tactile fabric, physically believable sand, subtle film grain, high dynamic range, monumental scale.
+
+AVOID: resemblance to any actor, changed face, missing glasses, missing ear plug, extra people, extra fingers, plastic skin, cartoon or CGI look, text, logos, watermark, borders, black bars, indoor room background from the reference."><span aria-hidden="true">⧉</span> <span>העתקת הפרומפט</span></button>
+      </div>
+      <ul class="rider__results" aria-label="ארבע התוצאות">
+      <li class="card">
+        <button class="card__img" type="button" data-full="../../media/blog/ai-2026/sandworm/gpt-image-2-6.webp" data-name="GPT Image 2.6 (Sunburst)" data-meta="2688 × 1520" aria-label="הגדלת התמונה של GPT Image 2.6 (Sunburst)">
+          <img src="../../media/blog/ai-2026/sandworm/gpt-image-2-6-sm.webp" width="960" height="543" loading="lazy" decoding="async" alt="רוכב על תולעת חול במדבר. הרוכב קרוב למצלמה, ושני הקרסים בולטים בקדמת התמונה.">
+        </button>
+        <p class="card__cap"><bdi>GPT Image 2.6 (Sunburst)</bdi><span class="card__px mono" dir="ltr">2688 × 1520</span></p>
+        <p class="muted small">הרוכב קרוב למצלמה, ושני הקרסים בולטים בקדמת התמונה.</p>
+      </li>
+      <li class="card">
+        <button class="card__img" type="button" data-full="../../media/blog/ai-2026/sandworm/nano-banana-3.webp" data-name="Nano Banana 3" data-meta="2720 × 1530" aria-label="הגדלת התמונה של Nano Banana 3">
+          <img src="../../media/blog/ai-2026/sandworm/nano-banana-3-sm.webp" width="960" height="540" loading="lazy" decoding="async" alt="רוכב על תולעת חול במדבר. הרוכב מביט ימינה וראש התולעת מתרומם מעל הדיונות מאחוריו.">
+        </button>
+        <p class="card__cap"><bdi>Nano Banana 3</bdi><span class="card__px mono" dir="ltr">2720 × 1530</span></p>
+        <p class="muted small">הרוכב מביט ימינה וראש התולעת מתרומם מעל הדיונות מאחוריו.</p>
+      </li>
+      <li class="card">
+        <button class="card__img" type="button" data-full="../../media/blog/ai-2026/sandworm/muse-image-v2.webp" data-name="Muse Image V2" data-meta="2736 × 1536" aria-label="הגדלת התמונה של Muse Image V2">
+          <img src="../../media/blog/ai-2026/sandworm/muse-image-v2-sm.webp" width="960" height="539" loading="lazy" decoding="async" alt="רוכב על תולעת חול במדבר. האור מאחור מדגיש את ההרחבה באוזן ואת קצוות הגלימה הקרועה.">
+        </button>
+        <p class="card__cap"><bdi>Muse Image V2</bdi><span class="card__px mono" dir="ltr">2736 × 1536</span></p>
+        <p class="muted small">האור מאחור מדגיש את ההרחבה באוזן ואת קצוות הגלימה הקרועה.</p>
+      </li>
+      <li class="card">
+        <button class="card__img" type="button" data-full="../../media/blog/ai-2026/sandworm/seedream-5-5.webp" data-name="Seedream 5.5" data-meta="2720 × 1536" aria-label="הגדלת התמונה של Seedream 5.5">
+          <img src="../../media/blog/ai-2026/sandworm/seedream-5-5-sm.webp" width="960" height="542" loading="lazy" decoding="async" alt="רוכב על תולעת חול במדבר. רואים את הרוכב מכף רגל ועד ראש, אבל רק קרס אחד מחבר אותו לתולעת.">
+        </button>
+        <p class="card__cap"><bdi>Seedream 5.5</bdi><span class="card__px mono" dir="ltr">2720 × 1536</span></p>
+        <p class="muted small">רואים את הרוכב מכף רגל ועד ראש, אבל רק קרס אחד מחבר אותו לתולעת.</p>
+      </li>
+      </ul>
+    </div>
+    <details class="rider__prompt">
+      <summary>הפרומפט המלא באנגלית</summary>
+      <pre lang="en" dir="ltr"><code>Use the attached reference image (three views of the same man: right profile, front, left profile) as the strict identity reference. Create one single cinematic photograph, not a triptych or collage.
+
+IDENTITY: Keep his exact face and proportions: short dark brown hair swept up and slightly messy on top, thick full dark beard, strong dark eyebrows, light olive skin, hazel-brown eyes, small mole at his left temple, serious furrowed stare. Keep his thin matte black geometric glasses, the round amber wooden ear plug in his left earlobe and the small ring high on the same ear. He must be instantly recognizable as the man in the reference. No beautifying, no slimming, no age change.
+
+SCENE: He is a desert messiah riding a colossal sandworm across an endless ocean of dunes. He stands in a wide, low, braced stance on the worm's back, knees bent, leaning into the wind, gripping two long taut ropes tied to curved iron hooks wedged under the edge of one of the worm's armored ring segments. Commanding and completely calm, as if he does this every morning.
+
+WARDROBE: Original desert survival suit in matte charcoal and dusty brown: layered ribbed leather and woven fabric panels, worn straps, hand-stitched seams, fine moisture tubing along the chest and collar. A long torn sand-colored cloak whips violently behind him. A loose scarf sits around his neck, face and beard fully visible. Sand dust on his shoulders, beard and glasses. No shirt print, no text.
+
+THE WORM: Gigantic, hundreds of meters long, ancient cracked segmented hide like sun-baked stone, sand pouring off its sides in waterfalls. Its front rises ahead of him, plowing through a dune crest and throwing up a towering wall of sand. Its body curves far into the distance and disappears into the dust, making him look tiny against its scale while his face stays clearly readable.
+
+CAMERA: Low three-quarter front angle from just above the worm's back, medium-wide shot, 35mm anamorphic lens look, he is the sharp focal point in the foreground, the worm and dunes stretch deep behind him. Slight motion blur on the flying sand and cloak, face tack sharp.
+
+LIGHT AND COLOR: Low golden sun behind his shoulder, strong rim light on hair, beard and cloak, warm light bounced from the sand filling his face. Thick glowing orange haze, long shadows, two pale moons faint in the sky. Palette of burnt orange, ochre, sand and deep charcoal. Natural light reflections in the glasses with his eyes still visible.
+
+STYLE: Photorealistic epic science fiction film still, real skin texture and pores, individual beard hairs, tactile fabric, physically believable sand, subtle film grain, high dynamic range, monumental scale.
+
+AVOID: resemblance to any actor, changed face, missing glasses, missing ear plug, extra people, extra fingers, plastic skin, cartoon or CGI look, text, logos, watermark, borders, black bars, indoor room background from the reference.</code></pre>
+    </details>
   </section>
 
   <section class="sec" id="research" aria-labelledby="research-h">

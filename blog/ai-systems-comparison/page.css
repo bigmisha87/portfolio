@@ -269,6 +269,28 @@ h2 { font-size: var(--t-mid); }
 .rc__imgs--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .series a { color: var(--accent-2); }
 
+/* The reference and all four results share one lightbox. */
+.rider { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); align-items: start; gap: var(--space-s-m); }
+.rider__source { display: grid; gap: var(--space-xs); }
+.rider__results { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-s-m); margin: 0; padding: 0; list-style: none; }
+.rider .card__img { aspect-ratio: auto; }
+.rider .card__img img { height: auto; }
+.rider .card__cap { justify-content: space-between; font-size: var(--t-s); font-weight: 600; }
+.rider .card__px { font-weight: 400; }
+.rider__prompt { margin-top: var(--space-s); border-block: 1px solid var(--line); }
+.rider__prompt summary { cursor: pointer; padding-block: var(--space-xs); font-weight: 600; }
+.rider__prompt pre { max-width: 100ch; margin-bottom: var(--space-s); }
+@media (max-width: 960px) {
+  .rider { grid-template-columns: minmax(0, 1fr); }
+  .rider__source { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: center; }
+  .rider__source .card__img { grid-row: 1 / 4; }
+}
+@media (max-width: 640px) {
+  .rider__source, .rider__results { grid-template-columns: minmax(0, 1fr); }
+  .rider__source .card__img { grid-row: auto; }
+  .rider .card__cap { flex-direction: row; align-items: center; }
+}
+
 /* film grain over the dark page (same as the main site); the light theme stays clean */
 :root:not([data-theme="light"]) body::after {
   content: ""; position: fixed; inset: 0; z-index: 90; pointer-events: none;
