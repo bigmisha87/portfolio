@@ -812,7 +812,8 @@
       galleries.push(g);
       if (item) g.openItem(item);
       // arriving on a tab that sits past the edge of the row (phones): slide the row, not the page
-      if (!user) { const t = $(`#tab-${s.id}`), a = t.getBoundingClientRect(), b = tabs.getBoundingClientRect(); tabs.scrollLeft += Math.min(0, a.left - b.left) + Math.max(0, a.right - b.right); }
+      // (measured once the real font is in: the stand-in is wider)
+      if (!user) settled().then(() => { const t = $(`#tab-${s.id}`), a = t.getBoundingClientRect(), b = tabs.getBoundingClientRect(); tabs.scrollLeft += Math.min(0, a.left - b.left) + Math.max(0, a.right - b.right); });
       if (user) { history.replaceState(null, "", `#${s.id}`); const t = $(`#tab-${s.id}`); t && t.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" }); }
     };
     tabs.onclick = (e) => { const t = e.target.closest("[data-tab]"); if (t) show(t.dataset.tab, true); };
