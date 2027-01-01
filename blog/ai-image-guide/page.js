@@ -65,18 +65,23 @@
       apply(); jumpToStart();
     });
   });
-  // "prompt library": clears the search and the model filter (so nothing is hidden) and goes to that chapter
-  libBtn.addEventListener("click", function (e) {
+  // A link inside a model review can point to a prompt hidden by the current search.
+  function jumpToPrompt(e) {
+    var t = document.getElementById(this.hash.slice(1));
+    if (!t || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
     e.preventDefault();
-    if (input.value || model !== "all") {
+    if ((this === libBtn || t.hidden) && (input.value || model !== "all")) {
+      clearTimeout(timer);
       input.value = ""; model = "all";
       chips.forEach(function (x) { x.setAttribute("aria-pressed", x.dataset.m === "all" ? "true" : "false"); });
       apply();
     }
-    var t = $(libBtn.hash), y = t.getBoundingClientRect().top + window.scrollY - bar.offsetHeight - 12;
+    var y = t.getBoundingClientRect().top + window.scrollY - bar.offsetHeight - 12;
     window.scrollTo({ top: y, behavior: "instant" });
-    try { history.replaceState(null, "", libBtn.hash); } catch (err) {}
-  });
+    try { history.replaceState(null, "", this.hash); } catch (err) {}
+  }
+  libBtn.addEventListener("click", jumpToPrompt);
+  $$('.sec__b a[href^="#"]').forEach(function (a) { a.addEventListener("click", jumpToPrompt); });
   // after filtering, if the bar was stuck at the top, show the results from their start
   function jumpToStart() {
     var stuckAt = $(".bar-anchor").getBoundingClientRect().top + window.scrollY;
