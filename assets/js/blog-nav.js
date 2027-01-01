@@ -8,7 +8,7 @@
    A page adds its own buttons to that row by marking them data-bn-action (e.g. a PDF download);
    data-bn-action="raw" moves an element in without restyling it (e.g. a search box).
    Options on the script tag: data-theme="off" hides the theme switch.
-   data-back="misha-verse.html" data-back-label="MISHA VERSE" sends the back link to another list. */
+   data-back="off" leaves the back link out: the page has its own, above its title. */
 (function () {
   var me = document.currentScript;
   if (!me) return;
@@ -43,7 +43,7 @@
         "</nav>" +
       "</header>" +
       '<div class="bn__row bn__sub">' +
-        '<a class="bn__back" href="' + root + (me.getAttribute("data-back") || "blog.html") + '"><span aria-hidden="true">→</span> ' + (me.getAttribute("data-back-label") || "לכל הפוסטים") + '</a>' +
+        (me.getAttribute("data-back") === "off" ? "" : '<a class="bn__back" href="' + root + 'blog.html"><span aria-hidden="true">→</span> לכל הפוסטים</a>') +
         '<div class="bn__acts">' + (themeOn ? '<button class="bn__theme" type="button"></button>' : "") + "</div>" +
       "</div>" +
     "</div>" +

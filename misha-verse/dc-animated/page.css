@@ -13,6 +13,11 @@ a { color:var(--link); text-underline-offset:.2em; }
 .sr { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
 .wrap { width:min(100% - 2*var(--space-s-l), calc(88*var(--t-root))); margin-inline:auto; padding-bottom:var(--space-xl-2xl); }
 .hero { padding-block:var(--space-l-2xl) var(--space-l-xl); display:grid; grid-template-columns:1.8fr 1fr; gap:var(--space-m) var(--space-l-2xl); align-items:end; }
+/* the way back: above the title, as in post.html. The bar keeps only the theme switch, at its usual end */
+.back { display:inline-flex; align-items:center; gap:var(--space-2xs); min-height:44px; margin-top:var(--space-m-l); color:var(--muted); font-weight:500; text-decoration:none; }
+@media (hover:hover) { .back:hover { color:var(--ink); } }
+.back + .hero { padding-top:var(--space-2xs); }
+.bn .bn__acts { margin-inline-start:auto; }
 .hero h1 { font:700 var(--t-mega)/.88 var(--display); text-wrap:balance; }
 .hero__text { display:grid; gap:var(--space-xs); max-width:56ch; }
 .lead { font-size:var(--t-m); line-height:1.5; }
