@@ -1168,7 +1168,7 @@
       if (b.type === "gallery") return gallery(b);
       if (b.type === "compare") return `<div class="post-compare">${pack(b, "before", "לפני")}${pack(b, "after", "אחרי")}</div>`;
       if (b.type === "facts") return `<dl class="post-facts">${(b.items || []).map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl>`;
-      if (b.type === "table") return `<div class="post-table" tabindex="0"><table><thead><tr>${(b.head || []).map((h) => `<th scope="col">${h}</th>`).join("")}</tr></thead><tbody>${(b.rows || []).map((r) => `<tr>${r.map((c) => `<td>${c}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+      if (b.type === "table") return `<div class="post-table${b.allCols ? " post-table--all" : ""}" tabindex="0"><table><thead><tr>${(b.head || []).map((h) => `<th scope="col">${h}</th>`).join("")}</tr></thead><tbody>${(b.rows || []).map((r) => `<tr>${r.map((c) => `<td>${c}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
       if (b.type === "hr") return `<hr class="post-hr">`;
       if (b.type === "kicker") return `<p${anchor(b)} class="post-kicker" dir="auto">${esc(b.text || "")}</p>`;
       if (b.type === "note") return `<p class="post-note" dir="${dir(b)}">${b.text || ""}</p>`;

@@ -5812,6 +5812,401 @@ window.MG = {
  ],
  "posts": [
   {
+   "slug": "proposal-template",
+   "title": "תבנית הצעת מחיר לאינדיזיין, שסוכן AI ממלא בשבילכם",
+   "excerpt": "תבנית מעוצבת של 12 עמודים, בעברית ובאנגלית, להורדה חינם. אפשר למלא לבד באינדיזיין, או לתת לסוכן AI לשאול אתכם שאלות ולהרכיב את ההצעה.",
+   "tag": "Resources",
+   "date": "01.01.2027",
+   "read": "תבנית להורדה",
+   "cover": "media/blog/opt/proposal-template-cover.1600x900.webp",
+   "body": [
+    {
+     "type": "p",
+     "dir": "rtl",
+     "text": "הצעת מחיר היא אחד הדברים הראשונים שלקוח רואה מכם. ודווקא היא נכתבת בדרך כלל בלחץ, בוורד, בלילה שלפני.<br>אז בניתי עם Claude תבנית לאינדיזיין: 12 עמודים, בעברית ובאנגלית. אפשר למלא אותה לבד, כמו כל קובץ. ואפשר לתת אותה לסוכן AI: הוא שואל אתכם על הפרויקט, אוסף את החומרים ומרכיב הצעה שלמה. בסוף יש לכם קובץ InDesign שאפשר להמשיך לערוך, ו־PDF לשליחה."
+    },
+    {
+     "type": "file",
+     "text": "להורדת התבנית · ZIP · 6MB",
+     "name": "תבנית הצעת מחיר לאינדיזיין - מישה קרץ.zip",
+     "href": "media/files/proposal-template-indesign.zip"
+    },
+    {
+     "type": "h",
+     "text": "ככה נראית הצעה גמורה"
+    },
+    {
+     "type": "p",
+     "dir": "rtl",
+     "text": "הסטודיו, הלקוחות, הלוגואים והמחירים בדוגמה מומצאים, והצילומים נוצרו ב־AI. לחיצה על עמוד מגדילה אותו."
+    },
+    {
+     "type": "gallery",
+     "title": "דוגמה להצעה גמורה",
+     "cols": 4,
+     "colsMobile": 2,
+     "ratio": "1406 / 1988",
+     "items": [
+      {
+       "src": "media/blog/proposal-template/he-01-s.webp",
+       "full": "media/blog/proposal-template/he-01.webp",
+       "ratio": "1406 / 1988",
+       "alt": "עמוד 1 בהצעה: כריכה"
+      },
+      {
+       "src": "media/blog/proposal-template/he-02-s.webp",
+       "full": "media/blog/proposal-template/he-02.webp",
+       "ratio": "1406 / 1988",
+       "alt": "עמוד 2 בהצעה: בקצרה"
+      },
+      {
+       "src": "media/blog/proposal-template/he-03-s.webp",
+       "full": "media/blog/proposal-template/he-03.webp",
+       "ratio": "1406 / 1988",
+       "alt": "עמוד 3 בהצעה: נעים להכיר"
+      },
+      {
+       "src": "media/blog/proposal-template/he-04-s.webp",
+       "full": "media/blog/proposal-template/he-04.webp",
+       "ratio": "1406 / 1988",
+       "alt": "עמוד 4 בהצעה: לקוחות"
+      },
+      {
+       "src": "media/blog/proposal-template/he-05-s.webp",
+       "full": "media/blog/proposal-template/he-05.webp",
+       "ratio": "1406 / 1988",
+       "alt": "עמוד 5 בהצעה: מה שמענו"
+      },
+      {
+       "src": "media/blog/proposal-template/he-06-s.webp",
+       "full": "media/blog/proposal-template/he-06.webp",
+       "ratio": "1406 / 1988",
+       "alt": "עמוד 6 בהצעה: עבודות דומות"
+      },
+      {
+       "src": "media/blog/proposal-template/he-07-s.webp",
+       "full": "media/blog/proposal-template/he-07.webp",
+       "ratio": "1406 / 1988",
+       "alt": "עמוד 7 בהצעה: מה כלול"
+      },
+      {
+       "src": "media/blog/proposal-template/he-08-s.webp",
+       "full": "media/blog/proposal-template/he-08.webp",
+       "ratio": "1406 / 1988",
+       "alt": "עמוד 8 בהצעה: לוח זמנים"
+      },
+      {
+       "src": "media/blog/proposal-template/he-09-s.webp",
+       "full": "media/blog/proposal-template/he-09.webp",
+       "ratio": "1406 / 1988",
+       "alt": "עמוד 9 בהצעה: ההשקעה"
+      },
+      {
+       "src": "media/blog/proposal-template/he-10-s.webp",
+       "full": "media/blog/proposal-template/he-10.webp",
+       "ratio": "1406 / 1988",
+       "alt": "עמוד 10 בהצעה: תנאים"
+      },
+      {
+       "src": "media/blog/proposal-template/he-11-s.webp",
+       "full": "media/blog/proposal-template/he-11.webp",
+       "ratio": "1406 / 1988",
+       "alt": "עמוד 11 בהצעה: חתימה"
+      },
+      {
+       "src": "media/blog/proposal-template/he-12-s.webp",
+       "full": "media/blog/proposal-template/he-12.webp",
+       "ratio": "1406 / 1988",
+       "alt": "עמוד 12 בהצעה: מה קורה עכשיו"
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "מה יש בקובץ ההורדה"
+    },
+    {
+     "type": "p",
+     "dir": "rtl",
+     "text": "• התבנית בעברית ובאנגלית: קובץ INDD ל־InDesign 2027, וקובץ IDML לגרסאות קודמות<br>• דוגמה מלאה בכל שפה, כ־PDF<br>• הפונט IBM Plex Sans Hebrew, חינמי<br>• הוראות לסוכן, והכלי שמרכיב את המסמך<br>• דף פתיחה קצר, START-HERE, שמסביר מאיפה מתחילים"
+    },
+    {
+     "type": "h",
+     "text": "על מה כל עמוד עונה"
+    },
+    {
+     "type": "p",
+     "dir": "rtl",
+     "text": "הצעה טובה עונה על השאלות של הלקוח לפני שהוא שואל. אין לכם מה לשים באחד העמודים? מוחקים אותו, וההצעה עדיין עובדת."
+    },
+    {
+     "type": "table",
+     "head": [
+      "עמוד",
+      "מה הלקוח מבין ממנו"
+     ],
+     "rows": [
+      [
+       "כריכה",
+       "למי ההצעה, על איזה פרויקט, ועד מתי היא בתוקף"
+      ],
+      [
+       "בקצרה",
+       "מה מקבלים, מתי וכמה זה עולה. למי שקורא רק עמוד אחד"
+      ],
+      [
+       "נעים להכיר",
+       "מי אתם, ומי יעבוד על הפרויקט"
+      ],
+      [
+       "לקוחות",
+       "עם מי כבר עבדתם, וציטוט אמיתי אם יש"
+      ],
+      [
+       "מה שמענו",
+       "שהבנתם את הבעיה שלו, ואיך תיראה הצלחה"
+      ],
+      [
+       "עבודות דומות",
+       "עד שלושה פרויקטים קודמים"
+      ],
+      [
+       "מה כלול",
+       "מה עושים בכל שלב, מה מקבלים, ומה לא כלול"
+      ],
+      [
+       "לוח זמנים",
+       "כמה זמן כל שלב לוקח, ומה אתם צריכים ממנו ומתי"
+      ],
+      [
+       "ההשקעה",
+       "מחיר לכל שלב, חלוקה לתשלומים ותוספות לבחירה"
+      ],
+      [
+       "תנאים",
+       "סבבי תיקונים, זכויות, ביטול ותשלום, במילים פשוטות"
+      ],
+      [
+       "חתימה",
+       "איפה חותמים ולאן שולחים"
+      ],
+      [
+       "מה קורה עכשיו",
+       "הצעדים הבאים, ואיך יוצרים איתכם קשר"
+      ]
+     ],
+     "allCols": true
+    },
+    {
+     "type": "h",
+     "text": "דרך ראשונה: הסוכן ממלא"
+    },
+    {
+     "type": "p",
+     "dir": "rtl",
+     "text": "צריך InDesign פתוח במחשב, וסוכן שיודע לעבוד על קבצים במחשב שלכם, למשל Claude Code או Codex. צ'אט רגיל בדפדפן יכול לשאול ולכתוב את התוכן, אבל לא להרכיב את המסמך."
+    },
+    {
+     "type": "p",
+     "dir": "rtl",
+     "text": "1. פותחים את ה־ZIP לתיקייה רגילה, ומתקינים את הפונט מהתיקייה fonts.<br>2. שמים בתיקייה materials מה שיש: לוגו, צילומים, עבודות, לוגואים של לקוחות, בריף. אפשר גם אחר כך.<br>3. פותחים את הסוכן על התיקייה, וכותבים לו:"
+    },
+    {
+     "type": "quote",
+     "dir": "rtl",
+     "text": "תקרא את הקובץ AGENTS.md ותעזור לי להכין הצעת מחיר ללקוח."
+    },
+    {
+     "type": "p",
+     "dir": "rtl",
+     "text": "4. עונים על השאלות. קודם הוא קורא את מה שנתתם, ואז שואל רק על מה שחסר: מה הלקוח צריך, מה השלבים, כמה זה עולה, מתי מתחילים ומה לא כלול.<br>5. מאשרים סיכום. הוא מציג מחירים, תאריכים, היקף ותנאים במילים פשוטות, ורק אחרי שאישרתם הוא בונה.<br>6. ההצעה מחכה בתיקייה output. רוצים לתקן? אומרים לו, או פותחים את הקובץ ועורכים לבד."
+    },
+    {
+     "type": "p",
+     "dir": "rtl",
+     "text": "כתבתי לו בהוראות לא להמציא מחירים, ציטוטים או לקוחות, ולא לשלוח שום דבר במקומכם. ועדיין, תקראו כל עמוד לפני שאתם שולחים. החתימה היא שלכם."
+    },
+    {
+     "type": "note",
+     "dir": "rtl",
+     "text": "מה שאתם נותנים לסוכן מגיע גם לחברה שמפעילה אותו. אם חתמתם ללקוח על סודיות, תבדקו קודם מה מותר להעביר."
+    },
+    {
+     "type": "h",
+     "text": "דרך שנייה: ממלאים לבד"
+    },
+    {
+     "type": "p",
+     "dir": "rtl",
+     "text": "פותחים את התבנית מהתיקייה templates. ההוראות כתובות ליד הכריכה, מחוץ לעמוד, והן לא יוצאות ב־PDF."
+    },
+    {
+     "type": "p",
+     "dir": "rtl",
+     "text": "• <b>שמות ותאריכים:</b> משנים פעם אחת, ב־Type > Text Variables > Define, וכל העמודים מתעדכנים.<br>• <b>צבעים:</b> לחיצה כפולה על Dark ועל Accent בחלונית Swatches. הגוונים הבהירים משתנים איתם.<br>• <b>תמונות:</b> גוררים אל המסגרת האפורה, והתמונה מתאימה את עצמה.<br>• <b>טקסט:</b> כל מה שבסוגריים מרובעים מחכה לכם. לפני ייצוא מחפשים את הסימן ] ומוודאים שלא נשאר אף אחד."
+    },
+    {
+     "type": "compare",
+     "title": "מתבנית להצעה",
+     "before": {
+      "text": "התבנית כמו שהיא מגיעה",
+      "items": [
+       {
+        "src": "media/blog/proposal-template/blank-01-s.webp",
+        "full": "media/blog/proposal-template/blank-01.webp",
+        "ratio": "1406 / 1988",
+        "alt": "כריכה ריקה בתבנית"
+       },
+       {
+        "src": "media/blog/proposal-template/blank-09-s.webp",
+        "full": "media/blog/proposal-template/blank-09.webp",
+        "ratio": "1406 / 1988",
+        "alt": "עמוד המחירים בתבנית, לפני מילוי"
+       }
+      ]
+     },
+     "after": {
+      "text": "אותם עמודים, אחרי מילוי",
+      "items": [
+       {
+        "src": "media/blog/proposal-template/he-01-s.webp",
+        "full": "media/blog/proposal-template/he-01.webp",
+        "ratio": "1406 / 1988",
+        "alt": "הכריכה אחרי מילוי"
+       },
+       {
+        "src": "media/blog/proposal-template/he-09-s.webp",
+        "full": "media/blog/proposal-template/he-09.webp",
+        "ratio": "1406 / 1988",
+        "alt": "עמוד המחירים אחרי מילוי"
+       }
+      ]
+     }
+    },
+    {
+     "type": "h3",
+     "text": "קיצורי מקלדת שיחסכו לכם זמן"
+    },
+    {
+     "type": "table",
+     "head": [
+      "פעולה",
+      "Mac",
+      "Windows"
+     ],
+     "rows": [
+      [
+       "הכנסת תמונה או לוגו (Place)",
+       "<bdi dir=\"ltr\">⌘ D</bdi>",
+       "<bdi dir=\"ltr\">Ctrl D</bdi>"
+      ],
+      [
+       "מילוי המסגרת בתמונה, בלי לעוות",
+       "<bdi dir=\"ltr\">⌥ ⇧ ⌘ C</bdi>",
+       "<bdi dir=\"ltr\">Alt Shift Ctrl C</bdi>"
+      ],
+      [
+       "התאמת לוגו שלם לתוך המסגרת",
+       "<bdi dir=\"ltr\">⌥ ⇧ ⌘ E</bdi>",
+       "<bdi dir=\"ltr\">Alt Shift Ctrl E</bdi>"
+      ],
+      [
+       "חיפוש סוגריים שנשארו (Find/Change)",
+       "<bdi dir=\"ltr\">⌘ F</bdi>",
+       "<bdi dir=\"ltr\">Ctrl F</bdi>"
+      ],
+      [
+       "קפיצה לעמוד",
+       "<bdi dir=\"ltr\">⌘ J</bdi>",
+       "<bdi dir=\"ltr\">Ctrl J</bdi>"
+      ],
+      [
+       "תצוגה נקייה, בלי קווים (כשלא כותבים טקסט)",
+       "<bdi dir=\"ltr\">W</bdi>",
+       "<bdi dir=\"ltr\">W</bdi>"
+      ],
+      [
+       "חלונית הקישורים, לבדוק שאין תמונה חסרה",
+       "<bdi dir=\"ltr\">⇧ ⌘ D</bdi>",
+       "<bdi dir=\"ltr\">Shift Ctrl D</bdi>"
+      ],
+      [
+       "ייצוא ל־PDF",
+       "<bdi dir=\"ltr\">⌘ E</bdi>",
+       "<bdi dir=\"ltr\">Ctrl E</bdi>"
+      ]
+     ],
+     "allCols": true
+    },
+    {
+     "type": "h",
+     "text": "לפני ששולחים"
+    },
+    {
+     "type": "p",
+     "dir": "rtl",
+     "text": "• <b>הצילום בכריכה:</b> בעברית הכריכה נשענת על צילום אחד גדול. קחו משהו ששייך ללקוח: המקום, המוצר או האנשים שלו.<br>• <b>הלוגו שלכם:</b> הכריכה בעברית לבנה וצריכה לוגו כהה או צבעוני. הכריכה באנגלית כהה, וצריכה לוגו לבן.<br>• <b>התנאים:</b> הם נקודת פתיחה ולא ייעוץ משפטי. תנו לעורך דין לעבור עליהם פעם אחת, ותשתמשו בהם מאז.<br>• <b>הדפסה:</b> הצבעים מוגדרים למסך. לבית דפוס צריך להמיר אותם."
+    },
+    {
+     "type": "h",
+     "text": "הגרסה באנגלית"
+    },
+    {
+     "type": "p",
+     "dir": "rtl",
+     "text": "אותו מבנה, עם כריכה אחרת: הפסים על הכריכה הם לוח הזמנים של הפרויקט. פונט הכותרות, Bricolage Grotesque, נדלק לבד דרך Adobe Fonts."
+    },
+    {
+     "type": "gallery",
+     "title": "הגרסה באנגלית",
+     "cols": 4,
+     "colsMobile": 2,
+     "ratio": "1406 / 1988",
+     "items": [
+      {
+       "src": "media/blog/proposal-template/en-01-s.webp",
+       "full": "media/blog/proposal-template/en-01.webp",
+       "ratio": "1406 / 1988",
+       "alt": "הגרסה באנגלית: כריכה"
+      },
+      {
+       "src": "media/blog/proposal-template/en-02-s.webp",
+       "full": "media/blog/proposal-template/en-02.webp",
+       "ratio": "1406 / 1988",
+       "alt": "הגרסה באנגלית: תקציר"
+      },
+      {
+       "src": "media/blog/proposal-template/en-08-s.webp",
+       "full": "media/blog/proposal-template/en-08.webp",
+       "ratio": "1406 / 1988",
+       "alt": "הגרסה באנגלית: לוח זמנים"
+      },
+      {
+       "src": "media/blog/proposal-template/en-09-s.webp",
+       "full": "media/blog/proposal-template/en-09.webp",
+       "ratio": "1406 / 1988",
+       "alt": "הגרסה באנגלית: מחירים"
+      }
+     ]
+    },
+    {
+     "type": "h",
+     "text": "מה עוד לא בדקתי"
+    },
+    {
+     "type": "p",
+     "dir": "rtl",
+     "text": "בדקתי את ההרכבה האוטומטית ב־Windows עם InDesign 2027. יש בפנים גם קובץ הפעלה ל־Mac, אבל הוא עוד לא נבדק. המילוי הידני עובד כמו כל קובץ InDesign. ניסיתם ב־Mac? <a href=\"index.html#contact\">ספרו לי איך היה</a>."
+    },
+    {
+     "type": "file",
+     "text": "להורדת התבנית · ZIP · 6MB",
+     "name": "תבנית הצעת מחיר לאינדיזיין - מישה קרץ.zip",
+     "href": "media/files/proposal-template-indesign.zip"
+    }
+   ]
+  },
+  {
    "slug": "ai-learning",
    "title": "איך ללמוד וליצור עם AI בלי לבזבז כסף על קורסים",
    "excerpt": "שווה להירשם לקורס AI? ברוב המקרים לא. מה באמת צריך לדעת, מה לתרגל, עם אילו כלים אני עובד, כמה זה עולה וממי כדאי ללמוד.",

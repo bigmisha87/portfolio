@@ -903,6 +903,9 @@ html { font-size: var(--t-root); }
 @media (max-width: 560px) { .post-table th, .post-table td { padding: var(--space-2xs) var(--space-2xs); } }
 /* on a phone the settings column is dropped from the table (each model's own section lists them) */
 @media (max-width: 560px) { .post-table th:nth-child(2), .post-table td:nth-child(2) { display: none; } }
+/* allCols: a table whose second column matters, so it stays on a phone too */
+@media (max-width: 560px) { .post-table--all th:nth-child(2), .post-table--all td:nth-child(2) { display: table-cell; } }
+.post-table td bdi { white-space: nowrap; }
 /* a small grade tag (excellent / good / fair / weak) used in comparison posts */
 .post-score { display: inline-block; padding: 2px var(--space-2xs); border-radius: 99px; font-size: var(--t-xs); font-weight: 600; line-height: 1.5; white-space: nowrap; border: 1px solid currentColor; }
 .post-score--a { color: #7fd99a; }
