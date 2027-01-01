@@ -980,3 +980,12 @@ html.is-concept .hdr { border-bottom: 1px solid var(--line); }
 .concept-label__kind { color: var(--muted); }
 @media (max-width: 699px) { .concept-label__name { display: none; } } /* no room beside the menu button; the concept shows its own name */
 .concept-label__name { overflow: hidden; text-overflow: ellipsis; font-weight: 600; }
+
+/* ---------- MISHA VERSE ----------
+   The quiet door at the very bottom of the blog page, and the hidden blog behind it (misha-verse.html).
+   Small and muted on purpose: it is meant to be found, not advertised. */
+.verse-door { display: flex; justify-content: center; padding-bottom: calc(var(--space-s) + env(safe-area-inset-bottom)); }
+.verse-door a { display: inline-flex; align-items: center; min-height: 44px; padding-inline: var(--space-s); color: var(--muted); font-size: var(--t-xxs); font-weight: 500; letter-spacing: 0.16em; transition: color 0.3s; }
+@media (hover: hover) { .verse-door a:hover { color: var(--accent); } }
+body[data-page="verse"] { --page: 100vw; }
+body[data-page="verse"] .blog-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 420px)); } /* few posts: cards keep the blog's size */
