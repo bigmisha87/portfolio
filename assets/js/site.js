@@ -1,5 +1,5 @@
 /* Misha Graphics v2 — site script. Content comes from window.MG (assets/js/content.js).
-   Pages: body[data-page] = home | project | blog | post | 404. Home is the whole site on one page (reel, gallery tabs,
+   Pages: body[data-page] = home | project | concept | blog | post | 404. Home is the whole site on one page (reel, gallery tabs,
    about, services, contact); about.html and gallery.html only forward to it. No build step. */
 (function () {
   "use strict";
@@ -36,6 +36,10 @@
   const inGroup = (it, g) => it.group === g || (Array.isArray(it.alsoIn) && it.alsoIn.includes(g));
   const isCase = (it) => !!(it && it.images && it.images.length);
   const caseHref = (it) => `project.html?p=${encodeURIComponent(it.id)}`;
+  // a concept website (it.site = its address) opens whole inside concept.html, under this site's own header
+  const isSite = (it) => !!(it && it.site);
+  // works that open a page of their own instead of the lightbox
+  const pageHref = (it) => (isSite(it) ? `concept.html?c=${encodeURIComponent(it.id)}` : isCase(it) ? caseHref(it) : "");
   const icon = {
     play: '<svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg>',
     pause: '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 0h3.5v12H1zM7.5 0H11v12H7.5z"/></svg>',
@@ -150,6 +154,7 @@
       gsap.timeline({ onComplete: () => html.classList.remove("curtain-in") })
         .fromTo(c, { clipPath: "inset(0% 0 0 0)" }, { clipPath: "inset(100% 0 0 0)", duration: 0.85, ease: "expo.inOut" }, 0.05)
         .fromTo(scan, { top: "0%", opacity: 1 }, { top: "100%", duration: 0.85, ease: "expo.inOut" }, 0.05)
+        .set(scan, { opacity: 0 }) // or its glow stays as a red line along the bottom of the screen
         .set(c, { clearProps: "clipPath" });
     };
     reveal();
@@ -399,7 +404,7 @@
         ? `<img class="card__lo" src="${yt(id, "default")}" alt="" loading="lazy" decoding="async">
            <img class="card__img" src="${yt(id, "maxresdefault")}"${ratioNum(it.ratio) > 1.7 && ratioNum(it.ratio) < 1.85 ? ` srcset="${yt(id, "sddefault")} 640w, ${yt(id, "maxresdefault")} 1280w" sizes="(max-width: 699px) 50vw, (max-width: 1099px) 33vw, (max-width: 1599px) 25vw, 20vw"` : ""} alt="" loading="lazy" decoding="async" data-yt="${id}">`
         : `<img class="card__img" src="${esc(it.thumb || it.image)}" alt="${esc(it.title || "")}" loading="lazy" decoding="async">`;
-      return `<a class="card ${isVideo ? "card--video" : "card--image"}" href="${esc(isCase(it) ? caseHref(it) : it.video || it.image)}" data-i="${i}" ${id ? 'data-scrub' : ""}>
+      return `<a class="card ${isVideo ? "card--video" : "card--image"}" href="${esc(pageHref(it) || it.video || it.image)}" data-i="${i}" ${id ? 'data-scrub' : ""}>
         <div class="card__frame" style="aspect-ratio:${r}">
           ${media}
           <span class="card__scan" aria-hidden="true"></span>
@@ -537,7 +542,7 @@
       const card = e.target.closest(".card");
       if (!card || e.metaKey || e.ctrlKey) return;
       const it = state.list[+card.dataset.i];
-      if (isCase(it)) return; // a project with its own image set opens its own page (the link does it)
+      if (pageHref(it)) return; // a branding project or a concept website opens its own page (the link does it)
       e.preventDefault();
       LB.open(state.list, +card.dataset.i, card.querySelector(".card__frame"));
     });
@@ -754,9 +759,9 @@
     const chips = $(".ln__chips", block);
     chips.innerHTML = `<div class="gl-chips" role="group" aria-label="תחום">${[["", "הכל", all.length], ...secs.filter((s) => bySec[s.id].length).map((s) => [s.id, s.title, bySec[s.id].length])]
       .map(([id, t, n]) => `<button class="gl-chip" type="button" data-sec="${esc(id)}" aria-pressed="${id === ""}">${esc(t)}<span class="mono">${n}</span></button>`).join("")}</div>`;
-    // a click opens the work here: a branding project goes to its page, anything else plays in the lightbox
+    // a click opens the work here: a branding project or a concept website goes to its page, anything else plays in the lightbox
     const open = (w) => {
-      if (isCase(w.it)) { location.href = caseHref(w.it); return; }
+      if (pageHref(w.it)) { location.href = pageHref(w.it); return; }
       const list = liveItems(sectionById(w.sec));
       LB.open(list, Math.max(0, list.indexOf(w.it)), null);
     };
@@ -803,9 +808,11 @@
       galleries = [];
       body.innerHTML = `${s.intro ? `<p class="gal-intro">${esc(s.intro)}</p>` : ""}<div data-host></div>`;
       // a link to one work shows the whole tab, so that work is surely in the list
-      const g = Gallery($("[data-host]", body), s, { infinite: false, group: !item && s.id === FIRST_VIEW.tab ? FIRST_VIEW.group : "" });
+      const g = Gallery($("[data-host]", body), s, { infinite: false, maxCols: s.maxCols, group: !item && s.id === FIRST_VIEW.tab ? FIRST_VIEW.group : "" });
       galleries.push(g);
       if (item) g.openItem(item);
+      // arriving on a tab that sits past the edge of the row (phones): slide the row, not the page
+      if (!user) { const t = $(`#tab-${s.id}`), a = t.getBoundingClientRect(), b = tabs.getBoundingClientRect(); if (a.left < b.left || a.right > b.right) tabs.scrollLeft += (a.left + a.right - b.left - b.right) / 2; }
       if (user) { history.replaceState(null, "", `#${s.id}`); const t = $(`#tab-${s.id}`); t && t.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" }); }
     };
     tabs.onclick = (e) => { const t = e.target.closest("[data-tab]"); if (t) show(t.dataset.tab, true); };
@@ -910,6 +917,25 @@
   // project.html?p=<id>: one case study, laid out the way it was built on the old site: a column of
   // blocks (heading, text, single image, gallery, video) or, for "grid" projects, one grid of every
   // picture with the text spanning across. Then the next project.
+  // a concept website: the real site, running in a frame that fills the screen below the header.
+  // Only the frame scrolls, so the header stays put, and the concept's own fixed bars sit under it.
+  function renderConcept() {
+    const host = $("#concept");
+    if (!host || $("iframe", host)) return;
+    const id = new URLSearchParams(location.search).get("c") || "";
+    const it = visibleSections().flatMap(liveItems).find((x) => isSite(x) && x.id === id);
+    if (!it) {
+      host.innerHTML = `<div class="proj"><div class="proj__head"><h1 class="proj__title display">האתר לא נמצא.</h1>
+        <p class="proj__meta"><a class="draw" href="index.html#websites">חזרה לעבודות</a></p></div></div>`;
+      return;
+    }
+    document.title = `${it.title} | ${D.site.name || ""}`;
+    $("#concept-name").textContent = it.title;
+    $("#concept-label").hidden = false;
+    html.classList.add("is-concept");
+    host.innerHTML = `<iframe class="concept__frame" src="${esc(it.site)}" title="אתר קונספט: ${esc(it.title)}" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+  }
+
   function renderProject() {
     const host = $("#project");
     if (!host) return;
@@ -1301,6 +1327,7 @@
     renderFooter();
     if (PAGE === "home") { renderHome(); renderAbout(); }
     if (PAGE === "project") renderProject();
+    if (PAGE === "concept") renderConcept();
     if (PAGE === "blog") renderBlog();
     if (PAGE === "post") renderPost();
     if (PAGE === "404") render404();

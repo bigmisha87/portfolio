@@ -1,0 +1,82 @@
+/*
+  Dodge Viper history, design tokens. The ONE place for colours, fonts and the type scale.
+  Concept: night-drenched "Viper Blue" with the twin white racing stripes as the page's spine.
+  Each chapter plays a muted YouTube video as its full-screen backdrop.
+  Dark is the default. Light applies only when the viewer picks it (data-theme="light").
+*/
+:root {
+  color-scheme: dark;
+
+  /* colour */
+  --bg: #070d1f;          /* Viper Blue at night */
+  --bg-2: #0e1a3a;
+  --surface: rgba(9, 18, 42, 0.74);
+  --line: #24345e;
+  --ink: #f1f4fa;          /* stripe white */
+  --ink-2: #b6c1d8;
+  --ink-3: #8090ad;
+  --blue: #5b86f0;         /* GTS blue, lifted for dark backgrounds (validated) */
+  --red: #e0394f;          /* Viper red (validated) */
+  --stripe: #f1f4fa;
+  --veil: rgba(7, 13, 31, 0.62);   /* darkens video so text reads */
+  --veil-strong: rgba(7, 13, 31, 0.9);
+  --shadow: 0 24px 70px rgba(0, 0, 0, 0.5);
+  --on-video: #f4f6fb;                       /* giant numbers that sit directly on footage, both themes */
+  --on-video-shadow: 0 6px 48px rgba(0, 0, 0, 0.7);
+  --vignette: rgba(0, 0, 0, 0.55);
+  --grain: 0.07;
+  --mask-dark: #060b1a;                       /* the hero: dark sheet with the title cut out of it, both themes */
+  --mask-open: #ffffff;
+
+  /* fonts: one family, two widths. Condensed black for display, normal width for reading. */
+  --font: "Noto Sans Hebrew", "Heebo", "Segoe UI", Arial, sans-serif;
+  --display-stretch: 62.5%;
+
+  /* type scale: 9 sizes for the whole site. Heavy display sizes never go below 36px.
+     All sizes are in rem, and the root size grows on wide screens (see html in site.css),
+     so everything scales up together on a big monitor. */
+  --fs-hero: clamp(4.5rem, 1.5rem + 13vw, 13rem);
+  --fs-display: clamp(2.75rem, 1.4rem + 5.6vw, 6.5rem);
+  --fs-stat: clamp(2.5rem, 1.8rem + 2.8vw, 4.5rem);
+  --fs-h3: clamp(1.5rem, 1.2rem + 1vw, 2.125rem);
+  --fs-lead: clamp(1.3rem, 1.1rem + 0.7vw, 1.75rem);
+  --fs-body: 1.1875rem;
+  --fs-small: 1.0625rem;
+  --fs-label: 0.9375rem;
+  --fs-micro: 0.875rem;
+
+  /* where each size is used (read by the design-system page) */
+  --fs-hero-role: "המילה וייפר בפתיחה, שנים ענקיות בפרקים";
+  --fs-display-role: "כותרות פרקים";
+  --fs-stat-role: "מספרי מפרט: כוחות סוס, נפח מנוע";
+  --fs-h3-role: "כותרות משנה";
+  --fs-lead-role: "פסקת פתיחה של פרק";
+  --fs-body-role: "טקסט רץ";
+  --fs-small-role: "תוויות של מספרי מפרט, שורות בגרף";
+  --fs-label-role: "כפתורים, קרדיטים, מקורות";
+  --fs-micro-role: "קרדיט תמונה, הערות שוליים";
+
+  --sp-1: 0.25rem; --sp-2: 0.5rem; --sp-3: 0.75rem; --sp-4: 1rem; --sp-5: 1.5rem; --sp-6: 2rem; --sp-7: 3rem; --sp-8: 5rem;
+  --r-sm: 4px; --r-md: 10px; --r-pill: 999px;
+  --col: 40rem;
+  --wide: 88rem;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f3f5fb;
+  --bg-2: #ffffff;
+  --surface: rgba(255, 255, 255, 0.86);
+  --line: #d2d9ea;
+  --ink: #0b1633;
+  --ink-2: #33415f;
+  --ink-3: #5a6782;
+  --blue: #1d48b8;
+  --red: #b5162b;
+  --stripe: #0b1633;
+  --veil: rgba(243, 245, 251, 0.35);
+  --veil-strong: rgba(243, 245, 251, 0.92);
+  --shadow: 0 20px 50px rgba(20, 30, 70, 0.14);
+  --vignette: rgba(10, 20, 50, 0.22);
+  --grain: 0.04;
+}

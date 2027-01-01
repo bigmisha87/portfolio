@@ -966,3 +966,14 @@ body::after {
 .hdr .btn .btn__fill { display: none; }
 .hdr .btn.is-filled, .hdr .btn:active { color: var(--ink); }
 @media (hover: hover) { .hdr .btn:hover { color: var(--accent-2); } }
+
+/* ---------- a concept website (concept.html): the site's header, and the whole concept running under it ---------- */
+html.is-concept, html.is-concept body { height: 100%; overflow: hidden; }
+html.is-concept body::after { display: none; } /* no film grain over somebody else's design */
+html.is-concept .hdr { border-bottom: 1px solid var(--line); }
+.concept__frame { position: fixed; inset: var(--hdr) 0 0; width: 100%; height: calc(100% - var(--hdr)); border: 0; background: var(--ground); }
+.concept-label { display: inline-flex; align-items: baseline; gap: var(--space-2xs); min-width: 0; margin-inline-end: auto; padding-inline-start: var(--space-s); border-inline-start: 1px solid var(--line); font-size: var(--t-s); white-space: nowrap; }
+.concept-label[hidden] { display: none; }
+.concept-label__kind { color: var(--muted); }
+@media (max-width: 699px) { .concept-label__name { display: none; } } /* no room beside the menu button; the concept shows its own name */
+.concept-label__name { overflow: hidden; text-overflow: ellipsis; font-weight: 600; }

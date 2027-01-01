@@ -5833,6 +5833,39 @@ window.MG = {
      "view": "grid"
     }
    ]
+  },
+  {
+   "id": "websites",
+   "title": "Concept Websites",
+   "kind": "image",
+   "intro": "אתרי קונספט שעיצבתי ובניתי. לחיצה פותחת את האתר המלא.",
+   "maxCols": 3,
+   "groups": [],
+   "hidden": false,
+   "items": [
+    {
+     "id": "web-park-row",
+     "title": "Park Row",
+     "titleEn": "",
+     "image": "media/websites/park-row.jpg",
+     "thumb": "media/websites/thumbs/park-row.jpg",
+     "site": "https://bigmisha87.github.io/park-row/",
+     "ratio": "1240 / 1754",
+     "group": "",
+     "hidden": false
+    },
+    {
+     "id": "web-dodge-viper",
+     "title": "דודג׳ וייפר",
+     "titleEn": "",
+     "image": "media/websites/dodge-viper.jpg",
+     "thumb": "media/websites/thumbs/dodge-viper.jpg",
+     "site": "concepts/dodge-viper/",
+     "ratio": "1240 / 1754",
+     "group": "",
+     "hidden": false
+    }
+   ]
   }
  ],
  "posts": [
