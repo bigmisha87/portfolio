@@ -16,17 +16,18 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karantina:wght@700&family=IBM+Plex+Sans+Hebrew:wght@300;400;500;600&family=IBM+Plex+Mono&display=swap">
+<link rel="stylesheet" href="../../assets/css/type-scale.css">
 <link rel="stylesheet" href="../page.css?v=1">
 <script>try{if(localStorage.getItem("mg-theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}</script>
 <style>
   :root { --turq: #1d9cc3; }
 
-  .hero { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: clamp(24px, 4vw, 64px); }
+  .hero { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: var(--space-l-xl); }
   .hero__icon { width: clamp(132px, 17vw, 236px); height: auto; border-radius: 23%; box-shadow: var(--shadow); }
-  .tp-title { font-size: clamp(4rem, 1.6rem + 10vw, 11rem); }
-  .dl-note { color: var(--muted); font-size: 0.9rem; }
+  .tp-title { font-size: var(--t-mega); }
+  .dl-note { color: var(--muted); font-size: var(--t-s); }
   .dl-note b { color: var(--ink); font-weight: 500; }
-  .dl-mobile { padding: 12px 16px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); color: var(--ink); max-width: 46ch; }
+  .dl-mobile { padding: var(--space-xs) var(--space-s); border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); color: var(--ink); max-width: 46ch; }
 
   /* the app, dark or light to match the page */
   .app-shot { display: block; width: 100%; padding: 0; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: var(--card); box-shadow: var(--shadow); cursor: zoom-in; }
@@ -35,28 +36,28 @@
   :root[data-theme="light"] .app-shot--dark { display: none; }
   :root[data-theme="light"] .app-shot--light { display: block; }
 
-  .sec { margin-top: clamp(56px, 7vw, 110px); display: grid; gap: clamp(16px, 2vw, 24px); }
-  .sec__title { font-family: var(--f-display); font-weight: 700; font-size: clamp(2.4rem, 1.4rem + 3.4vw, 4.6rem); line-height: 1; }
-  .sec__lead { color: var(--muted); max-width: 60ch; margin-top: -6px; }
+  .sec { margin-top: var(--space-2xl-3xl); display: grid; gap: var(--space-s-m); }
+  .sec__title { font-family: var(--f-display); font-weight: 700; font-size: var(--t-big); line-height: 1; }
+  .sec__lead { color: var(--muted); max-width: 60ch; margin-top: 0; }
 
   /* three steps */
-  .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; counter-reset: step; list-style: none; padding: 0; }
-  .steps li { padding: clamp(20px, 2.6vw, 30px); border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); display: grid; gap: 6px; align-content: start; }
-  .steps li::before { counter-increment: step; content: counter(step); font-family: var(--f-display); font-size: 3.4rem; line-height: 0.9; color: var(--accent); }
-  .steps h3 { font-size: 1.2rem; font-weight: 600; }
+  .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-xs); counter-reset: step; list-style: none; padding: 0; }
+  .steps li { padding: var(--space-m); border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); display: grid; gap: var(--space-3xs); align-content: start; }
+  .steps li::before { counter-increment: step; content: counter(step); font-family: var(--f-display); font-size: var(--t-l); line-height: 0.9; color: var(--accent); }
+  .steps h3 { font-size: var(--t-m); font-weight: 600; }
   .steps p { color: var(--muted); }
 
   /* features */
-  .feats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
-  .feat { padding: clamp(20px, 2.4vw, 28px); border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); display: grid; gap: 8px; align-content: start; }
-  .feat h3 { font-size: 1.15rem; font-weight: 600; }
+  .feats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-xs); }
+  .feat { padding: var(--space-m); border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); display: grid; gap: var(--space-2xs); align-content: start; }
+  .feat h3 { font-size: var(--t-m); font-weight: 600; }
   .feat p { color: var(--muted); }
 
   /* first run on each system */
-  .setup { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
-  .setup__card { padding: clamp(22px, 2.8vw, 34px); border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); display: grid; gap: 14px; align-content: start; }
-  .setup__card h3 { font-family: var(--f-display); font-weight: 700; font-size: 2.4rem; line-height: 1; }
-  .setup__card ol { padding-inline-start: 1.3em; display: grid; gap: 10px; color: var(--muted); }
+  .setup { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-xs); }
+  .setup__card { padding: var(--space-m-l); border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); display: grid; gap: var(--space-xs); align-content: start; }
+  .setup__card h3 { font-family: var(--f-display); font-weight: 700; font-size: var(--t-mid); line-height: 1; }
+  .setup__card ol { padding-inline-start: 1.3em; display: grid; gap: var(--space-2xs); color: var(--muted); }
   .setup__card ol b { color: var(--ink); font-weight: 500; }
   .setup__card li::marker { color: var(--accent); font-family: var(--f-mono); }
   .setup__card .btn { justify-self: start; }
@@ -65,26 +66,27 @@
   .first-run b { color: var(--ink); font-weight: 500; }
 
   /* credits */
-  .credits { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; list-style: none; padding: 0; }
-  .credits a { display: grid; gap: 2px; height: 100%; padding: 16px 18px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); text-decoration: none; transition: border-color .2s; }
+  .credits { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-2xs); list-style: none; padding: 0; }
+  .credits a { display: grid; gap: 2px; height: 100%; padding: var(--space-s); border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); text-decoration: none; transition: border-color .2s; }
   .credits a:hover { border-color: var(--muted); }
   .credits b { font-weight: 600; }
-  .credits span { color: var(--muted); font-size: 0.92rem; }
-  .credits .mono { font-size: 0.75rem; color: var(--muted); }
-  .legal { color: var(--muted); font-size: 0.92rem; max-width: 70ch; padding: 16px 18px; border-inline-start: 3px solid var(--accent); background: var(--card); border-radius: 0 var(--radius) var(--radius) 0; }
+  .credits span { color: var(--muted); font-size: var(--t-s); }
+  .credits .mono { font-size: var(--t-xxs); color: var(--muted); }
+  .legal { color: var(--muted); font-size: var(--t-s); max-width: 70ch; padding: var(--space-s); border-inline-start: 3px solid var(--accent); background: var(--card); border-radius: 0 var(--radius) var(--radius) 0; }
   [dir="rtl"] .legal { border-radius: var(--radius) 0 0 var(--radius); }
 
   @media (max-width: 1000px) { .feats, .credits { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   @media (max-width: 860px) {
     .hero { grid-template-columns: 1fr; }
-    .hero__icon { grid-row: 1; width: 112px; margin-top: 32px; }
-    .hero .tp-hero { padding-top: 12px; }
+    .hero__icon { grid-row: 1; width: 112px; margin-top: var(--space-l); }
+    .hero .tp-hero { padding-top: var(--space-xs); }
     .steps, .setup { grid-template-columns: 1fr; }
   }
   @media (max-width: 600px) {
     .feats, .credits { grid-template-columns: 1fr; }
   }
 </style>
+<script src="../../assets/js/pulse.js?v=1" async></script>
 </head>
 <body>
 <header class="tp-bar">
@@ -104,14 +106,14 @@
         <a class="btn btn--solid" data-os="win" href="../../media/files/Grabbit-Windows.zip" download="Grabbit-Windows.zip">הורדה ל־Windows <span class="btn__meta">ZIP · 1.4MB</span></a>
         <a class="btn" data-os="mac" href="../../media/files/Grabbit-Mac.zip" download="Grabbit-Mac.zip">הורדה ל־Mac <span class="btn__meta">ZIP · 2.5MB</span></a>
       </div>
-      <p class="dl-note">חינם · בלי התקנה · <b>Windows 10 ו־11</b> · <b>macOS 10.15 ומעלה</b>, גם M1 ומעלה וגם Intel · גרסה 1.0</p>
+      <p class="dl-note">חינם · בלי התקנה · <b>Windows 10 ו־11</b> · <b>macOS 15 ומעלה</b>, גם M1 ומעלה וגם Intel · גרסה 1.0</p>
       <p class="dl-mobile" id="dlMobile" hidden>Grabbit היא אפליקציה למחשב. שלחו לעצמכם את הקישור לעמוד הזה ופתחו אותו ב־Mac או ב־Windows.</p>
     </section>
     <img class="hero__icon" src="icon.png" alt="הסמל של Grabbit: אוזני ארנב וחץ הורדה" width="256" height="256">
   </div>
 
   <button class="app-shot app-shot--dark" type="button" data-view="shot-he.jpg" data-alt="המסך של Grabbit">
-    <img src="shot-he.jpg" alt="המסך של Grabbit: קישור מיוטיוב, בחירה בין וידאו MP4, אודיו MP3 ו־WAV, כפתורי איכות מ־360p עד 4K עם גודל משוער, ורשימת הורדות עם התקדמות" width="2000" height="1360" decoding="async">
+    <img src="shot-he.jpg" alt="המסך של Grabbit: קישור מיוטיוב, בחירה בין וידאו MP4, אודיו MP3 ו־WAV, כפתורי איכות מ־360p עד 4K עם גודל משוער, וכפתור הורדה" width="2000" height="1360" decoding="async">
   </button>
   <button class="app-shot app-shot--light" type="button" data-view="shot-he-light.jpg" data-alt="המסך של Grabbit במצב בהיר">
     <img src="shot-he-light.jpg" alt="המסך של Grabbit במצב בהיר" width="2000" height="1360" loading="lazy" decoding="async">
@@ -161,13 +163,14 @@
         <h3>Mac</h3>
         <ol>
           <li>מורידים ופותחים את ה־ZIP. גוררים את <b>Grabbit</b> לתיקיית <span class="ui">Applications</span> (לא חובה).</li>
-          <li>פותחים. אם מופיעה הודעה שאי אפשר לאמת את המפתח, לוחצים <span class="ui">Done</span>.</li>
-          <li>נכנסים ל־<span class="ui">System Settings</span> ← <span class="ui">Privacy &amp; Security</span>, גוללים למטה ולוחצים <span class="ui">Open Anyway</span>. מעכשיו Grabbit נפתח רגיל.</li>
+          <li>פותחים. מופיעה ההודעה <span class="ui" dir="ltr">"Grabbit" Not Opened</span>. לוחצים <span class="ui">Done</span>, ולא <span class="ui">Move to Trash</span>.</li>
+          <li>נכנסים ל־<span class="ui">System Settings</span> ← <span class="ui">Privacy &amp; Security</span>, גוללים למטה ולוחצים <span class="ui">Open Anyway</span>. מאשרים שוב, עם טביעת אצבע או סיסמה, ומעכשיו Grabbit נפתח רגיל.</li>
         </ol>
+        <p class="first-run"><a href="https://github.com/bigmisha87/Grabbit_DOWNLOADER/blob/main/docs/mac/README.md" target="_blank" rel="noopener">מדריך עם צילומי מסך לכל שלב</a></p>
         <a class="btn" href="../../media/files/Grabbit-Mac.zip" download="Grabbit-Mac.zip">הורדה ל־Mac <span class="btn__meta">2.5MB</span></a>
       </article>
     </div>
-    <p class="first-run">בפתיחה הראשונה Grabbit מוריד את המנועים שלו מהמקורות הרשמיים שלהם ב־GitHub: <b>כ־100MB, פעם אחת, בערך דקה</b>. משם הכל מוכן. ב־Mac עם מעבד Intel עובדים וידאו ואודיו, אבל הורדת גלריות תמונות זמינה רק במעבדי Apple (M1 ומעלה).</p>
+    <p class="first-run">בפתיחה הראשונה Grabbit מוריד את המנועים שלו מהמקורות הרשמיים שלהם ב־GitHub: <b>כ־100MB, פעם אחת, דקה או שתיים</b>. משם הכל מוכן. ב־Mac עם מעבד Intel עובדים וידאו ואודיו, אבל הורדת גלריות תמונות זמינה רק במעבדי Apple (M1 ומעלה).</p>
   </section>
 
   <section class="sec" aria-labelledby="h-credits">
