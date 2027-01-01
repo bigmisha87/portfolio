@@ -982,9 +982,10 @@ html.is-concept .hdr { border-bottom: 1px solid var(--line); }
 .concept-label__name { overflow: hidden; text-overflow: ellipsis; font-weight: 600; }
 
 /* ---------- MISHA VERSE ----------
-   The quiet door at the very bottom of the blog page, and the hidden blog behind it (misha-verse.html).
+   The quiet door at the end of the blog's list of posts, above the footer, and the hidden blog behind it (misha-verse.html).
    Small and muted on purpose: it is meant to be found, not advertised. */
-.verse-door { display: flex; justify-content: center; padding-bottom: calc(var(--space-s) + env(safe-area-inset-bottom)); }
+.verse-door { display: flex; justify-content: center; padding-bottom: var(--space-m); }
+body[data-page="blog"] .blog { padding-bottom: var(--space-l-xl); } /* the door closes the list, above the footer line */
 .verse-door a { display: inline-flex; align-items: center; min-height: 44px; padding-inline: var(--space-s); color: var(--muted); font-size: var(--t-xxs); font-weight: 500; letter-spacing: 0.16em; transition: color 0.3s; }
 @media (hover: hover) { .verse-door a:hover { color: var(--accent); } }
 body[data-page="verse"] { --page: 100vw; }
