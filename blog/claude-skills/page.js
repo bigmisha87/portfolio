@@ -82,7 +82,7 @@
     return '<article class="skill' + (s.mine ? " skill--mine" : "") + '" id="' + s.id + '">' +
       '<p class="skill__tab" dir="ltr">' + esc(s.name) + "</p>" +
       '<div class="skill__body"><div class="skill__side"><h3>' + bdi(s.title) + "</h3>" + tools(s) + facts(s) + (act ? '<div class="skill__act">' + act + "</div>" : "") + art(s) + "</div>" +
-      '<div class="skill__text">' + flow(s) + '<p>' + s.what + '</p><h4>הסיפור</h4><p>' + s.story + "</p>" + more + "</div></div></article>";
+      '<div class="skill__text">' + flow(s) + '<p>' + s.what + '</p><h4>למה הוא טוב</h4><p>' + s.good + "</p>" + more + "</div></div></article>";
   }
   $("library").innerHTML = D.cats.map(function (c) {
     return '<section class="block" id="' + c.id + '"><div class="block__head"><h2>' + ico(c.icon) + bdi(c.name) + "</h2><p>" + c.note + "</p></div>" + of(c).map(entry).join("") + "</section>";
