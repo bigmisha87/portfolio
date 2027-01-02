@@ -159,13 +159,6 @@ window.SKILLS = {
       story: "החלק החכם הוא הסדר. סקיל אחד, <bdi>product-marketing-context</bdi>, כותב פעם אחת מי אתם ולמי אתם מוכרים, וכל השאר קוראים אותו קודם. ככה לא מסבירים את העסק מחדש בכל שיחה. מתחילים ממנו."
     },
     {
-      id: "carousel", name: "carousel", cat: "ads", title: "קרוסלה לאינסטגרם",
-      by: "", license: "", link: "",
-      flow: [["pen-line", "נושא"], ["list-checks", "תוכנית לאישור"], ["images", "חמש עד שבע תמונות"]], tools: ["instagram"],
-      what: "ערכה שמכינה פוסט קרוסלה של חמש עד שבע תמונות: נושא, כותרת פתיחה, תמונות וסיום. צריך מפתח לשירות התמונות <bdi>kie.ai</bdi>.",
-      story: "יותר מתכון מאשר סקיל: מעתיקים תיקייה, מדביקים הודעה אחת, עונים על כמה שאלות. הוא מראה תוכנית ומחכה לאישור לפני שהוא מוציא כסף על תמונות, וזה הרגל טוב לכל סקיל."
-    },
-    {
       id: "launch-motion", name: "launch-motion", cat: "ads", title: "סרטון השקה למוצר",
       by: "", license: "", link: "https://higgsfield.ai/@sanjii/blogs/how-to-make-saas-launch-videos-with-claude-motion-skill-prompts",
       flow: [["file-text", "בריף ומסכים"], ["terminal", "בנייה בקוד"], ["film", "סרטון של 30 שניות"]], tools: ["remotion", "figma"],
@@ -222,7 +215,7 @@ window.SKILLS = {
 
   /* newest first */
   log: [
-    ["02.01.2027", "ירד מהספרייה: <bdi>seedance-prompter</bdi>, שנכתב ל־<bdi>Seedance 2.0</bdi> הישן. נוספו להורדה: <bdi>wan4-prompts</bdi>, <bdi>seedance-spatial-director</bdi>, <bdi>seedance-effects-density</bdi>, <bdi>seedance-footage-vfx</bdi>, <bdi>seedance-Higgsfield-cinematic-prompt-builder</bdi> והשלישייה ל־<bdi>Seedance</bdi>, <bdi>Kling</bdi> ו־<bdi>Veo</bdi>. ל־<bdi>launch-motion</bdi> נוסף קישור למקור."],
+    ["02.01.2027", "ירד מהספרייה: <bdi>seedance-prompter</bdi>, שנכתב ל־<bdi>Seedance 2.0</bdi> הישן. נוספו להורדה: <bdi>wan4-prompts</bdi>, <bdi>seedance-spatial-director</bdi>, <bdi>seedance-effects-density</bdi>, <bdi>seedance-footage-vfx</bdi>, <bdi>seedance-Higgsfield-cinematic-prompt-builder</bdi> והשלישייה ל־<bdi>Seedance</bdi>, <bdi>Kling</bdi> ו־<bdi>Veo</bdi>. ל־<bdi>launch-motion</bdi> נוסף קישור למקור. ירד גם <bdi>carousel</bdi>."],
     ["25.12.2026", "העמוד עלה, עם 25 סקילים. <bdi>mishas-motion</bdi> בגרסה 2, ולראשונה להורדה: <bdi>seedance-25-misha</bdi>, <bdi>brand-book</bdi> ו־<bdi>seedance-prompt-builder-misha</bdi>."]
   ]
 };
