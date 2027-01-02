@@ -84,25 +84,11 @@ window.SKILLS = {
       story: "כל חוק כאן מציין איזו תקלה הוא מונע. למשל: לא מזכירים את המצלמה ליד פנים, כי אז כולם מסתכלים לעדשה. לא כותבים \"אין ינשוף\", כי יופיע ינשוף. לפי הטקסט, זה ידע שנאסף מכמה צוותי הפקה. ב־15.12.2026 נוסף אצלי פרק של 25 אפקטים, ואותו עוד לא ניסיתי. קודמת לו גרסה בשם <bdi>happy-wan-director</bdi>."
     },
     {
-      id: "seedance-spatial-director", name: "seedance-spatial-director", cat: "video", title: "מי עומד איפה בפריים",
-      by: "", license: "", link: "", file: "seedance-spatial-director.skill", size: "9 KB",
-      flow: [["user-round", "דמות"], ["crosshair", "מיקום, מבט ומצלמה"], ["camera", "שוט אחד מדויק"]], tools: ["seedance"], art: "frame",
-      what: "לשוט אחד שצריך להיות מדויק: מיקום הדמות בפריים, התנוחה, כיוון המבט, העומק, תנועת המצלמה והפריים האחרון.",
-      story: "רוב הפרומפטים מתארים אווירה. זה כותב הוראות בימוי: הדמות בשליש השמאלי, מסתכלת ימינה, והמצלמה נעצרת כאן. הוא הסתובב אצלי בשני שמות, גם <bdi>seedance-2-pro-director</bdi>, עד שהשוויתי את הקבצים והתברר שהתוכן זהה."
-    },
-    {
-      id: "seedance-effects-density", name: "seedance-effects-density", cat: "video", title: "כמה אפקטים בכל שנייה",
-      by: "", license: "", link: "", file: "seedance-effects-density.skill", size: "7 KB",
-      flow: [["file-text", "בריף"], ["clapperboard", "רשימת שוטים"], ["chart-no-axes-column", "מפת אפקטים"]], tools: ["seedance"], art: "density",
-      what: "מפרק בריף לרשימת שוטים, ולכל שוט רושם את האפקטים שלו. בסוף מקבלים גם מפה: איפה הסרטון עמוס, איפה הוא נושם, ואיך האנרגיה עולה ויורדת.",
-      story: "העיקרון שלו טוב לכל עורך: ניגוד עושה את העבודה. הילוך איטי אחרי קטע מהיר חזק יותר משני קטעים מהירים ברצף. היו לי ממנו שלושה עותקים בשלושה שמות."
-    },
-    {
-      id: "seedance-footage-vfx", name: "seedance-footage-vfx", cat: "video", title: "אפקטים על צילום קיים",
-      by: "", license: "", link: "", file: "seedance-footage-vfx.skill", size: "7 KB",
-      flow: [["video", "צילום קיים"], ["shield-check", "מה אסור לשנות"], ["wand-sparkles", "אפקט בתוך הצילום"]], tools: ["seedance"],
-      what: "כשכבר יש סרטון מצולם ורוצים לשנות בו משהו: להצית שיער, להחליף את הרקע, להושיב יצור ענק על בניין, או לתאם זום למילה מסוימת.",
-      story: "כמעט כל הסקילים לווידאו מתחילים מדף ריק. זה מתחיל מהצילום שלכם, ולכן חצי מהעבודה שלו היא לומר למודל מה אסור לשנות."
+      id: "seedance-26-director", name: "seedance-26-director", cat: "video", title: "בימוי סרטונים ב־Seedance 2.6",
+      by: "", license: "", link: "", file: "seedance-26-director.skill", size: "12 KB",
+      flow: [["pen-line", "רעיון, תמונות או צילום"], ["crosshair", "מיקום, קצב ומצלמה"], ["file-text", "פרומפט להדבקה"]], tools: ["seedance"], art: "frame",
+      what: "סקיל אחד לארבע עבודות: סרטון חדש של עד 30 שניות, שוט שבו כל דמות עומדת במקום מדויק, סרטון קצבי עם אפקטים, ושינוי או הארכה של צילום קיים. בסוף מקבלים פרומפט אחד להדבקה, וטבלה של תקלות: מה רואים ומה לשנות קודם.",
+      story: "הוא מחליף ארבעה סקילים שנכתבו ל־<bdi>Seedance 2.0</bdi>, שידעו כל אחד חלק אחר ונשארו עם מגבלות ישנות, כמו 15 שניות לסרטון. הוא נכתב מחדש לפי התיעוד של <bdi>ByteDance</bdi>, ובתוכו רשום מה מאושר, מה רק דווח, ואיפה המקורות לא מסכימים. הוא חדש, ועוד לא ניסיתי אותו בהפקה."
     },
     {
       id: "cinematic-prompt-builder", name: "seedance-Higgsfield-cinematic-prompt-builder", cat: "video", title: "פרומפט קולנועי לכל סגנון",
@@ -112,11 +98,11 @@ window.SKILLS = {
       story: "השם ארוך, הרעיון קצר: מקבלים את הפרומפט עצמו, לא הסבר על איך כותבים פרומפט. חמישה עקרונות קבועים נשמרים בכל סגנון."
     },
     {
-      id: "seedance-kling-veo", name: "prompting-seedance · kling · veo", cat: "video", title: "שלושה מודלים, שלושה סקילים",
+      id: "seedance-kling-veo", name: "kling-prompting · prompting-veo", cat: "video", title: "שני מודלים, שני סקילים",
       by: "", license: "", link: "",
-      files: [{ label: "Seedance", file: "prompting-seedance.skill", size: "30 KB" }, { label: "Kling", file: "kling-prompting.skill", size: "21 KB" }, { label: "Veo", file: "prompting-veo.skill", size: "29 KB" }],
-      flow: [["pen-line", "רעיון"], ["wrench", "מגבלות ותקלות"], ["file-text", "פרומפט לכל מודל"]], tools: ["seedance", "kling", "veo"],
-      what: "שלישייה: אחד ל־<bdi>Seedance 2.0</bdi>, אחד ל־<bdi>Kling</bdi> ואחד ל־<bdi>Veo 3</bdi>. כל אחד מכיר את הגרסאות של המודל שלו, את המגבלות ואת התקלות הנפוצות.",
+      files: [{ label: "Kling", file: "kling-prompting.skill", size: "21 KB" }, { label: "Veo", file: "prompting-veo.skill", size: "29 KB" }],
+      flow: [["pen-line", "רעיון"], ["wrench", "מגבלות ותקלות"], ["file-text", "פרומפט לכל מודל"]], tools: ["kling", "veo"],
+      what: "זוג: אחד ל־<bdi>Kling</bdi> ואחד ל־<bdi>Veo 3</bdi>. כל אחד מכיר את הגרסאות של המודל שלו, את המגבלות ואת התקלות הנפוצות.",
       story: "כל מודל שובר את הפרומפט אחרת, ולכן אין פרומפט אחד לכולם. ב־<bdi>Kling</bdi>, למשל, יש פתרון להפקה שנתקעת על 99%. הקבצים הגיעו אליי בארכיון בשם \"בוסידן\"."
     },
 
@@ -215,6 +201,7 @@ window.SKILLS = {
 
   /* newest first */
   log: [
+    ["02.01.2027", "חדש: <bdi>seedance-26-director</bdi>, סקיל אחד ל־<bdi>Seedance 2.6</bdi>. הוא מחליף ארבעה סקילים ל־<bdi>Seedance 2.0</bdi> שירדו: <bdi>seedance-spatial-director</bdi>, <bdi>seedance-effects-density</bdi>, <bdi>seedance-footage-vfx</bdi> ו־<bdi>prompting-seedance</bdi>."],
     ["02.01.2027", "ירד מהספרייה: <bdi>seedance-prompter</bdi>, שנכתב ל־<bdi>Seedance 2.0</bdi> הישן. נוספו להורדה: <bdi>wan4-prompts</bdi>, <bdi>seedance-spatial-director</bdi>, <bdi>seedance-effects-density</bdi>, <bdi>seedance-footage-vfx</bdi>, <bdi>seedance-Higgsfield-cinematic-prompt-builder</bdi> והשלישייה ל־<bdi>Seedance</bdi>, <bdi>Kling</bdi> ו־<bdi>Veo</bdi>. ל־<bdi>launch-motion</bdi> נוסף קישור למקור. ירד גם <bdi>carousel</bdi>."],
     ["25.12.2026", "העמוד עלה, עם 25 סקילים. <bdi>mishas-motion</bdi> בגרסה 2, ולראשונה להורדה: <bdi>seedance-25-misha</bdi>, <bdi>brand-book</bdi> ו־<bdi>seedance-prompt-builder-misha</bdi>."]
   ]
