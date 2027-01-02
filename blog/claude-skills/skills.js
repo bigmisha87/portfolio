@@ -3,9 +3,9 @@
    id      its address on the page: blog/claude-skills/#<id>. Other posts link to it, so never rename one.
    cat     one of the ids in "cats".
    mine    true = Misha's own.
-   file    his own skills only: packed by  py -X utf8 _tools/skills/build.py  (it writes the size here too).
-   by, license, link   other people's skills: who made it and where to get it. We link, never re-host.
-   link: ""            no known source: the page simply shows no source line.
+   file    a download button: Misha's own skills, and the ones with no known author that Misha chose to share (02.01.2027). Packed by  py -X utf8 _tools/skills/build.py  (it writes the size here too).
+   by, license, link   other people's skills: who made it and where to get it. A known author: we link, never re-host.
+   link: ""            no known source: the page simply shows no source line, and no author.
    flow    three steps, each [icon, short label]: what goes in, what the skill does, what comes out.
    tools   logos of the tools it works with: ids from LOGOS in _tools/skills/icons.py.
    art     optional small drawing, by its name in art.js.
@@ -77,35 +77,35 @@ window.SKILLS = {
     /* ---------- video prompts ---------- */
     {
       id: "wan4-prompts", name: "wan4-prompts", cat: "video", title: "וידאו של 45 שניות ב־Wan 4",
-      by: "", license: "", link: "",
+      by: "", license: "", link: "", file: "wan4-prompts.skill", size: "75 KB",
       flow: [["pen-line", "רעיון לסצנה"], ["list-checks", "22 חוקים ובדיקה"], ["video", "עד 45 שניות"]], tools: ["wan", "higgsfield"],
       what: "כותב, בודק ומתקן פרומפטים לקליפים של עד 45 שניות, עם כמה שוטים או בטייק אחד. בפנים 22 חוקים, תבניות מוכנות, וסקריפט שבודק את הפרומפט לפני ששולחים אותו.",
       story: "כל חוק כאן מציין איזו תקלה הוא מונע. למשל: לא מזכירים את המצלמה ליד פנים, כי אז כולם מסתכלים לעדשה. לא כותבים \"אין ינשוף\", כי יופיע ינשוף. לפי הטקסט, זה ידע שנאסף מכמה צוותי הפקה. ב־15.12.2026 נוסף אצלי פרק של 25 אפקטים, ואותו עוד לא ניסיתי. קודמת לו גרסה בשם <bdi>happy-wan-director</bdi>."
     },
     {
       id: "seedance-spatial-director", name: "seedance-spatial-director", cat: "video", title: "מי עומד איפה בפריים",
-      by: "", license: "", link: "",
+      by: "", license: "", link: "", file: "seedance-spatial-director.skill", size: "9 KB",
       flow: [["user-round", "דמות"], ["crosshair", "מיקום, מבט ומצלמה"], ["camera", "שוט אחד מדויק"]], tools: ["seedance"], art: "frame",
       what: "לשוט אחד שצריך להיות מדויק: מיקום הדמות בפריים, התנוחה, כיוון המבט, העומק, תנועת המצלמה והפריים האחרון.",
       story: "רוב הפרומפטים מתארים אווירה. זה כותב הוראות בימוי: הדמות בשליש השמאלי, מסתכלת ימינה, והמצלמה נעצרת כאן. הוא הסתובב אצלי בשני שמות, גם <bdi>seedance-2-pro-director</bdi>, עד שהשוויתי את הקבצים והתברר שהתוכן זהה."
     },
     {
       id: "seedance-effects-density", name: "seedance-effects-density", cat: "video", title: "כמה אפקטים בכל שנייה",
-      by: "", license: "", link: "",
+      by: "", license: "", link: "", file: "seedance-effects-density.skill", size: "7 KB",
       flow: [["file-text", "בריף"], ["clapperboard", "רשימת שוטים"], ["chart-no-axes-column", "מפת אפקטים"]], tools: ["seedance"], art: "density",
       what: "מפרק בריף לרשימת שוטים, ולכל שוט רושם את האפקטים שלו. בסוף מקבלים גם מפה: איפה הסרטון עמוס, איפה הוא נושם, ואיך האנרגיה עולה ויורדת.",
       story: "העיקרון שלו טוב לכל עורך: ניגוד עושה את העבודה. הילוך איטי אחרי קטע מהיר חזק יותר משני קטעים מהירים ברצף. היו לי ממנו שלושה עותקים בשלושה שמות."
     },
     {
       id: "seedance-footage-vfx", name: "seedance-footage-vfx", cat: "video", title: "אפקטים על צילום קיים",
-      by: "", license: "", link: "",
+      by: "", license: "", link: "", file: "seedance-footage-vfx.skill", size: "7 KB",
       flow: [["video", "צילום קיים"], ["shield-check", "מה אסור לשנות"], ["wand-sparkles", "אפקט בתוך הצילום"]], tools: ["seedance"],
       what: "כשכבר יש סרטון מצולם ורוצים לשנות בו משהו: להצית שיער, להחליף את הרקע, להושיב יצור ענק על בניין, או לתאם זום למילה מסוימת.",
       story: "כמעט כל הסקילים לווידאו מתחילים מדף ריק. זה מתחיל מהצילום שלכם, ולכן חצי מהעבודה שלו היא לומר למודל מה אסור לשנות."
     },
     {
       id: "cinematic-prompt-builder", name: "seedance-Higgsfield-cinematic-prompt-builder", cat: "video", title: "פרומפט קולנועי לכל סגנון",
-      by: "", license: "", link: "",
+      by: "", license: "", link: "", file: "seedance-higgsfield-cinematic-prompt-builder.skill", size: "14 KB",
       flow: [["pen-line", "רעיון"], ["list-checks", "חמישה עקרונות"], ["file-text", "פרומפט להדבקה"]], tools: ["seedance", "higgsfield"],
       what: "כותב פרומפט מוכן להדבקה לכל סוג סרטון: צילום חי, אנימציה, משחק מחשב, צילום מרחפן, מוצר או מפלצות.",
       story: "השם ארוך, הרעיון קצר: מקבלים את הפרומפט עצמו, לא הסבר על איך כותבים פרומפט. חמישה עקרונות קבועים נשמרים בכל סגנון."
@@ -165,7 +165,7 @@ window.SKILLS = {
     },
     {
       id: "launch-motion", name: "launch-motion", cat: "ads", title: "סרטון השקה למוצר",
-      by: "", license: "", link: "",
+      by: "", license: "", link: "https://higgsfield.ai/@sanjii/blogs/how-to-make-saas-launch-videos-with-claude-motion-skill-prompts",
       flow: [["file-text", "בריף ומסכים"], ["terminal", "בנייה בקוד"], ["film", "סרטון של 30 שניות"]], tools: ["remotion", "figma"],
       what: "סרטון של 30 שניות למוצר תוכנה, בנוי בקוד עם <bdi>Remotion</bdi>. מקבל בריף, סטוריבורד ומסכים מ־<bdi>Figma</bdi>.",
       story: "חלק מהכללים שלו נכנסו אל <bdi>mishas-motion</bdi>: סמן העכבר זז בקשת ולא בקו ישר, כל לחיצה מורגשת, ומסך שהמצלמה מתקרבת אליו נבנה מחדש ולא מצולם. מי שהתקין את שלי כבר קיבל אותם."
@@ -220,7 +220,7 @@ window.SKILLS = {
 
   /* newest first */
   log: [
-    ["02.01.2027", "ירד מהספרייה: <bdi>seedance-prompter</bdi>, שנכתב ל־<bdi>Seedance 2.0</bdi> הישן."],
+    ["02.01.2027", "ירד מהספרייה: <bdi>seedance-prompter</bdi>, שנכתב ל־<bdi>Seedance 2.0</bdi> הישן. נוספו להורדה: <bdi>wan4-prompts</bdi>, <bdi>seedance-spatial-director</bdi>, <bdi>seedance-effects-density</bdi>, <bdi>seedance-footage-vfx</bdi> ו־<bdi>seedance-Higgsfield-cinematic-prompt-builder</bdi>. ל־<bdi>launch-motion</bdi> נוסף קישור למקור."],
     ["25.12.2026", "העמוד עלה, עם 25 סקילים. <bdi>mishas-motion</bdi> בגרסה 2, ולראשונה להורדה: <bdi>seedance-25-misha</bdi>, <bdi>brand-book</bdi> ו־<bdi>seedance-prompt-builder-misha</bdi>."]
   ]
 };
