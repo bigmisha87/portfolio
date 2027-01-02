@@ -12,7 +12,7 @@
    After using a new icon or logo run  py -X utf8 _tools/skills/icons.py  and bump ?v= in index.html.
    Dates DD.MM.YYYY. Latin words inside Hebrew text go in <bdi>. */
 window.SKILLS = {
-  updated: "25.12.2026",
+  updated: "02.01.2027",
 
   cats: [
     { id: "mine", icon: "folder-open", name: "הסקילים שלי", note: "כתבתי אותם מתוך פרויקטים אמיתיים. אפשר להוריד, להתקין ולשנות." },
@@ -81,13 +81,6 @@ window.SKILLS = {
       flow: [["pen-line", "רעיון לסצנה"], ["list-checks", "22 חוקים ובדיקה"], ["video", "עד 45 שניות"]], tools: ["wan", "higgsfield"],
       what: "כותב, בודק ומתקן פרומפטים לקליפים של עד 45 שניות, עם כמה שוטים או בטייק אחד. בפנים 22 חוקים, תבניות מוכנות, וסקריפט שבודק את הפרומפט לפני ששולחים אותו.",
       story: "כל חוק כאן מציין איזו תקלה הוא מונע. למשל: לא מזכירים את המצלמה ליד פנים, כי אז כולם מסתכלים לעדשה. לא כותבים \"אין ינשוף\", כי יופיע ינשוף. לפי הטקסט, זה ידע שנאסף מכמה צוותי הפקה. ב־15.12.2026 נוסף אצלי פרק של 25 אפקטים, ואותו עוד לא ניסיתי. קודמת לו גרסה בשם <bdi>happy-wan-director</bdi>."
-    },
-    {
-      id: "seedance-prompter", name: "seedance-prompter", cat: "video", title: "פרומפטים בפורמט YAML",
-      by: "jboogxcreative", license: "מוצר של היוצר", link: "https://stan.store/jboogxcreative/p/seedance-20-pro-grade-prompt-system",
-      flow: [["pen-line", "רעיון לסרטון"], ["layout-grid", "דמויות, שוטים, מצלמה"], ["braces", "קובץ מסודר"]], tools: ["seedance"],
-      what: "בונה ל־<bdi>Seedance 2.0</bdi> סטוריבורד שלם כקובץ מסודר: דמויות, שוטים, מצלמה וסאונד, כל אחד בשורה משלו. מוכן להעתקה בבלוק אחד.",
-      story: "<bdi>jboogxcreative</bdi> הוא יוצר וידאו ב־<bdi>AI</bdi>, ואת השיטה שלו הוא מפיץ בעצמו. אצלי שמורות גרסאות 2 ו־3. הרעיון המעניין הוא הפורמט: כשכל דבר יושב בשורה עם שם, קל לשנות רק את המצלמה בלי לגעת בשאר. הקובץ שלו, אז לוקחים אותו ממנו."
     },
     {
       id: "seedance-spatial-director", name: "seedance-spatial-director", cat: "video", title: "מי עומד איפה בפריים",
@@ -227,6 +220,7 @@ window.SKILLS = {
 
   /* newest first */
   log: [
+    ["02.01.2027", "ירד מהספרייה: <bdi>seedance-prompter</bdi>, שנכתב ל־<bdi>Seedance 2.0</bdi> הישן."],
     ["25.12.2026", "העמוד עלה, עם 25 סקילים. <bdi>mishas-motion</bdi> בגרסה 2, ולראשונה להורדה: <bdi>seedance-25-misha</bdi>, <bdi>brand-book</bdi> ו־<bdi>seedance-prompt-builder-misha</bdi>."]
   ]
 };
