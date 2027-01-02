@@ -5818,7 +5818,7 @@ window.MG = {
    "tag": "Design",
    "date": "02.01.2027",
    "read": "מדריך והמלצות",
-   "cover": "media/blog/opt/learn-figma-ux.1600x900.webp",
+   "cover": "media/blog/opt/learn-figma-ux-2.1600x900.webp",
    "href": "blog/learn-figma-ux/index.html",
    "body": []
   },
