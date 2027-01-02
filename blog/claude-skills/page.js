@@ -69,7 +69,10 @@
     return '<ul class="facts">' + f.map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ul>";
   }
   function action(s) {
-    if (s.file) return '<a class="btn" href="files/' + s.file + '" download data-track="skill:' + s.id + '">' + ico("download") + 'הורדה <span class="btn__size" dir="ltr">' + s.size + '</span></a><a class="quiet" href="#install">איך מתקינים</a>';
+    var files = s.files || (s.file ? [s] : []);
+    if (files.length) return files.map(function (f) {
+      return '<a class="btn" href="files/' + f.file + '" download data-track="skill:' + f.file.replace(".skill", "") + '">' + ico("download") + (f.label ? "<bdi>" + esc(f.label) + "</bdi>" : "הורדה") + ' <span class="btn__size" dir="ltr">' + f.size + "</span></a>";
+    }).join("") + '<a class="quiet" href="#install">איך מתקינים</a>';
     if (s.link) return '<a class="btn btn--line" href="' + esc(s.link) + '" target="_blank" rel="noopener">' + (/github\.com/.test(s.link) ? logo("github") : ico("globe")) + bdi(s.linkLabel || "למקור") + "</a>";
     return "";
   }

@@ -4,6 +4,7 @@
    cat     one of the ids in "cats".
    mine    true = Misha's own.
    file    a download button: Misha's own skills, and the ones with no known author that Misha chose to share (02.01.2027). Packed by  py -X utf8 _tools/skills/build.py  (it writes the size here too).
+   files   the same for an entry that holds several skills: one button each, [{ label, file, size }].
    by, license, link   other people's skills: who made it and where to get it. A known author: we link, never re-host.
    link: ""            no known source: the page simply shows no source line, and no author.
    flow    three steps, each [icon, short label]: what goes in, what the skill does, what comes out.
@@ -113,6 +114,7 @@ window.SKILLS = {
     {
       id: "seedance-kling-veo", name: "prompting-seedance · kling · veo", cat: "video", title: "שלושה מודלים, שלושה סקילים",
       by: "", license: "", link: "",
+      files: [{ label: "Seedance", file: "prompting-seedance.skill", size: "30 KB" }, { label: "Kling", file: "kling-prompting.skill", size: "21 KB" }, { label: "Veo", file: "prompting-veo.skill", size: "29 KB" }],
       flow: [["pen-line", "רעיון"], ["wrench", "מגבלות ותקלות"], ["file-text", "פרומפט לכל מודל"]], tools: ["seedance", "kling", "veo"],
       what: "שלישייה: אחד ל־<bdi>Seedance 2.0</bdi>, אחד ל־<bdi>Kling</bdi> ואחד ל־<bdi>Veo 3</bdi>. כל אחד מכיר את הגרסאות של המודל שלו, את המגבלות ואת התקלות הנפוצות.",
       story: "כל מודל שובר את הפרומפט אחרת, ולכן אין פרומפט אחד לכולם. ב־<bdi>Kling</bdi>, למשל, יש פתרון להפקה שנתקעת על 99%. הקבצים הגיעו אליי בארכיון בשם \"בוסידן\"."
@@ -220,7 +222,7 @@ window.SKILLS = {
 
   /* newest first */
   log: [
-    ["02.01.2027", "ירד מהספרייה: <bdi>seedance-prompter</bdi>, שנכתב ל־<bdi>Seedance 2.0</bdi> הישן. נוספו להורדה: <bdi>wan4-prompts</bdi>, <bdi>seedance-spatial-director</bdi>, <bdi>seedance-effects-density</bdi>, <bdi>seedance-footage-vfx</bdi> ו־<bdi>seedance-Higgsfield-cinematic-prompt-builder</bdi>. ל־<bdi>launch-motion</bdi> נוסף קישור למקור."],
+    ["02.01.2027", "ירד מהספרייה: <bdi>seedance-prompter</bdi>, שנכתב ל־<bdi>Seedance 2.0</bdi> הישן. נוספו להורדה: <bdi>wan4-prompts</bdi>, <bdi>seedance-spatial-director</bdi>, <bdi>seedance-effects-density</bdi>, <bdi>seedance-footage-vfx</bdi>, <bdi>seedance-Higgsfield-cinematic-prompt-builder</bdi> והשלישייה ל־<bdi>Seedance</bdi>, <bdi>Kling</bdi> ו־<bdi>Veo</bdi>. ל־<bdi>launch-motion</bdi> נוסף קישור למקור."],
     ["25.12.2026", "העמוד עלה, עם 25 סקילים. <bdi>mishas-motion</bdi> בגרסה 2, ולראשונה להורדה: <bdi>seedance-25-misha</bdi>, <bdi>brand-book</bdi> ו־<bdi>seedance-prompt-builder-misha</bdi>."]
   ]
 };
